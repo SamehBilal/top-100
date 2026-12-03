@@ -401,20 +401,6 @@ function renderRecentHome() {
   el.innerHTML = items.map(it => `<div class="ones__item"><span class="ones__cat">${icon(byId[it.cat].icon)} ${esc(cn(byId[it.cat]))} · #${it.rank}</span>${topCard(it, 'sm')}</div>`).join('');
 }
 
-function viewCategories() {
-  setTitle(t('Categories'));
-  main.innerHTML = `
-  <section class="pagehead">
-    <p class="eyebrow">${t('Browse')}</p>
-    <h1>${t('Categories')}</h1>
-    <p class="lead">${t('Ten areas of everyday life, each with its own top 100.')}</p>
-  </section>
-  <div class="tiles tiles--big">${CATEGORIES.map(c => {
-    const n = Object.keys(state.saved).filter(k => k.startsWith(c.id + '/')).length;
-    return tile(c, n ? t('{n} saved · Top 100', { n }) : t('Top 100'));
-  }).join('')}</div>`;
-}
-
 const catUI = { id: null, q: '', sort: 'rank', tag: '' };
 
 async function viewCategory(id) {
@@ -531,10 +517,105 @@ function renderListing(list) {
   }
 }
 
+/* ---------- shared bits for the content pages ---------- */
+const avgOf = arr => (arr.length ? arr.reduce((s, x) => s + x, 0) / arr.length : 0);
+const shortN = n => (n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e4 ? Math.round(n / 1e3) + 'K' : fmt(n));
+const topTagOf = list => {
+  const f = {};
+  list.forEach(it => (it.tags || []).forEach(g => { f[g] = (f[g] || 0) + 1; }));
+  return Object.entries(f).sort((a, b) => b[1] - a[1])[0]?.[0] || '';
+};
+const STAGE_NAMES = {
+  movies: 'A cinema screen with a film strip', series: 'A retro TV with a channel remote', music: 'A turntable and a crate of records',
+  books: 'A bookshelf of spines', places: 'Boarding passes to every destination', restaurants: 'A printed restaurant menu',
+  cafes: 'A café chalkboard', drinks: 'A fridge of bottles and cups', mobiles: 'A phone display table', apps: 'A phone home screen',
+};
+const scrollerOf = items => items.map(it => `<div class="ones__item"><span class="ones__cat">${icon(byId[it.cat].icon)} ${esc(cn(byId[it.cat]))} · #${it.rank}</span>${topCard(it, 'sm')}</div>`).join('');
+
+function viewCategories() {
+  setTitle(t('Categories'));
+  main.innerHTML = `
+  <section class="pagehead">
+    <p class="eyebrow">${t('Browse')}</p>
+    <h1>${t('Categories')}</h1>
+    <p class="lead">${t('Ten areas of everyday life, each with its own top 100.')}</p>
+  </section>
+  <div class="tiles tiles--big">${CATEGORIES.map(c => {
+    const n = Object.keys(state.saved).filter(k => k.startsWith(c.id + '/')).length;
+    return tile(c, n ? t('{n} saved · Top 100', { n }) : t('Top 100'));
+  }).join('')}</div>
+
+  <section class="section">
+    <p class="eyebrow">${t('At a glance')}</p>
+    <div class="section__head"><h2>${t('Every category, side by side')}</h2></div>
+    <div class="glance" id="glance">${'<div class="skeleton glance__skel"></div>'.repeat(4)}</div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">${t('Across all 10')}</p>
+    <div class="section__head"><h2>${t('Highest rated everywhere')}</h2></div>
+    <ol class="rows" id="leaders"></ol>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">${t('Browse by theme')}</p>
+    <div class="section__head"><h2>${t('Picks that share a vibe')}</h2></div>
+    <div class="themes" id="themes"></div>
+  </section>`;
+
+  loadAll().then(lists => {
+    if (!$('#glance')) return;
+    $('#glance').innerHTML = CATEGORIES.map((c, i) => {
+      const list = lists[i];
+      if (!list.length) return '';
+      const one = list[0];
+      const avg = avgOf(list.map(x => community(x).rating));
+      const votes = list.reduce((s, x) => s + (x.votes || 0), 0);
+      return `<a class="glance__row" href="#/c/${c.id}" ${catStyle(c)}>
+        <span class="glance__cat"><span class="glance__ico">${icon(c.icon)}</span>${esc(cn(c))}</span>
+        <span class="glance__one">${thumb(one, 'thumb--pal')}<span><small>${t('Number one')}</small><b>${esc(nm(one))}</b></span></span>
+        <span class="glance__stat"><small>${t('Average score')}</small><b>${avg.toFixed(1)}</b></span>
+        <span class="glance__stat"><small>${t('Votes')}</small><b>${shortN(votes)}</b></span>
+        <span class="glance__stat glance__tag"><small>${t('Top theme')}</small><b>${esc(tag(topTagOf(list)))}</b></span>
+        <span class="glance__go">${icon('chevronRight')}</span>
+      </a>`;
+    }).join('');
+    const flat = lists.flat();
+    const leaders = [...flat].sort((a, b) => community(b).rating - community(a).rating || b.votes - a.votes).slice(0, 10);
+    $('#leaders').innerHTML = leaders.map(it => row(it, { showCat: true })).join('');
+    const counts = {};
+    flat.forEach(it => (it.tags || []).forEach(g => { counts[g] = (counts[g] || 0) + 1; }));
+    $('#themes').innerHTML = Object.entries(counts).filter(([, n]) => n >= 6).sort((a, b) => b[1] - a[1]).slice(0, 28)
+      .map(([g, n]) => `<a class="theme" href="#/tag/${encodeURIComponent(g)}"><b>${esc(tag(g))}</b><small>${n}</small></a>`).join('');
+  }).catch(() => {});
+}
+
+async function viewTag(g) {
+  setTitle(tag(g));
+  main.innerHTML = `
+  <section class="pagehead">
+    <a class="link" href="#/categories">${icon('arrowLeft')} ${t('Categories')}</a>
+    <p class="eyebrow" style="display:block;margin-top:18px">${t('Theme')}</p>
+    <h1>${esc(tag(g))}</h1>
+    <p class="lead" id="tag-lead"></p>
+  </section>
+  <div id="tag-list" class="listing"></div>`;
+  let lists;
+  try { lists = await loadAll(); } catch { $('#tag-list').innerHTML = errorState(); return; }
+  if (!$('#tag-list')) return;
+  const groups = CATEGORIES.map((c, i) => ({ c, items: lists[i].filter(it => (it.tags || []).includes(g)) })).filter(x => x.items.length);
+  const n = groups.reduce((s, x) => s + x.items.length, 0);
+  $('#tag-lead').textContent = t('{n} picks tagged “{tag}” across {c} categories.', { n, tag: tag(g), c: groups.length });
+  $('#tag-list').innerHTML = n
+    ? groups.map(x => `<h3 class="group__title" ${catStyle(x.c)}>${icon(x.c.icon)} ${esc(cn(x.c))} <small class="muted">${x.items.length}</small></h3><ol class="rows">${x.items.map(it => row(it)).join('')}</ol>`).join('')
+    : emptyState(t('Nothing matches'), t('Try a different word or clear the filters.'), `<a class="btn btn--primary" href="#/categories">${t('Browse categories')}</a>`);
+}
+
 async function viewLists() {
   setTitle(t('My list'));
   const keys = Object.keys(state.saved);
   const ratedKeys = Object.keys(state.ratings);
+  const any = keys.length || ratedKeys.length;
   main.innerHTML = `
   <section class="pagehead">
     <p class="eyebrow">${t('Saved on this device')}</p>
@@ -542,39 +623,109 @@ async function viewLists() {
     <p class="lead">${t("Everything you've hearted or rated. It lives in this browser, no account needed.")}</p>
     <div class="pagehead__actions" id="list-actions">
       ${keys.length ? `<button class="btn" type="button" data-action="share-list">${icon('share')} ${t('Share my list')}</button>` : ''}
-      ${keys.length || ratedKeys.length ? `<button class="btn" type="button" data-action="export-list">${icon('download')} ${t('Back up')}</button>` : ''}
+      ${any ? `<button class="btn" type="button" data-action="export-list">${icon('download')} ${t('Back up')}</button>` : ''}
       <button class="btn" type="button" data-action="import-list">${icon('refresh')} ${t('Restore backup')}</button>
       <input type="file" id="import-file" accept="application/json,.json" hidden>
-      ${keys.length || ratedKeys.length ? `<button class="btn btn--ghost" type="button" data-action="clear-list">${icon('trash')} ${t('Clear all')}</button>` : ''}
+      ${any ? `<button class="btn btn--ghost" type="button" data-action="clear-list">${icon('trash')} ${t('Clear all')}</button>` : ''}
     </div>
   </section>
   <div id="mylist" class="listing"></div>`;
 
   $('#import-file').addEventListener('change', e => { const f = e.target.files[0]; if (f) importBackup(f); });
+  let all;
+  try { all = (await loadAll()).flat(); } catch { all = []; }
   const el = $('#mylist');
-  if (!keys.length && !ratedKeys.length) {
+  if (!el) return;
+  const find = Object.fromEntries(all.map(it => [it.key, it]));
+  const recent = state.recent.map(k => find[k]).filter(Boolean);
+
+  if (!any) {
+    const ones = CATEGORIES.map(c => all.find(it => it.cat === c.id && it.rank === 1)).filter(Boolean);
     el.innerHTML = emptyState(t('Your list is empty'), t('Tap the heart on anything you love, or give it a rating, and it will show up here.'),
-      `<a class="btn btn--primary" href="#/categories">${t('Browse categories')}</a>`);
+      `<a class="btn btn--primary" href="#/categories">${t('Browse categories')}</a>`) +
+      (ones.length ? `<section class="section"><p class="eyebrow">${t('A good place to start')}</p><div class="section__head"><h2>${t('Start with the number ones')}</h2></div><div class="scroller">${scrollerOf(ones)}</div></section>` : '') +
+      (recent.length ? `<section class="section"><p class="eyebrow">${t('Recently viewed')}</p><div class="section__head"><h2>${t('You looked at these')}</h2></div><div class="scroller">${scrollerOf(recent)}</div></section>` : '');
     return;
   }
-  const all = (await loadAll()).flat();
-  if (!$('#mylist')) return;
-  const find = Object.fromEntries(all.map(it => [it.key, it]));
 
   const savedItems = keys.map(k => find[k]).filter(Boolean).sort((a, b) => state.saved[b.key] - state.saved[a.key]);
   const ratedItems = ratedKeys.map(k => find[k]).filter(Boolean).sort((a, b) => state.ratings[b.key] - state.ratings[a.key]);
+  const mine = [...new Set([...savedItems, ...ratedItems])];
+
+  // stats
+  const myAvg = avgOf(ratedItems.map(it => state.ratings[it.key]));
+  const catCount = {};
+  mine.forEach(it => { catCount[it.cat] = (catCount[it.cat] || 0) + 1; });
+  const favCat = byId[Object.entries(catCount).sort((a, b) => b[1] - a[1])[0]?.[0]];
+  const stats = [
+    [savedItems.length, t('saved picks'), 'heart'],
+    [ratedItems.length, t('ratings given'), 'star'],
+    [ratedItems.length ? myAvg.toFixed(1) : '–', t('your average score'), 'sliders'],
+    [favCat ? cn(favCat) : '–', t('favourite category'), favCat ? favCat.icon : 'grid'],
+  ];
+
+  // taste: where you differ most from the community
+  const taste = ratedItems.map(it => ({ it, d: state.ratings[it.key] - it.rating })).filter(x => Math.abs(x.d) >= 1)
+    .sort((a, b) => Math.abs(b.d) - Math.abs(a.d)).slice(0, 6);
+
+  // suggestions: same categories and tags as what you like, highly ranked, not yet saved or rated
+  const catW = {}, tagW = {};
+  mine.forEach(it => {
+    const w = (state.saved[it.key] ? 2 : 0) + Math.max(0, (state.ratings[it.key] || 0) - 6) / 2;
+    catW[it.cat] = (catW[it.cat] || 0) + 1 + w;
+    (it.tags || []).forEach(g => { tagW[g] = (tagW[g] || 0) + 1 + w; });
+  });
+  const suggestions = all.filter(it => !state.saved[it.key] && !state.ratings[it.key] && it.rank <= 40)
+    .map(it => ({ it, s: (catW[it.cat] || 0) * 1.5 + (it.tags || []).reduce((s, g) => s + (tagW[g] || 0), 0) + (40 - it.rank) / 20 }))
+    .filter(x => x.s > 2).sort((a, b) => b.s - a.s).slice(0, 10).map(x => x.it);
 
   const groups = CATEGORIES.map(c => ({ c, items: savedItems.filter(it => it.cat === c.id) })).filter(g => g.items.length);
   el.innerHTML = `
+    <section class="numbers mystats">${stats.map(([n, label, ico]) => `<div class="numbers__item"><span class="numbers__ico">${icon(ico)}</span><b>${esc(String(n))}</b><span>${esc(label)}</span></div>`).join('')}</section>
+
     ${groups.length ? `<h2 class="listing__label">${icon('heart')} ${t('Saved · {n}', { n: savedItems.length })}</h2>` +
       groups.map(g => `<h3 class="group__title" ${catStyle(g.c)}>${icon(g.c.icon)} ${esc(cn(g.c))}</h3><ol class="rows">${g.items.map(it => row(it)).join('')}</ol>`).join('') : ''}
-    ${ratedItems.length ? `<h2 class="listing__label">${icon('star')} ${t('Rated by you · {n}', { n: ratedItems.length })}</h2><ol class="rows">${ratedItems.map(it => row(it, { showCat: true })).join('')}</ol>` : ''}`;
+    ${ratedItems.length ? `<h2 class="listing__label">${icon('star')} ${t('Rated by you · {n}', { n: ratedItems.length })}</h2><ol class="rows">${ratedItems.map(it => row(it, { showCat: true })).join('')}</ol>` : ''}
+
+    ${taste.length ? `<section class="section">
+      <p class="eyebrow">${t('Your taste')}</p>
+      <div class="section__head"><h2>${t('You vs the community')}</h2></div>
+      <ul class="taste">${taste.map(({ it, d }) => `<li class="taste__item" ${catStyle(byId[it.cat])}>
+        ${thumb(it, 'thumb--row')}
+        <a class="taste__name" href="${itemHref(it)}">${esc(nm(it))}<small>${esc(cn(byId[it.cat]))} · #${it.rank}</small></a>
+        <span class="taste__nums"><span><small>${t('You')}</small><b>${state.ratings[it.key]}</b></span><span><small>${t('Community')}</small><b>${it.rating.toFixed(1)}</b></span></span>
+        <span class="taste__verdict ${d > 0 ? 'is-up' : 'is-down'}">${t(d > 0 ? 'Bigger fan than most' : 'Tougher than most')}</span>
+      </li>`).join('')}</ul>
+    </section>` : ''}
+
+    ${suggestions.length ? `<section class="section">
+      <p class="eyebrow">${t('Picked for you')}</p>
+      <div class="section__head"><h2>${t('Because of what you like')}</h2></div>
+      <div class="scroller">${scrollerOf(suggestions)}</div>
+    </section>` : ''}
+
+    ${recent.length ? `<section class="section">
+      <p class="eyebrow">${t('Recently viewed')}</p>
+      <div class="section__head"><h2>${t('You looked at these')}</h2></div>
+      <div class="scroller">${scrollerOf(recent)}</div>
+    </section>` : ''}`;
 }
 
 function viewAbout() {
   setTitle(t('About us'));
   const team = ['Sameh R. Bilal', 'Mohamed Faramawy', 'Amr Yasser', 'Sherif Salman', 'Ahmed Nasser', 'Abdallah Khaled', 'Mustafa Hegazi', 'Ahmed El Samahy', 'Mostafa Kamel', 'Mohamed El Tabey'];
   const initials = n => n.split(/\s+/).filter(w => /^[A-Z]/.test(w) && w.length > 2).slice(0, 2).map(w => w[0]).join('');
+  const story = [
+    ['2017', 'Top 100 is born', 'A group of students in Egypt set out to end the “where should we go?” debate with one ranked list for every everyday choice.'],
+    ['2017', 'The first website', 'Built with Laravel and a database: ten categories, a rating system, an admin panel and the orange mascot you still see today.'],
+    ['Today', 'Rebuilt for every phone', 'A fast web app you can install, that works offline and needs no account. Your ratings and list stay on your device.'],
+    ['Today', 'Arabic, English and pictures', 'Every page now speaks both languages, and the picks come with posters, photos and logos.'],
+  ];
+  const values = [
+    ['sparkle', 'Less scrolling, more deciding', 'One clear top 100 per category beats a thousand reviews. Start at the top and you are already in good hands.'],
+    ['pin', 'Made for Egypt', 'From Umm Kulthum to koshary, the lists are about what people here actually watch, eat, read, visit and use.'],
+    ['heart', 'Yours, privately', 'No sign-up, no ads, no tracking. What you save and rate never leaves your device unless you share it.'],
+  ];
   main.innerHTML = `
   <section class="pagehead">
     <p class="eyebrow">${t('About us')}</p>
@@ -585,16 +736,63 @@ function viewAbout() {
     <div><b>2017</b><span>${t('Started as a student project in Egypt')}</span></div>
     <div><b>10</b><span>${t('Categories of everyday life')}</span></div>
     <div><b>1,000</b><span>${t('Ranked picks to explore')}</span></div>
+    <div><b>0</b><span>${t('Accounts, ads or trackers')}</span></div>
   </section>
+
+  <section class="section">
+    <p class="eyebrow">${t('Our story')}</p>
+    <div class="section__head"><h2>${t('From a student project to your pocket')}</h2></div>
+    <ol class="timeline">${story.map(([y, h, p]) => `<li><span class="timeline__year">${t(y)}</span><h3>${t(h)}</h3><p>${t(p)}</p></li>`).join('')}</ol>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">${t('What we believe')}</p>
+    <div class="section__head"><h2>${t('Three promises')}</h2></div>
+    <div class="pillars">${values.map(([ico, h, p]) => `<div class="pillar"><span class="pillar__ico">${icon(ico)}</span><h3>${t(h)}</h3><p>${t(p)}</p></div>`).join('')}</div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">${t('How we rank')}</p>
+    <div class="section__head"><h2>${t('What puts a pick in the top 100')}</h2></div>
+    <ul class="checks">
+      <li>${icon('check')}<span>${t('<b>Popularity in Egypt.</b> How widely something is watched, played, read, visited or used here.')}</span></li>
+      <li>${icon('check')}<span>${t('<b>Acclaim.</b> Awards, critics and the reputation it has earned over the years.')}</span></li>
+      <li>${icon('check')}<span>${t('<b>Staying power.</b> Classics that people still talk about rank alongside today’s favourites.')}</span></li>
+      <li>${icon('check')}<span>${t('<b>Your vote.</b> Ratings you give are blended into the score you see, so the list reflects you too.')}</span></li>
+    </ul>
+  </section>
+
   <section class="section">
     <div class="section__head"><h2>${t('Our team')}</h2></div>
     <ul class="team">${team.map((n, i) => `<li><span class="avatar" ${catStyle(CATEGORIES[i % 10])}>${initials(n)}</span>${esc(n)}</li>`).join('')}</ul>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">${t('Credits')}</p>
+    <div class="section__head"><h2>${t('Thanks to')}</h2></div>
+    <ul class="credits">
+      <li><b>${t('Pictures')}</b><span>${t('Posters, photos and logos come from Wikipedia and Wikimedia Commons. Each pick links to its source.')}</span></li>
+      <li><b>${t('Fonts')}</b><span>${t('Archivo, JetBrains Mono and Cairo, from Google Fonts.')}</span></li>
+      <li><b>${t('Artwork')}</b><span>${t('The mascot and category illustrations were drawn for the original Top 100.')}</span></li>
+      <li><b>${t('Made with')}</b><span>${t('Plain HTML, CSS and JavaScript. No frameworks, no servers.')}</span></li>
+    </ul>
   </section>`;
 }
 
 function viewHow() {
   setTitle(t('How it works'));
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const mac = /mac|iphone|ipad/i.test(navigator.platform || navigator.userAgent);
+  const features = [
+    ['search', 'Search everything', 'Find any of the 1,000 picks by name in English or Arabic. Press / from anywhere.'],
+    ['wifiOff', 'Works offline', 'Lists you have opened are saved on your device, so they work on the metro too.'],
+    ['download', 'Install it', 'Add Top 100 to your home screen and it opens like a regular app.'],
+    ['info', 'Arabic & English', 'Switch languages from the top bar. The whole layout flips for Arabic.'],
+    ['heart', 'Your list', 'Heart picks to save them. Back up your list to a file and restore it on another device.'],
+    ['share', 'Share', 'Send any pick or your whole list to friends in one tap.'],
+    ['moon', 'Light & dark', 'Follows your device, or pick one with the sun/moon button.'],
+    ['shuffle', 'Surprise me', 'Can’t decide? Let the home page pick something random for you.'],
+  ];
   main.innerHTML = `
   <section class="pagehead">
     <p class="eyebrow">${t('How it works')}</p>
@@ -615,6 +813,42 @@ function viewHow() {
       <li><span>4</span><h3>${t('Build your list')}</h3><p>${t('Heart the things you love. Your list is saved on this device and works offline.')}</p></li>
     </ol>
   </section>
+
+  <section class="section">
+    <p class="eyebrow">${t('The score')}</p>
+    <div class="section__head"><h2>${t('How the score is worked out')}</h2></div>
+    <div class="formula">
+      <div class="formula__eq"><span>${t('Score')}</span><b>=</b><span class="formula__frac"><span>${t('score × votes + your vote')}</span><span>${t('votes + 1')}</span></span></div>
+      <p>${t('Every pick starts with a community score and a vote count. When you rate it, your vote joins the others, so the score you see moves a little toward yours. One vote among thousands nudges it; it never takes over.')}</p>
+      <p class="formula__eg">${t('Example: 9.0 from 1,000 votes, and you give it 10 → (9.0 × 1,000 + 10) ÷ 1,001 = 9.0 → it rounds the same, but it counts.')}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">${t('The top 10')}</p>
+    <div class="section__head"><h2>${t('Ten lists, ten stages')}</h2></div>
+    <p class="lead" style="margin-bottom:22px">${t('Each category shows its top 10 in its own way. Click or hover any item to see it in the spotlight.')}</p>
+    <div class="stagecards">${CATEGORIES.map(c => `<a class="stagecard" href="#/c/${c.id}" ${catStyle(c)}><span class="stagecard__ico">${icon(c.icon)}</span><b>${esc(cn(c))}</b><span>${t(STAGE_NAMES[c.id])}</span></a>`).join('')}</div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">${t('Features')}</p>
+    <div class="section__head"><h2>${t('Everything it can do')}</h2></div>
+    <div class="features">${features.map(([ico, h, p]) => `<div class="feature"><span class="feature__ico">${icon(ico)}</span><h3>${t(h)}</h3><p>${t(p)}</p></div>`).join('')}</div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">${t('Keyboard')}</p>
+    <div class="section__head"><h2>${t('Shortcuts')}</h2></div>
+    <ul class="shortcuts">
+      <li><span><kbd>/</kbd></span>${t('Open search')}</li>
+      <li><span><kbd>${mac ? '⌘' : 'Ctrl'}</kbd><kbd>K</kbd></span>${t('Open search')}</li>
+      <li><span><kbd>↑</kbd><kbd>↓</kbd><kbd>Enter</kbd></span>${t('Move through search results and open one')}</li>
+      <li><span><kbd>←</kbd><kbd>→</kbd></span>${t('Previous / next pick when a pick is open')}</li>
+      <li><span><kbd>Esc</kbd></span>${t('Close search or the open pick')}</li>
+    </ul>
+  </section>
+
   <section class="section faq">
     <div class="section__head"><h2>${t('Good to know')}</h2></div>
     <details open><summary>${t('Does it work offline?')}</summary><p>${t('Yes. Top 100 is a Progressive Web App. Once loaded, every list is stored on your device, so you can browse without a connection.')}</p></details>
@@ -623,6 +857,8 @@ function viewHow() {
       : 'Use the install button in the top bar (or your browser menu → “Install app” / “Add to Home screen”).')}</p></details>
     <details><summary>${t('Where are my ratings stored?')}</summary><p>${t("In your browser's local storage. Nothing is sent to a server and no account is needed. Clearing site data removes them.")}</p></details>
     <details><summary>${t('How are the rankings made?')}</summary><p>${t('Each list is an editorial ranking based on popularity and acclaim in Egypt. The community score next to each pick reflects that ranking.')}</p></details>
+    <details><summary>${t('Do you track me?')}</summary><p>${t('No. There are no ads, no analytics and no accounts. Pictures load from Wikimedia and fonts from Google Fonts; nothing else leaves your device.')}</p></details>
+    <details><summary>${t('Can I move my list to another phone?')}</summary><p>${t('Yes. On My list, tap “Back up” to download a small file, then “Restore backup” on the other device.')}</p></details>
   </section>`;
 }
 
@@ -944,7 +1180,7 @@ function route() {
 async function render() {
   const { parts } = route();
   const [a, b, c] = parts;
-  const sig = a === 'c' ? `c/${b}` : (a || 'home');
+  const sig = a === 'c' || a === 'tag' ? `${a}/${b}` : (a || 'home');
 
   if (sig !== state.view) {
     state.view = sig;
@@ -953,7 +1189,7 @@ async function render() {
     catUI.id = null;
     window.scrollTo({ top: 0 });
     $$('[data-nav]').forEach(l => {
-      const on = l.dataset.nav === (a === 'c' ? 'categories' : (a || 'home'));
+      const on = l.dataset.nav === (a === 'c' || a === 'tag' ? 'categories' : (a || 'home'));
       l.classList.toggle('on', on);
       if (on) l.setAttribute('aria-current', 'page'); else l.removeAttribute('aria-current');
     });
@@ -962,6 +1198,7 @@ async function render() {
       case 'categories': viewCategories(); break;
       case 'c': await viewCategory(b); break;
       case 'lists': await viewLists(); break;
+      case 'tag': await viewTag(b); break;
       case 'about': viewAbout(); break;
       case 'how': viewHow(); break;
       default: viewNotFound();
