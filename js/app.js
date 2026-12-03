@@ -1,6 +1,7 @@
 import { CATEGORIES, byId } from './categories.js';
 import { icon } from './icons.js';
 import { initStages, stageHTML, mountStage, refreshStage } from './stages.js';
+import { initMotion } from './motion.js';
 
 /* ------------------------------------------------------------------ *
  * Helpers
@@ -151,57 +152,81 @@ function setTitle(t) { document.title = t ? `${t} · Top 100 Egypt` : 'Top 100 E
 async function viewHome() {
   setTitle('');
   main.innerHTML = `
-  <section class="intro">
+  <section class="intro" id="herostage">
     <div class="intro__text">
       <p class="eyebrow">Egypt · 10 categories · 1,000 picks</p>
-      <h1>The best 100 of <em>everything</em> in Egypt.</h1>
-      <p class="lead">Too many options, too little time. Top 100 ranks the best movies, songs, places, restaurants, phones and more, so every choice gets easier.</p>
+      <h1>The best 100 <span class="intro__of">of</span> <em>everything</em> in Egypt.</h1>
+      <p class="lead">Movies, songs, places, restaurants, phones and more. Ranked, rated and ready, so every choice gets easier.</p>
       <div class="intro__cta">
         <button class="btn btn--primary btn--lg" type="button" data-action="search">${icon('search')} Search the lists</button>
         <a class="btn btn--lg" href="#/categories">Browse categories</a>
       </div>
+      <ul class="tags" aria-label="Highlights"><li>Free</li><li>Offline</li><li>العربية</li><li>No account</li></ul>
     </div>
-    <div class="intro__mascot" aria-hidden="true">
-      <img src="assets/icons/logo.png" alt="" width="240" height="240">
-      ${CATEGORIES.slice(0, 6).map((c, i) => `<span class="orbit orbit--${i}" ${catStyle(c)}>${icon(c.icon)}</span>`).join('')}
+    <div class="intro__visual" aria-hidden="true">
+      <div class="intro__card">
+        <span class="spark spark--1"></span><span class="spark spark--2"></span><span class="spark spark--3"></span>
+        <div class="mascot">
+          <img src="assets/icons/mascot-body.png" alt="" width="256" height="256">
+          <i class="pupil pupil--l"></i><i class="pupil pupil--r"></i>
+        </div>
+        <span class="sticker">Ahlan!<br>I'm Top 100</span>
+        ${CATEGORIES.slice(0, 4).map((c, i) => `<span class="orbit orbit--${i}" ${catStyle(c)}>${icon(c.icon)}</span>`).join('')}
+      </div>
     </div>
   </section>
 
+  <div class="slab">
   <section class="section">
+    <p class="eyebrow">Ten top 100s</p>
     <div class="section__head"><h2>Pick a category</h2><a class="link" href="#/categories">All categories ${icon('chevronRight')}</a></div>
     <div class="tiles">${CATEGORIES.map(c => tile(c)).join('')}</div>
+  </section>
+
+  <section class="section statement">
+    <p class="eyebrow">Why Top 100</p>
+    <p class="big scrub">Too many options, too little time. We rank the <mark>best of Egypt</mark>, from Umm Kulthum to koshary, so you spend less time searching and more time <mark>enjoying</mark>.</p>
   </section>
 
   <section class="section duo">
     <div class="daily" id="daily"><div class="skeleton daily__skel"></div></div>
     <div class="tot" id="tot"><div class="skeleton daily__skel"></div></div>
   </section>
+  </div>
 
+  <div class="slab slab--paper">
   <section class="section">
-    <div class="section__head"><h2>${icon('trophy')} The number ones</h2></div>
+    <p class="eyebrow">Hall of fame</p>
+    <div class="section__head"><h2>The number ones</h2></div>
     <div class="scroller" id="ones">${CATEGORIES.map(() => '<div class="card card--sm skeleton"></div>').join('')}</div>
   </section>
 
   <section class="section trend" aria-label="Trending this week">
-    <div class="section__head"><h2>${icon('flame')} Trending this week</h2></div>
+    <p class="eyebrow">This week</p>
+    <div class="section__head"><h2>Trending now</h2></div>
     <div class="trend__track" id="trend"></div>
   </section>
 
   <section class="section numbers" id="numbers" aria-label="Top 100 by the numbers"></section>
+  </div>
 
+  <div class="slab">
   <section class="section" id="recent-sec" hidden>
-    <div class="section__head"><h2>${icon('clock')} Pick up where you left off</h2></div>
+    <p class="eyebrow">Recently viewed</p>
+    <div class="section__head"><h2>Pick up where you left off</h2></div>
     <div class="scroller" id="recent-home"></div>
   </section>
 
   <section class="section steps">
-    <div class="section__head"><h2>How it works</h2><a class="link" href="#/how">Learn more ${icon('chevronRight')}</a></div>
+    <p class="eyebrow">How it works</p>
+    <div class="section__head"><h2>Browse. Rate. Save.</h2><a class="link" href="#/how">Learn more ${icon('chevronRight')}</a></div>
     <ol class="steps__list">
-      <li><span>1</span><h3>Browse</h3><p>Open any of the 10 categories and explore its 100 ranked picks.</p></li>
-      <li><span>2</span><h3>Rate</h3><p>Give anything a score from 1 to 10 and see how it compares.</p></li>
-      <li><span>3</span><h3>Save</h3><p>Heart your favourites to build your own list, even offline.</p></li>
+      <li><span>01</span><h3>Browse</h3><p>Open any of the 10 categories and explore its 100 ranked picks.</p></li>
+      <li><span>02</span><h3>Rate</h3><p>Give anything a score from 1 to 10 and see how it compares.</p></li>
+      <li><span>03</span><h3>Save</h3><p>Heart your favourites to build your own list, even offline.</p></li>
     </ol>
-  </section>`;
+  </section>
+  </div>`;
 
   const all = await loadAll();
   const ones = $('#ones');
@@ -1032,4 +1057,5 @@ $('.searchbtn__ico').outerHTML = icon('search');
 $('.palette__ico').outerHTML = icon('search');
 $$('[data-year]').forEach(s => { s.textContent = new Date().getFullYear(); });
 paintThemeBtn();
+initMotion();
 render();

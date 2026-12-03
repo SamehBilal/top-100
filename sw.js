@@ -1,6 +1,6 @@
 // Top 100 service worker: precached app shell + data, offline-first.
 // Bump VERSION whenever you change any file so clients pick up the update.
-const VERSION = 'v1.2.0';
+const VERSION = 'v1.3.0';
 const CACHE = `top100-${VERSION}`;
 const RUNTIME = `top100-runtime-${VERSION}`;
 
@@ -11,12 +11,15 @@ const PRECACHE = [
   'manifest.webmanifest',
   'css/styles.css',
   'css/stages.css',
+  'css/theme.css',
   'js/app.js',
   'js/stages.js',
+  'js/motion.js',
   'js/icons.js',
   'js/categories.js',
   'assets/fonts/nexa-bold.woff2',
   'assets/icons/logo.png',
+  'assets/icons/mascot-body.png',
   'assets/icons/icon-192.png',
   'assets/icons/icon-512.png',
   'assets/icons/favicon-32.png',
@@ -45,6 +48,22 @@ self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  // Google Fonts (Archivo, JetBrains Mono): cache first so the look survives offline.
+  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
+    event.respondWith((async () => {
+      const cache = await caches.open(RUNTIME);
+      const hit = await cache.match(req);
+      if (hit) return hit;
+      try {
+        const res = await fetch(req);
+        if (res.ok || res.type === 'opaque') cache.put(req, res.clone());
+        return res;
+      } catch {
+        return new Response('', { status: 504, statusText: 'Offline' });
+      }
+    })());
+    return;
+  }
   if (url.origin !== location.origin) return;
   // Let the browser stream video with range requests; don't cache it.
   if (req.headers.has('range') || url.pathname.endsWith('.mp4')) return;

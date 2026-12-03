@@ -56,6 +56,8 @@ Upload the folder to any static host, such as GitHub Pages, Netlify or Cloudflar
 index.html              App shell
 css/styles.css          Core styles (design tokens at the top)
 css/stages.css          Themed top-10 stages and home-page extras
+css/theme.css           Visual theme: colours, Archivo/JetBrains Mono type, slabs, motion styles
+js/motion.js            Scroll reveals, scroll-lit text, hero hand-off, mascot eyes
 js/app.js               Router, views, search, ratings, PWA glue
 js/stages.js            Themed top-10 stage per category
 js/categories.js        The 10 categories (name, colour, tagline)
