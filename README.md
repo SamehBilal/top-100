@@ -26,6 +26,7 @@ This version replaces the original 2017 Laravel app with a static site built fro
   - a trending-this-week ticker
   - animated stats
   - "Pick up where you left off"
+- **Thumbnails** for every pick: posters, artist photos, book covers, place photos, logos and phones from Wikipedia/Wikimedia Commons (`img` + `imgPage` in the data files). Picks without a good match show a coloured initials tile. Each item sheet credits its image source.
 - **Search everything** across all 1,000 picks and the category names, in English and Arabic. Press `/` or `Ctrl+K`. The empty search shows your recently viewed picks.
 - **Filter, sort and tag chips** on every category.
 - **Rate 1–10 and save to My list.** Both are stored in `localStorage`, so no account is needed. Your rating counts toward the community score you see.
@@ -77,7 +78,8 @@ Each `data/<category>.json` file is an array of objects:
 
 ```json
 { "rank": 1, "name": "Cairo Station", "nameAr": "باب الحديد", "meta": "1958 · Youssef Chahine",
-  "description": "One-line summary.", "rating": 9.6, "votes": 4821, "tags": ["Drama", "Classic"] }
+  "description": "One-line summary.", "rating": 9.6, "votes": 4821, "tags": ["Drama", "Classic"],
+  "img": "https://upload.wikimedia.org/…/320px-Poster.jpg", "imgPage": "https://en.wikipedia.org/wiki/Cairo_Station" }
 ```
 
 Keep `rank` running from 1 to 100 in order. Saved items and ratings are keyed by category + name, so they survive re-ranking.

@@ -10,7 +10,9 @@
     "tags": [
       "Pharaonic",
       "UNESCO"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/330px-Pyramids_of_the_Giza_Necropolis.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
   },
   {
     "rank": 2,
@@ -23,7 +25,9 @@
     "tags": [
       "Museum",
       "Pharaonic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Logo_of_the_Grand_Egyptian_Museum.svg/330px-Logo_of_the_Grand_Egyptian_Museum.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum"
   },
   {
     "rank": 3,
@@ -36,7 +40,9 @@
     "tags": [
       "Pharaonic",
       "Temple"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Temple_de_Louxor_68.jpg/330px-Temple_de_Louxor_68.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Karnak"
   },
   {
     "rank": 4,
@@ -49,7 +55,9 @@
     "tags": [
       "Pharaonic",
       "UNESCO"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg/330px-Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Abu_Simbel"
   },
   {
     "rank": 5,
@@ -62,7 +70,9 @@
     "tags": [
       "Pharaonic",
       "Tombs"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Luxor%2C_Tal_der_K%C3%B6nige_%281995%2C_860x605%29.jpg/330px-Luxor%2C_Tal_der_K%C3%B6nige_%281995%2C_860x605%29.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
   },
   {
     "rank": 6,
@@ -75,7 +85,9 @@
     "tags": [
       "Pharaonic",
       "Monument"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sphinx_with_the_third_pyramid.jpg/330px-Sphinx_with_the_third_pyramid.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
   },
   {
     "rank": 7,
@@ -88,7 +100,9 @@
     "tags": [
       "Pharaonic",
       "Temple"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/1550_bis_1070_v._Chr._ca._wurde_der_Tempel_von_Luxor_erbaut._01.jpg/330px-1550_bis_1070_v._Chr._ca._wurde_der_Tempel_von_Luxor_erbaut._01.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Luxor_Temple"
   },
   {
     "rank": 8,
@@ -101,7 +115,9 @@
     "tags": [
       "Market",
       "Islamic Cairo"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A_1.jpg/330px-%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A_1.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Khan_el-Khalili"
   },
   {
     "rank": 9,
@@ -114,7 +130,9 @@
     "tags": [
       "Museum",
       "Pharaonic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/1897_bis_1902_wurde_das_%C3%84gyptische_Museum_in_Kairo_gebaut._04.jpg/330px-1897_bis_1902_wurde_das_%C3%84gyptische_Museum_in_Kairo_gebaut._04.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Egyptian_Museum"
   },
   {
     "rank": 10,
@@ -127,7 +145,9 @@
     "tags": [
       "Oasis",
       "Desert"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%D9%8A%D9%88%D9%85_%D8%AC%D8%AF%D9%8A%D8%AF.jpg/330px-%D9%8A%D9%88%D9%85_%D8%AC%D8%AF%D9%8A%D8%AF.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Siwa_Oasis"
   },
   {
     "rank": 11,
@@ -153,7 +173,9 @@
     "tags": [
       "Nature",
       "Diving"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/%D8%A8%D9%88%D8%A7%D8%A8%D8%A7%D8%AA_%D9%85%D8%AD%D9%85%D9%8A%D9%87_%D8%B1%D8%A7%D8%B3_%D9%85%D8%AD%D9%85%D8%AF.png/330px-%D8%A8%D9%88%D8%A7%D8%A8%D8%A7%D8%AA_%D9%85%D8%AD%D9%85%D9%8A%D9%87_%D8%B1%D8%A7%D8%B3_%D9%85%D8%AD%D9%85%D8%AF.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park"
   },
   {
     "rank": 13,
@@ -166,7 +188,9 @@
     "tags": [
       "Desert",
       "Nature"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Al_Farafrah%2C_New_Valley_Governorate%2C_Egypt_-_panoramio_%2821%29.jpg/330px-Al_Farafrah%2C_New_Valley_Governorate%2C_Egypt_-_panoramio_%2821%29.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/White_Desert_National_Park"
   },
   {
     "rank": 14,
@@ -179,7 +203,9 @@
     "tags": [
       "Pharaonic",
       "Temple"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Templo_funerario_de_Hatshepsut%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_13.jpg/330px-Templo_funerario_de_Hatshepsut%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_13.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
   },
   {
     "rank": 15,
@@ -192,7 +218,9 @@
     "tags": [
       "Pharaonic",
       "Temple"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/1977_bis_1980_wurde_die_Tempel_auf_der_Insel_Philae_auf_die_h%C3%B6her_gelegene_Insel_Agilka_versetzt._01.jpg/330px-1977_bis_1980_wurde_die_Tempel_auf_der_Insel_Philae_auf_die_h%C3%B6her_gelegene_Insel_Agilka_versetzt._01.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Philae_temple_complex"
   },
   {
     "rank": 16,
@@ -205,7 +233,9 @@
     "tags": [
       "Monastery",
       "UNESCO"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Katharinenkloster_Sinai_BW_2.jpg/330px-Katharinenkloster_Sinai_BW_2.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Saint_Catherine's_Monastery"
   },
   {
     "rank": 17,
@@ -218,7 +248,9 @@
     "tags": [
       "Hiking",
       "Religious"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mount_Sinai_from_the_southwest.jpg/330px-Mount_Sinai_from_the_southwest.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Mount_Sinai"
   },
   {
     "rank": 18,
@@ -231,7 +263,9 @@
     "tags": [
       "Library",
       "Modern"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5e/Alexandria%27s_Bibliotheca.jpg/330px-Alexandria%27s_Bibliotheca.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina"
   },
   {
     "rank": 19,
@@ -244,7 +278,9 @@
     "tags": [
       "Islamic",
       "Fortress"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Flickr_-_HuTect_ShOts_-_Citadel_of_Salah_El.Din_and_Masjid_Muhammad_Ali_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_%D9%88%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_-_Cairo_-_Egypt_-_17_04_2010_%284%29.jpg/330px-thumbnail.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Cairo_Citadel"
   },
   {
     "rank": 20,
@@ -257,7 +293,9 @@
     "tags": [
       "Park",
       "Views"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Azhar_Park.jpg/330px-Azhar_Park.jpg",
+    "imgPage": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1"
   },
   {
     "rank": 21,
@@ -270,7 +308,9 @@
     "tags": [
       "Mosque",
       "Islamic Cairo"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mosqu%C3%A9e_Al-Azhar.jpg/330px-Mosqu%C3%A9e_Al-Azhar.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Al-Azhar_Mosque"
   },
   {
     "rank": 22,
@@ -283,7 +323,9 @@
     "tags": [
       "Mosque",
       "Islamic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%D8%AC%D8%A7%D9%85%D8%B9_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A.JPG/330px-%D8%AC%D8%A7%D9%85%D8%B9_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Muhammad_Ali_Mosque"
   },
   {
     "rank": 23,
@@ -309,7 +351,9 @@
     "tags": [
       "Fortress",
       "Seaside"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A_%D9%85%D9%86_%D8%A7%D9%84%D8%AC%D9%88.jpg/330px-%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A_%D9%85%D9%86_%D8%A7%D9%84%D8%AC%D9%88.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
   },
   {
     "rank": 25,
@@ -322,7 +366,9 @@
     "tags": [
       "Nature",
       "Lakes"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Wadi_El-Rayyan%2C_Fayoum%2C_Egypt_%283%29.jpg/330px-Wadi_El-Rayyan%2C_Fayoum%2C_Egypt_%283%29.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Wadi_El_Rayan"
   },
   {
     "rank": 26,
@@ -335,7 +381,9 @@
     "tags": [
       "UNESCO",
       "Fossils"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_whales_fossils_at_Wadi_El-Hitan%2C_Egypt_2017.jpg/330px-The_whales_fossils_at_Wadi_El-Hitan%2C_Egypt_2017.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Wadi_al_Hitan"
   },
   {
     "rank": 27,
@@ -348,7 +396,9 @@
     "tags": [
       "Pharaonic",
       "Temple"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kom_Ombo_Portal_04.jpg/330px-Kom_Ombo_Portal_04.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
   },
   {
     "rank": 28,
@@ -361,7 +411,9 @@
     "tags": [
       "Pharaonic",
       "Temple"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Temple_Edfou_Egypte.jpg/330px-Temple_Edfou_Egypte.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Temple_of_Edfu"
   },
   {
     "rank": 29,
@@ -374,7 +426,9 @@
     "tags": [
       "Pharaonic",
       "Temple"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Templo_funerario_de_Rams%C3%A9s_III%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_22.jpg/330px-Templo_funerario_de_Rams%C3%A9s_III%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_22.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Medinet_Habu"
   },
   {
     "rank": 30,
@@ -387,7 +441,9 @@
     "tags": [
       "Pharaonic",
       "Tombs"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Valley_of_the_Queens_by_Zureks.jpg/330px-Valley_of_the_Queens_by_Zureks.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Valley_of_the_Queens"
   },
   {
     "rank": 31,
@@ -400,7 +456,9 @@
     "tags": [
       "Pharaonic",
       "Monument"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Colossi_of_Memnon_May_2015_2.JPG/330px-Colossi_of_Memnon_May_2015_2.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Colossi_of_Memnon"
   },
   {
     "rank": 32,
@@ -426,7 +484,9 @@
     "tags": [
       "Islamic Cairo",
       "Historic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cairo%2C_madrasa_del_sultano_qalaun%2C_02.JPG/330px-Cairo%2C_madrasa_del_sultano_qalaun%2C_02.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Al-Mu'izz_Street"
   },
   {
     "rank": 34,
@@ -439,7 +499,9 @@
     "tags": [
       "Church",
       "Coptic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Kairo_Hanging_Church_BW_1.jpg/330px-Kairo_Hanging_Church_BW_1.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Hanging_Church"
   },
   {
     "rank": 35,
@@ -452,7 +514,9 @@
     "tags": [
       "Mosque",
       "Mamluk"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flickr_-_archer10_%28Dennis%29_-_Egypt-13A-061_%28cropped%29.jpg/330px-Flickr_-_archer10_%28Dennis%29_-_Egypt-13A-061_%28cropped%29.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan"
   },
   {
     "rank": 36,
@@ -465,7 +529,9 @@
     "tags": [
       "Mosque",
       "Islamic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Kairo_Ibn_Tulun_Moschee_BW_4.jpg/330px-Kairo_Ibn_Tulun_Moschee_BW_4.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun"
   },
   {
     "rank": 37,
@@ -478,7 +544,9 @@
     "tags": [
       "Museum",
       "Mummies"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b6/Nmec-logo-dec.jpg/330px-Nmec-logo-dec.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization"
   },
   {
     "rank": 38,
@@ -491,7 +559,9 @@
     "tags": [
       "Landmark",
       "Views"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Cairo_Tower_%2814795997855%29.jpg/330px-Cairo_Tower_%2814795997855%29.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Cairo_Tower"
   },
   {
     "rank": 39,
@@ -504,7 +574,9 @@
     "tags": [
       "Gardens",
       "Royal"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Motazah_palace_-_Alexandria.jpg/330px-Motazah_palace_-_Alexandria.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Montaza_Palace"
   },
   {
     "rank": 40,
@@ -530,7 +602,9 @@
     "tags": [
       "Roman",
       "Tombs"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/...Catacombsa.jpg/330px-...Catacombsa.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa"
   },
   {
     "rank": 42,
@@ -543,7 +617,9 @@
     "tags": [
       "Pharaonic",
       "Temple"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Dendera_7_977.PNG/330px-Dendera_7_977.PNG",
+    "imgPage": "https://en.wikipedia.org/wiki/Dendera_temple_complex"
   },
   {
     "rank": 43,
@@ -556,7 +632,9 @@
     "tags": [
       "Pharaonic",
       "Temple"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/AbydosFacade.jpg/330px-AbydosFacade.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Temple_of_Seti_I_(Abydos)"
   },
   {
     "rank": 44,
@@ -569,7 +647,9 @@
     "tags": [
       "Pharaonic",
       "Pyramids"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Dahshur_-_Red_Pyramid_-_Tourist_policemen_on_camel.JPG/330px-Dahshur_-_Red_Pyramid_-_Tourist_policemen_on_camel.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Dahshur"
   },
   {
     "rank": 45,
@@ -595,7 +675,9 @@
     "tags": [
       "Beach",
       "Snorkelling"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Giftun_Soraya01.JPG/330px-Giftun_Soraya01.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Giftun_Islands"
   },
   {
     "rank": 47,
@@ -608,7 +690,9 @@
     "tags": [
       "Beach",
       "Nightlife"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Naama_Bay_R01.jpg/330px-Naama_Bay_R01.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Naama_Bay"
   },
   {
     "rank": 48,
@@ -621,7 +705,9 @@
     "tags": [
       "Resort",
       "Beach"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/El_Gouna_%2C_Egypt.jpg/330px-El_Gouna_%2C_Egypt.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/El_Gouna"
   },
   {
     "rank": 49,
@@ -647,7 +733,9 @@
     "tags": [
       "Hiking",
       "Nature"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Coloured_canyon_sinai.JPG/330px-Coloured_canyon_sinai.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Coloured_Canyon"
   },
   {
     "rank": 51,
@@ -660,7 +748,9 @@
     "tags": [
       "Desert",
       "Nature"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Black_Desert.jpg/330px-Black_Desert.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Black_Desert_(Egypt)"
   },
   {
     "rank": 52,
@@ -673,7 +763,9 @@
     "tags": [
       "Oasis",
       "Desert"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bahariya-oasis.jpg/330px-Bahariya-oasis.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Bahariya_Oasis"
   },
   {
     "rank": 53,
@@ -686,7 +778,9 @@
     "tags": [
       "Oasis",
       "Historic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Dakhla_Oasis_view_%28May_2007%29.jpg/330px-Dakhla_Oasis_view_%28May_2007%29.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Dakhla_Oasis"
   },
   {
     "rank": 54,
@@ -699,7 +793,9 @@
     "tags": [
       "Oasis",
       "Historic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Temple_of_Hibis.jpg/330px-Temple_of_Hibis.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Kharga_Oasis"
   },
   {
     "rank": 55,
@@ -712,7 +808,9 @@
     "tags": [
       "Lake",
       "Cruise"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Lake_Nasser_Vista.jpg/330px-Lake_Nasser_Vista.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Lake_Nasser"
   },
   {
     "rank": 56,
@@ -725,7 +823,9 @@
     "tags": [
       "Pharaonic",
       "Monument"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Obelisco_inacabado%2C_Asu%C3%A1n%2C_Egipto%2C_2022-04-01%2C_DD_153.jpg/330px-Obelisco_inacabado%2C_Asu%C3%A1n%2C_Egipto%2C_2022-04-01%2C_DD_153.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Unfinished_obelisk"
   },
   {
     "rank": 57,
@@ -738,7 +838,9 @@
     "tags": [
       "Landmark",
       "Engineering"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/BarragemAssu%C3%A3o.jpg/330px-BarragemAssu%C3%A3o.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Aswan_High_Dam"
   },
   {
     "rank": 58,
@@ -751,7 +853,9 @@
     "tags": [
       "Island",
       "Nile"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Aswan%2C_Elephantine%2C_west_bank%2C_Egypt%2C_Oct_2004.jpg/330px-Aswan%2C_Elephantine%2C_west_bank%2C_Egypt%2C_Oct_2004.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Elephantine"
   },
   {
     "rank": 59,
@@ -764,7 +868,9 @@
     "tags": [
       "Gardens",
       "Nile"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Aswan_Botanical_Garden_09.jpg/330px-Aswan_Botanical_Garden_09.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/El_Nabatat_Island"
   },
   {
     "rank": 60,
@@ -777,7 +883,9 @@
     "tags": [
       "Pharaonic",
       "Nubian"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/The_Temple_of_Kalabsha_by_Dennis_G._Jarvis.jpg/330px-The_Temple_of_Kalabsha_by_Dennis_G._Jarvis.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Temple_of_Kalabsha"
   },
   {
     "rank": 61,
@@ -790,7 +898,9 @@
     "tags": [
       "Museum",
       "Pharaonic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Luxor_Museum_1.JPG/330px-Luxor_Museum_1.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Luxor_Museum"
   },
   {
     "rank": 62,
@@ -803,7 +913,9 @@
     "tags": [
       "Pharaonic",
       "Temple"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/SFEC_AEH_-ThebesNecropolis-2010-RamsesII-021.jpg/330px-SFEC_AEH_-ThebesNecropolis-2010-RamsesII-021.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Ramesseum"
   },
   {
     "rank": 63,
@@ -816,7 +928,9 @@
     "tags": [
       "Pharaonic",
       "Tombs"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Deir_el-Medina%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_18.jpg/330px-Deir_el-Medina%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_18.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Deir_el-Medina"
   },
   {
     "rank": 64,
@@ -829,7 +943,9 @@
     "tags": [
       "Museum",
       "Coptic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Kairo_-_Altkairo_05.jpg/330px-Kairo_-_Altkairo_05.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Coptic_Museum"
   },
   {
     "rank": 65,
@@ -842,7 +958,9 @@
     "tags": [
       "Synagogue",
       "Historic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Ben_Ezra_Synagogue-1.jpg/330px-Ben_Ezra_Synagogue-1.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue"
   },
   {
     "rank": 66,
@@ -868,7 +986,9 @@
     "tags": [
       "Church",
       "Coptic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Samaan_Monastery.jpg/330px-Samaan_Monastery.jpg",
+    "imgPage": "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3_%D8%B3%D9%85%D8%B9%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D8%B1%D8%A7%D8%B2"
   },
   {
     "rank": 68,
@@ -881,7 +1001,9 @@
     "tags": [
       "Palace",
       "Architecture"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/The_exterior_of_the_Baron_Empain_palace.jpg/330px-The_exterior_of_the_Baron_Empain_palace.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Baron_Empain_Palace"
   },
   {
     "rank": 69,
@@ -894,7 +1016,9 @@
     "tags": [
       "Palace",
       "Museum"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/A_Room_in_Mohamed_ali_Palace.jpg/330px-A_Room_in_Mohamed_ali_Palace.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Manial_Palace_and_Museum"
   },
   {
     "rank": 70,
@@ -907,7 +1031,9 @@
     "tags": [
       "Palace",
       "Museum"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Abdeen_Palace.jpg/330px-Abdeen_Palace.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Abdeen_Palace"
   },
   {
     "rank": 71,
@@ -920,7 +1046,9 @@
     "tags": [
       "Museum",
       "Islamic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/GD-EG-Caire-Mus%C3%A9eIslam001.JPG/330px-GD-EG-Caire-Mus%C3%A9eIslam001.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo"
   },
   {
     "rank": 72,
@@ -933,7 +1061,9 @@
     "tags": [
       "Museum",
       "Ottoman"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Kairo_Gayer_Anderson_Museum_BW_3.jpg/330px-Kairo_Gayer_Anderson_Museum_BW_3.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Gayer-Anderson_Museum"
   },
   {
     "rank": 73,
@@ -946,7 +1076,9 @@
     "tags": [
       "Islamic Cairo",
       "Gate"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bab_Zuwayla_Cairo_12_0864.jpg/330px-Bab_Zuwayla_Cairo_12_0864.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Bab_Zuwayla"
   },
   {
     "rank": 74,
@@ -959,7 +1091,9 @@
     "tags": [
       "Mosque",
       "Religious"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/%D8%B3%D8%A7%D8%AD%D8%A9_%D9%88%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg/330px-%D8%B3%D8%A7%D8%AD%D8%A9_%D9%88%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Al-Hussein_Mosque"
   },
   {
     "rank": 75,
@@ -972,7 +1106,9 @@
     "tags": [
       "WWII",
       "Memorial"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/El_alamein_063_p72b.jpg/330px-El_alamein_063_p72b.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Italian_War_Memorial_at_El_Alamein"
   },
   {
     "rank": 76,
@@ -998,7 +1134,9 @@
     "tags": [
       "Beach",
       "Mediterranean"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/AgibaBeach.jpg/330px-AgibaBeach.jpg",
+    "imgPage": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B7%D8%A6_%D8%B9%D8%AC%D9%8A%D8%A8%D8%A9"
   },
   {
     "rank": 78,
@@ -1011,7 +1149,9 @@
     "tags": [
       "Historic",
       "Oasis"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/SiwaShaliEastSide.jpg/330px-SiwaShaliEastSide.jpg",
+    "imgPage": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B4%D8%A7%D9%84%D9%8A"
   },
   {
     "rank": 79,
@@ -1024,7 +1164,9 @@
     "tags": [
       "Lake",
       "Birdwatching"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Satellite_image_of_the_Faiyum_Oasis.jpg/330px-Satellite_image_of_the_Faiyum_Oasis.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Lake_Moeris"
   },
   {
     "rank": 80,
@@ -1050,7 +1192,9 @@
     "tags": [
       "Nature",
       "Snorkelling"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Blue_Lagoon_South_Sinai.jpg/330px-Blue_Lagoon_South_Sinai.jpg",
+    "imgPage": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A3%D8%A8%D9%88_%D8%AC%D8%A7%D9%84%D9%88%D9%85"
   },
   {
     "rank": 82,
@@ -1063,7 +1207,9 @@
     "tags": [
       "Island",
       "Fortress"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Aqaba_Castle.jpg/330px-Aqaba_Castle.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Pharaoh's_Island"
   },
   {
     "rank": 83,
@@ -1076,7 +1222,9 @@
     "tags": [
       "Nature",
       "Hiking"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Wadi_Degla_-_Egypt.jpg/330px-Wadi_Degla_-_Egypt.jpg",
+    "imgPage": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D8%AF%D8%AC%D9%84%D8%A9"
   },
   {
     "rank": 84,
@@ -1089,7 +1237,9 @@
     "tags": [
       "Neighbourhood",
       "Culture"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Zamalek_Arial.jpg/330px-Zamalek_Arial.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Zamalek"
   },
   {
     "rank": 85,
@@ -1102,7 +1252,9 @@
     "tags": [
       "Neighbourhood",
       "Architecture"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Suar%C3%A8s_Palace_at_Mostafa_Kamel_Square_in_Cairo_in_2017.jpg/330px-Suar%C3%A8s_Palace_at_Mostafa_Kamel_Square_in_Cairo_in_2017.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Downtown_Cairo"
   },
   {
     "rank": 86,
@@ -1115,7 +1267,9 @@
     "tags": [
       "Seaside",
       "Promenade"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Corniche_of_Alexandria.jpg/330px-Corniche_of_Alexandria.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Alexandria_Corniche"
   },
   {
     "rank": 87,
@@ -1128,7 +1282,9 @@
     "tags": [
       "Landmark",
       "Seaside"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Stanley_Bridge_4K.jpg/330px-Stanley_Bridge_4K.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Stanley_(neighborhood)"
   },
   {
     "rank": 88,
@@ -1141,7 +1297,9 @@
     "tags": [
       "Museum",
       "History"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/GD-EG-Alex-Mus%C3%A9eNat040.JPG/330px-GD-EG-Alex-Mus%C3%A9eNat040.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Alexandria_National_Museum"
   },
   {
     "rank": 89,
@@ -1154,7 +1312,9 @@
     "tags": [
       "Roman",
       "Monument"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/AlexSarapeionPompeysPillar.jpg/330px-AlexSarapeionPompeysPillar.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Pompey's_Pillar"
   },
   {
     "rank": 90,
@@ -1167,7 +1327,9 @@
     "tags": [
       "Monastery",
       "Coptic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/MonasteroAntonio2.jpg/330px-MonasteroAntonio2.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Anthony"
   },
   {
     "rank": 91,
@@ -1180,7 +1342,9 @@
     "tags": [
       "Monastery",
       "Coptic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Deir_as_Suriani.jpg/330px-Deir_as_Suriani.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Wadi_El_Natrun"
   },
   {
     "rank": 92,
@@ -1193,7 +1357,9 @@
     "tags": [
       "Mosque",
       "Historic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%D8%AC%D8%A7%D9%85%D8%B9_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5.jpg/330px-%D8%AC%D8%A7%D9%85%D8%B9_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Amr_ibn_al-As_Mosque"
   },
   {
     "rank": 93,
@@ -1219,7 +1385,9 @@
     "tags": [
       "Marina",
       "Nightlife"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Hurghada_Hotels_R03.jpg/330px-Hurghada_Hotels_R03.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Hurghada"
   },
   {
     "rank": 95,
@@ -1232,7 +1400,9 @@
     "tags": [
       "Nature",
       "Wildlife"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Wadi_el_Gemal_National_Red_Sea.jpg/330px-Wadi_el_Gemal_National_Red_Sea.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park"
   },
   {
     "rank": 96,
@@ -1258,7 +1428,9 @@
     "tags": [
       "Pharaonic",
       "Archaeology"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Small_aten_temple.jpg/330px-Small_aten_temple.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Amarna"
   },
   {
     "rank": 98,
@@ -1271,7 +1443,9 @@
     "tags": [
       "Pharaonic",
       "Tombs"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Exterior_view_of_tombs_of_Khety_and_Barquet_III.JPG/330px-Exterior_view_of_tombs_of_Khety_and_Barquet_III.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Beni_Hasan"
   },
   {
     "rank": 99,
@@ -1284,7 +1458,9 @@
     "tags": [
       "Mosque",
       "Royal"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A.jpg/330px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Al-Rifa'i_Mosque"
   },
   {
     "rank": 100,
@@ -1297,6 +1473,8 @@
     "tags": [
       "Family",
       "Pharaonic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Pharaonic_Village.jpg/330px-Pharaonic_Village.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Pharaonic_Village"
   }
 ]

@@ -1,0 +1,92 @@
+/* =====================================================================
+   Arabic / right-to-left. Flex and grid layouts mirror on their own;
+   this file fixes physical left/right offsets, mirrors directional
+   icons, and adjusts type for Arabic (Cairo font, no letter-spacing).
+   ===================================================================== */
+:root {
+  --font: 'Archivo', 'Cairo', system-ui, -apple-system, 'Segoe UI', 'Noto Sans Arabic', sans-serif;
+  --display: 'Archivo', 'Cairo', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', 'Cairo', ui-monospace, Consolas, monospace;
+}
+.ar { font-family: 'Cairo', 'Noto Naskh Arabic', 'Segoe UI', var(--font); }
+[lang="ar"] .ar { font-family: var(--font); }
+
+/* type: Arabic must never be letter-spaced or case-transformed */
+[lang="ar"] body { font-family: 'Cairo', var(--font); }
+[lang="ar"] h1, [lang="ar"] h2, [lang="ar"] h3, [lang="ar"] .big, [lang="ar"] .brand, [lang="ar"] .btn,
+[lang="ar"] .tile__name, [lang="ar"] .daily__name, [lang="ar"] .spot__name { font-family: 'Cairo', var(--display); }
+[lang="ar"] * { letter-spacing: 0 !important; }
+[lang="ar"] h1, [lang="ar"] h2, [lang="ar"] .big { line-height: 1.3; }
+[lang="ar"] .intro h1 { line-height: 1.2; }
+[lang="ar"] .eyebrow, [lang="ar"] .tags li, [lang="ar"] .chip, [lang="ar"] .tile__more, [lang="ar"] .listing__label,
+[lang="ar"] .spot__label, [lang="ar"] .numbers__item span:last-child { font-family: 'Cairo', var(--mono); font-weight: 700; font-size: .85rem; }
+[lang="ar"] .sticker { font-family: 'Cairo', var(--mono); font-size: .9rem; line-height: 1.5; }
+[lang="ar"] .scrub .w { margin: 0; }
+
+/* directional icons point the other way */
+[dir="rtl"] .ico-arrowRight, [dir="rtl"] .ico-arrowLeft, [dir="rtl"] .ico-chevronRight, [dir="rtl"] .ico-chevronLeft { scale: -1 1; }
+[dir="rtl"] .tile:hover .tile__more .ico { transform: translateX(-4px); }
+
+/* full-bleed slabs: set both margins so RTL doesn't drop the left one */
+.slab { margin-right: calc(50% - 50vw); }
+
+/* shell */
+[dir="rtl"] .skip { left: auto; right: 12px; }
+[dir="rtl"] .topbar__actions { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .searchbtn { text-align: right; }
+.langbtn { font: 800 .95rem 'Cairo', var(--display); }
+.langbtn[lang="en"] { font-family: var(--display); font-size: .8rem; }
+
+/* cards, rows, palette, sheet */
+[dir="rtl"] .card__name { padding-right: 0; padding-left: 44px; }
+[dir="rtl"] .card__lead { padding-right: 0; padding-left: 44px; }
+[dir="rtl"] .card .heart { right: auto; left: 14px; }
+[dir="rtl"] .card__votes { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .pill { margin-right: 0; margin-left: 6px; }
+[dir="rtl"] .row .ar { margin-left: 0; margin-right: 8px; }
+[dir="rtl"] .palette__text .ar { margin-left: 0; margin-right: 6px; }
+[dir="rtl"] .palette__head { padding-right: 0; padding-left: 10px; }
+[dir="rtl"] .sheet__art { right: auto; left: -10%; scale: -1 1; }
+[dir="rtl"] .sheet__head h2 { padding-right: 0; padding-left: 10%; }
+[dir="rtl"] .field--select select { padding-right: 0; padding-left: 4px; }
+@media (max-width: 520px) {
+  [dir="rtl"] .card--md .card__name { padding-right: 0; padding-left: 30px; }
+  [dir="rtl"] .card--md .heart { right: auto; left: 10px; }
+}
+
+/* decorative art mirrors to the other side */
+[dir="rtl"] .tile__art { right: auto; left: -12%; scale: -1 1; }
+[dir="rtl"] .hero__art { scale: -1 1; }
+@media (max-width: 760px) { [dir="rtl"] .hero__art { right: auto; left: -14%; } }
+
+/* home extras */
+[dir="rtl"] .daily__art { right: auto; left: -30px; scale: -1 1; }
+[dir="rtl"] .thumb--daily { right: auto; left: 22px; rotate: -3deg; }
+[dir="rtl"] .daily:has(.thumb--daily) .daily__name, [dir="rtl"] .daily:has(.thumb--daily) .daily__desc { padding-right: 0; padding-left: clamp(120px, 19vw, 190px); }
+[dir="rtl"] .daily__btns { margin-left: 0; margin-right: auto; }
+@media (max-width: 560px) {
+  [dir="rtl"] .thumb--daily { left: auto; }
+  [dir="rtl"] .daily:has(.thumb--daily) .daily__name, [dir="rtl"] .daily:has(.thumb--daily) .daily__desc { padding-left: 0; }
+  [dir="rtl"] .daily__btns { margin-right: 0; }
+}
+[dir="rtl"] .tot__opt { text-align: right; }
+[dir="rtl"] .steps__list span { text-align: right; }
+[dir="rtl"] .trend__lane { animation-name: marquee-rtl; }
+@keyframes marquee-rtl { to { transform: translateX(calc(100% + 10px)); } }
+
+/* stages */
+[dir="rtl"] .spot__top .heart { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .spot__nav { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .cin__frame { text-align: right; }
+[dir="rtl"] .tv__ch { right: auto; left: 20px; }
+[dir="rtl"] .dj__deck { direction: ltr; }        /* keep the tonearm on the record */
+[dir="rtl"] .dj__now { direction: rtl; text-align: right; padding-left: 18px; }
+[dir="rtl"] .sleeve { text-align: right; }
+[dir="rtl"] .sleeve__rank { left: auto; right: 10px; }
+[dir="rtl"] .pass { text-align: right; }
+[dir="rtl"] .pass__stub { border-left: 0; border-right: 2px dashed #d8cdbf; }
+[dir="rtl"] .stage .menu__item { text-align: right; }
+[dir="rtl"] .stage .chalk__item { text-align: right; }
+[dir="rtl"] .fridge__handle { right: auto; left: -6px; }
+[dir="rtl"] .appicon__badge { right: auto; left: -6px; }
+[dir="rtl"] .pass__route .ico { scale: -1 1; }

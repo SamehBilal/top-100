@@ -123,11 +123,58 @@ function wakeEyes() {
   eyesLoop = requestAnimationFrame(tick);
 }
 
+
+/* ---------- horizontal scrollers: arrows + scrollbar only while scrolling ---------- */
+const ARROW_L = '<svg class="ico ico-chevronLeft" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>';
+const ARROW_R = '<svg class="ico ico-chevronRight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
+function enhanceScrollers() {
+  document.querySelectorAll('.scroller:not([data-arrows])').forEach(sc => {
+    sc.dataset.arrows = '1';
+    const wrap = document.createElement('div');
+    wrap.className = 'scroller-wrap';
+    sc.replaceWith(wrap);
+    wrap.append(sc);
+    const rtl = () => getComputedStyle(sc).direction === 'rtl';
+    const mk = (dir, svg, label) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = `scroller__arrow scroller__arrow--${dir}`;
+      b.setAttribute('aria-label', label);
+      b.innerHTML = svg;
+      b.addEventListener('click', () => {
+        const step = Math.max(240, sc.clientWidth * 0.85) * (dir === 'next' ? 1 : -1) * (rtl() ? -1 : 1);
+        sc.scrollBy({ left: step, behavior: reduce ? 'auto' : 'smooth' });
+      });
+      wrap.append(b);
+      return b;
+    };
+    const ar = document.documentElement.lang === 'ar';
+    const prev = mk('prev', ARROW_L, ar ? 'السابق' : 'Scroll back');
+    const next = mk('next', ARROW_R, ar ? 'التالي' : 'Scroll forward');
+    let hideTimer;
+    const update = () => {
+      const max = sc.scrollWidth - sc.clientWidth;
+      const pos = Math.abs(sc.scrollLeft);           // negative in RTL
+      prev.classList.toggle('is-off', pos <= 4);
+      next.classList.toggle('is-off', pos >= max - 4);
+    };
+    sc.addEventListener('scroll', () => {
+      update();
+      sc.classList.add('is-scrolling');
+      clearTimeout(hideTimer);
+      hideTimer = setTimeout(() => sc.classList.remove('is-scrolling'), 900);
+    }, { passive: true });
+    new ResizeObserver(update).observe(sc);
+    new MutationObserver(update).observe(sc, { childList: true });
+    update();
+  });
+}
+
 /* ---------- wiring ---------- */
 export function initMotion() {
   document.documentElement.classList.add('motion');
   if (reduce) document.documentElement.classList.add('reduce');
-  const refresh = () => { reveal(); if (!reduce) { collectScrubs(); paintScrubs(); paintHero(); wakeEyes(); } };
+  const refresh = () => { reveal(); enhanceScrollers(); if (!reduce) { collectScrubs(); paintScrubs(); paintHero(); wakeEyes(); } };
   let pending = false;
   new MutationObserver(() => {
     if (pending) return;

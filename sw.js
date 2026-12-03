@@ -1,6 +1,6 @@
 // Top 100 service worker: precached app shell + data, offline-first.
 // Bump VERSION whenever you change any file so clients pick up the update.
-const VERSION = 'v1.3.0';
+const VERSION = 'v1.5.0';
 const CACHE = `top100-${VERSION}`;
 const RUNTIME = `top100-runtime-${VERSION}`;
 
@@ -12,9 +12,11 @@ const PRECACHE = [
   'css/styles.css',
   'css/stages.css',
   'css/theme.css',
+  'css/rtl.css',
   'js/app.js',
   'js/stages.js',
   'js/motion.js',
+  'js/i18n.js',
   'js/icons.js',
   'js/categories.js',
   'assets/fonts/nexa-bold.woff2',
@@ -49,7 +51,8 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   // Google Fonts (Archivo, JetBrains Mono): cache first so the look survives offline.
-  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
+  // Item thumbnails from Wikimedia and fonts from Google: cache first so they survive offline.
+  if (url.hostname === 'upload.wikimedia.org' || url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
     event.respondWith((async () => {
       const cache = await caches.open(RUNTIME);
       const hit = await cache.match(req);

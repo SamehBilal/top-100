@@ -10,7 +10,9 @@
     "tags": [
       "Messaging",
       "Calls"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/WhatsApp_Logo_green.svg/330px-WhatsApp_Logo_green.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/WhatsApp"
   },
   {
     "rank": 2,
@@ -23,7 +25,9 @@
     "tags": [
       "Social",
       "News"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Facebook_Messenger_logo_2025.svg/330px-Facebook_Messenger_logo_2025.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Facebook_Messenger"
   },
   {
     "rank": 3,
@@ -36,7 +40,9 @@
     "tags": [
       "Video",
       "Entertainment"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Youtube_interface%2C_showing_search_results_of_Burger_Recipe.png/330px-Youtube_interface%2C_showing_search_results_of_Burger_Recipe.png",
+    "imgPage": "https://en.wikipedia.org/wiki/YouTube"
   },
   {
     "rank": 4,
@@ -49,7 +55,9 @@
     "tags": [
       "Video",
       "Social"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Censorship_of_Tik_Tok.svg/330px-Censorship_of_Tik_Tok.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Censorship_of_TikTok"
   },
   {
     "rank": 5,
@@ -62,7 +70,9 @@
     "tags": [
       "Social",
       "Photos"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Instagram_screenshot_for_Wikipedia_taken_27_October_2026.png/330px-Instagram_screenshot_for_Wikipedia_taken_27_October_2026.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Instagram"
   },
   {
     "rank": 6,
@@ -101,7 +111,9 @@
     "tags": [
       "Messaging",
       "Calls"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Facebook_Messenger_logo_2025.svg/330px-Facebook_Messenger_logo_2025.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Facebook_Messenger"
   },
   {
     "rank": 9,
@@ -114,7 +126,9 @@
     "tags": [
       "Navigation",
       "Maps"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Google_Maps_icon_%282026%29.svg/330px-Google_Maps_icon_%282026%29.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Google_Maps"
   },
   {
     "rank": 10,
@@ -166,7 +180,9 @@
     "tags": [
       "Messaging",
       "Channels"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Western_Union_Telegram_RCC_Eisenhower_Sept_26_1955.jpg/330px-Western_Union_Telegram_RCC_Eisenhower_Sept_26_1955.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Telegram"
   },
   {
     "rank": 14,
@@ -192,7 +208,9 @@
     "tags": [
       "Rides",
       "Transport"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Uber_offices%2C_Mission_Bay_%28July_2020%29_-2.jpg/330px-Uber_offices%2C_Mission_Bay_%28July_2020%29_-2.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Uber"
   },
   {
     "rank": 16,
@@ -218,7 +236,9 @@
     "tags": [
       "AI",
       "Productivity"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/OpenAI_logo_2025_%28symbol%29.svg/330px-OpenAI_logo_2025_%28symbol%29.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/ChatGPT"
   },
   {
     "rank": 18,
@@ -244,7 +264,9 @@
     "tags": [
       "Shopping",
       "E-commerce"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Jamie_Noon_cropped.jpg/330px-Jamie_Noon_cropped.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Jamie_Noon"
   },
   {
     "rank": 20,
@@ -335,7 +357,9 @@
     "tags": [
       "Streaming",
       "Arabic"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Abdulla_Shahid_Foreign_Minister_of_the_Maldives_in_2023_%28cropped%29.jpg/330px-Abdulla_Shahid_Foreign_Minister_of_the_Maldives_in_2023_%28cropped%29.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Abdulla_Shahid"
   },
   {
     "rank": 27,
@@ -374,7 +398,9 @@
     "tags": [
       "Streaming",
       "Movies"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/101_Albright_Way.jpg/330px-101_Albright_Way.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Netflix%2C_Inc."
   },
   {
     "rank": 30,
@@ -387,7 +413,9 @@
     "tags": [
       "Music",
       "Podcasts"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Spotify_HK_Stockholm.jpg/330px-Spotify_HK_Stockholm.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Spotify"
   },
   {
     "rank": 31,
@@ -413,7 +441,9 @@
     "tags": [
       "Grocery",
       "Quick"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Rabbit_r1_%28Booredatwork.com%29_04.png/330px-Rabbit_r1_%28Booredatwork.com%29_04.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Rabbit_r1"
   },
   {
     "rank": 33,
@@ -439,7 +469,9 @@
     "tags": [
       "Rides",
       "Transport"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Yango_%28entreprise%29.png/330px-Yango_%28entreprise%29.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Yango_Group"
   },
   {
     "rank": 35,
@@ -699,7 +731,9 @@
     "tags": [
       "Telecom",
       "Account"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Etisalat_EN_Logo.svg/330px-Etisalat_EN_Logo.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Etisalat_Egypt"
   },
   {
     "rank": 55,
@@ -712,7 +746,9 @@
     "tags": [
       "Utilities",
       "Language"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Google_Translate_screenshot.png/330px-Google_Translate_screenshot.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Google_Translate"
   },
   {
     "rank": 56,
@@ -725,7 +761,9 @@
     "tags": [
       "Email",
       "Productivity"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Gmail_icon_%282026%29.svg/330px-Gmail_icon_%282026%29.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Gmail"
   },
   {
     "rank": 57,
@@ -738,7 +776,9 @@
     "tags": [
       "Browser",
       "Web"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/330px-Google_Chrome_icon_%28February_2022%29.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Google_Chrome"
   },
   {
     "rank": 58,
@@ -751,7 +791,9 @@
     "tags": [
       "Meetings",
       "Education"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Zoom_participants_Bubrikh_readings_2020_conference.png/330px-Zoom_participants_Bubrikh_readings_2020_conference.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Zoom_(software)"
   },
   {
     "rank": 59,
@@ -764,7 +806,9 @@
     "tags": [
       "Work",
       "Meetings"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Microsoft_Office_Teams_%282025%E2%80%93present%29.svg/330px-Microsoft_Office_Teams_%282025%E2%80%93present%29.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Microsoft_Teams"
   },
   {
     "rank": 60,
@@ -777,7 +821,9 @@
     "tags": [
       "Meetings",
       "Work"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Vendredi_midi_c%27est_Wiki_du_9_ao%C3%BBt_2024_01.png/330px-Vendredi_midi_c%27est_Wiki_du_9_ao%C3%BBt_2024_01.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Google_Meet"
   },
   {
     "rank": 61,
@@ -803,7 +849,9 @@
     "tags": [
       "News",
       "Social"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/X_%28formerly_Twitter%29_logo_late_2025.svg/330px-X_%28formerly_Twitter%29_logo_late_2025.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/X_(social_network)"
   },
   {
     "rank": 63,
@@ -816,7 +864,9 @@
     "tags": [
       "Careers",
       "Networking"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pulse_%28LinkedIn%29_logo.png/330px-Pulse_%28LinkedIn%29_logo.png",
+    "imgPage": "https://en.wikipedia.org/wiki/LinkedIn_Pulse"
   },
   {
     "rank": 64,
@@ -829,7 +879,9 @@
     "tags": [
       "Social",
       "Text"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Threads.ing.jpg/330px-Threads.ing.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Threads_(social_network)"
   },
   {
     "rank": 65,
@@ -842,7 +894,9 @@
     "tags": [
       "Fashion",
       "Shopping"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Rocco_Robert_Shein_%2806-09-2022%29.jpg/330px-Rocco_Robert_Shein_%2806-09-2022%29.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Rocco_Robert_Shein"
   },
   {
     "rank": 66,
@@ -855,7 +909,9 @@
     "tags": [
       "Shopping",
       "Global"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Aliexpress_in_Katowice%2C_Poland%2C_2020.jpg/330px-Aliexpress_in_Katowice%2C_Poland%2C_2020.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/AliExpress"
   },
   {
     "rank": 67,
@@ -933,7 +989,9 @@
     "tags": [
       "Design",
       "Creativity"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bb/Canva_Logo.svg/330px-Canva_Logo.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Canva"
   },
   {
     "rank": 73,
@@ -959,7 +1017,9 @@
     "tags": [
       "Storage",
       "Productivity"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Google_Drive_icon_%282026%29.svg/330px-Google_Drive_icon_%282026%29.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Google_Drive"
   },
   {
     "rank": 75,
@@ -972,7 +1032,9 @@
     "tags": [
       "AI",
       "Productivity"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Google_Gemini_Screenshot_%282026%29.png/330px-Google_Gemini_Screenshot_%282026%29.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Google_Gemini"
   },
   {
     "rank": 76,
@@ -1011,7 +1073,9 @@
     "tags": [
       "Wallet",
       "Payments"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Koisque_Orange_Money_Cameroun.jpg/330px-Koisque_Orange_Money_Cameroun.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Orange_Money"
   },
   {
     "rank": 79,
@@ -1050,7 +1114,9 @@
     "tags": [
       "Delivery",
       "Courier"
-    ]
+    ],
+    "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/MrsoolLogo.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Mrsool"
   },
   {
     "rank": 82,
@@ -1167,7 +1233,9 @@
     "tags": [
       "Photos",
       "Storage"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Google_Photos_%282025%2C_no_background%29.svg/330px-Google_Photos_%282025%2C_no_background%29.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Google_Photos"
   },
   {
     "rank": 91,
@@ -1193,7 +1261,9 @@
     "tags": [
       "Messaging",
       "Calls"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Viber_icon.svg/330px-Viber_icon.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Viber"
   },
   {
     "rank": 93,
@@ -1219,7 +1289,9 @@
     "tags": [
       "Travel",
       "Hotels"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Booking.com_HQ.jpg/330px-Booking.com_HQ.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Booking.com"
   },
   {
     "rank": 95,
@@ -1245,7 +1317,9 @@
     "tags": [
       "Email",
       "Work"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Microsoft_Outlook_Icon_%282025%E2%80%93present%29.svg/330px-Microsoft_Outlook_Icon_%282025%E2%80%93present%29.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Microsoft_Outlook"
   },
   {
     "rank": 97,
@@ -1258,7 +1332,9 @@
     "tags": [
       "AI",
       "Productivity"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Microsoft-copilot-2026-seeklogo.svg/330px-Microsoft-copilot-2026-seeklogo.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Microsoft_Copilot"
   },
   {
     "rank": 98,
@@ -1271,7 +1347,9 @@
     "tags": [
       "Education",
       "Skills"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Udemy_logo.svg/330px-Udemy_logo.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Udemy"
   },
   {
     "rank": 99,
@@ -1284,7 +1362,9 @@
     "tags": [
       "Travel",
       "Stays"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/888_Brannan%2C_San_Francisco%2C_2016.jpg/330px-888_Brannan%2C_San_Francisco%2C_2016.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Airbnb"
   },
   {
     "rank": 100,

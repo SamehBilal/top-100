@@ -18,7 +18,7 @@ const hue = s => hash(s) % 360;
 const first = s => String(s || '').split(' · ')[0];
 const last = s => { const p = String(s || '').split(' · '); return p[p.length - 1]; };
 const initials = s => String(s).replace(/\(.*?\)/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase();
-const pickAttrs = (it, extra = '') => `type="button" data-pick="${it.rank}" aria-label="#${it.rank} ${H.esc(it.name)}" ${extra}`;
+const pickAttrs = (it, extra = '') => `type="button" data-pick="${it.rank}" aria-label="#${it.rank} ${H.esc(H.nm(it))}" ${extra}`;
 
 // Brand colours where we know them; everything else gets a stable colour from its name.
 const BRAND = {
@@ -43,22 +43,23 @@ const isHot = it => /hot/i.test(it.meta) && !/cold/i.test(it.meta);
 function spotlight(it, c) {
   const comm = H.community(it);
   const mine = H.state.ratings[it.key];
-  const label = it.rank === 1 ? 'Number one' : it.rank <= 3 ? 'On the podium' : 'In the top 10';
+  const label = H.t(it.rank === 1 ? 'Number one' : it.rank <= 3 ? 'On the podium' : 'In the top 10');
   return `
+    ${H.thumb(it, 'thumb--spot')}
     <div class="spot__top"><span class="spot__rank">#${it.rank}</span><span class="spot__label">${label}</span>${H.heartBtn(it)}</div>
-    <h3 class="spot__name"><a href="${H.itemHref(it)}">${H.esc(it.name)}</a></h3>
-    ${H.ar(it.nameAr)}
-    <p class="spot__meta">${H.esc(it.meta)}</p>
-    <p class="spot__desc">${H.esc(it.description)}</p>
+    <h3 class="spot__name"><a href="${H.itemHref(it)}">${H.esc(H.nm(it))}</a></h3>
+    ${H.subName(it)}
+    <p class="spot__meta"${H.en()}>${H.esc(it.meta)}</p>
+    <p class="spot__desc"${H.en()}>${H.esc(it.description)}</p>
     <div class="spot__score">
       <span class="spot__big">${H.icon('star', 'ico--fill')}<b data-spot-score>${comm.rating.toFixed(1)}</b></span>
-      <span class="spot__votes">${H.fmt(comm.votes)} votes${mine ? ` · <b>you gave ${mine}</b>` : ''}</span>
+      <span class="spot__votes">${H.fmt(comm.votes)} ${H.t('votes')}${mine ? ` · <b>${H.t('you gave {n}', { n: mine })}</b>` : ''}</span>
     </div>
     <div class="spot__actions">
-      <a class="btn btn--primary" href="${H.itemHref(it)}">Details &amp; rate</a>
+      <a class="btn btn--primary" href="${H.itemHref(it)}">${H.esc(H.t('Details & rate'))}</a>
       <span class="spot__nav">
-        <button class="iconbtn" type="button" data-step="-1" aria-label="Previous" ${it.rank === 1 ? 'disabled' : ''}>${H.icon('chevronLeft')}</button>
-        <button class="iconbtn" type="button" data-step="1" aria-label="Next" ${it.rank === 10 ? 'disabled' : ''}>${H.icon('chevronRight')}</button>
+        <button class="iconbtn" type="button" data-step="-1" aria-label="${H.t('Previous')}" ${it.rank === 1 ? 'disabled' : ''}>${H.icon('chevronLeft')}</button>
+        <button class="iconbtn" type="button" data-step="1" aria-label="${H.t('Next')}" ${it.rank === 10 ? 'disabled' : ''}>${H.icon('chevronRight')}</button>
       </span>
     </div>`;
 }
@@ -67,15 +68,17 @@ function spotlight(it, c) {
 const V = {
   movies: items => `
     <div class="cin">
-      <div class="cin__marquee"><span>Now showing</span></div>
+      <div class="cin__marquee"><span>${H.t('Now showing')}</span></div>
       <div class="cin__screen">
+        <span class="cin__poster" data-bind-thumb="thumb--fill"></span>
         <span class="cin__rank">#<b data-bind="rank"></b></span>
         <b class="cin__title" data-bind="name"></b>
         <small data-bind="meta"></small>
       </div>
       <div class="cin__strip">${items.map(it => `
         <button class="cin__frame" ${pickAttrs(it)} style="--h:${hue(it.name)}">
-          <span class="cin__num">${it.rank}</span><span class="cin__name">${H.esc(it.name)}</span>
+          ${H.thumb(it, 'thumb--fill')}
+          <span class="cin__num">${it.rank}</span><span class="cin__name">${H.esc(H.nm(it))}</span>
         </button>`).join('')}
       </div>
       <div class="cin__seats" aria-hidden="true"></div>
@@ -85,10 +88,11 @@ const V = {
     <div class="tv">
       <div class="tv__set">
         <div class="tv__screen">
-          <span class="tv__ch">CH <b data-bind="rank"></b></span>
+          <span class="tv__poster" data-bind-thumb="thumb--fill"></span>
+          <span class="tv__ch">${H.t('CH')} <b data-bind="rank"></b></span>
           <b class="tv__title" data-bind="name"></b>
           <small data-bind="meta"></small>
-          <span class="tv__ar" data-bind="ar" lang="ar" dir="rtl"></span>
+          <span class="tv__ar" data-bind="ar" dir="auto"></span>
         </div>
         <div class="tv__panel" aria-hidden="true"><i></i><i></i><span></span></div>
       </div>
@@ -96,8 +100,8 @@ const V = {
         <span class="tv__brand">TOP 100</span>
         <div class="tv__keys">${items.map(it => `<button class="tv__key" ${pickAttrs(it)}>${it.rank}</button>`).join('')}</div>
         <div class="tv__rocker">
-          <button type="button" data-step="-1" aria-label="Previous channel">CH −</button>
-          <button type="button" data-step="1" aria-label="Next channel">CH +</button>
+          <button type="button" data-step="-1" aria-label="${H.t('Previous channel')}">${H.t('CH')} −</button>
+          <button type="button" data-step="1" aria-label="${H.t('Next channel')}">${H.t('CH')} +</button>
         </div>
       </div>
     </div>`,
@@ -105,14 +109,15 @@ const V = {
   music: items => `
     <div class="dj">
       <div class="dj__deck">
-        <div class="dj__platter"><div class="dj__record"><span class="dj__label"><b data-bind="rank"></b></span></div></div>
+        <div class="dj__platter"><div class="dj__record"><span class="dj__label"><span class="dj__photo" data-bind-thumb="thumb--fill"></span><b data-bind="rank"></b></span></div></div>
         <div class="dj__arm" aria-hidden="true"></div>
-        <div class="dj__now"><small>Now playing</small><b data-bind="name"></b><span data-bind="artist"></span></div>
+        <div class="dj__now"><small>${H.t('Now playing')}</small><b data-bind="name"></b><span data-bind="artist"></span></div>
       </div>
       <div class="dj__crate">${items.map(it => `
         <button class="sleeve" ${pickAttrs(it)} style="--h:${hue(it.name)};--h2:${hue(first(it.meta))}">
+          ${H.thumb(it, 'thumb--fill')}
           <span class="sleeve__rank">${it.rank}</span>
-          <span class="sleeve__title">${H.esc(it.name)}</span>
+          <span class="sleeve__title">${H.esc(H.nm(it))}</span>
           <span class="sleeve__artist">${H.esc(first(it.meta))}</span>
         </button>`).join('')}
       </div>
@@ -122,7 +127,7 @@ const V = {
     <div class="shelf">
       <div class="shelf__row">${items.map(it => `
         <button class="spine" ${pickAttrs(it)} style="--h:${hue(it.name)};--tall:${78 + hash(it.name) % 22}%">
-          <span class="spine__title">${H.esc(it.name)}</span>
+          <span class="spine__title">${H.esc(H.nm(it))}</span>
           <span class="spine__author">${H.esc(first(it.meta))}</span>
           <span class="spine__rank">${it.rank}</span>
         </button>`).join('')}
@@ -135,23 +140,24 @@ const V = {
       const code = last(it.meta).replace(/[^A-Za-z]/g, '').slice(0, 3).toUpperCase() || 'EGY';
       return `
       <button class="pass ${it.rank === 1 ? 'pass--big' : ''}" ${pickAttrs(it)}>
+        ${H.thumb(it, 'thumb--pass')}
         <span class="pass__main">
           <span class="pass__route"><span>CAI</span>${H.icon('arrowRight')}<b>${code}</b></span>
-          <span class="pass__name">${H.esc(it.name)}</span>
+          <span class="pass__name">${H.esc(H.nm(it))}</span>
           <span class="pass__city">${H.esc(it.meta.replace(' · ', ', '))}</span>
         </span>
-        <span class="pass__stub"><small>Gate</small><b>${it.rank}</b><span class="pass__code" aria-hidden="true"></span></span>
+        <span class="pass__stub"><small>${H.t('Gate')}</small><b>${it.rank}</b><span class="pass__code" aria-hidden="true"></span></span>
       </button>`;
     }).join('')}
     </div>`,
 
   restaurants: items => `
     <div class="menu">
-      <header class="menu__head"><small>Top 100 · Egypt</small><h3>The Menu</h3><span>Chef’s top ten</span></header>
+      <header class="menu__head"><small>${H.t('Top 100 · Egypt')}</small><h3>${H.t('The Menu')}</h3><span>${H.t('Chef’s top ten')}</span></header>
       <div class="menu__list">${items.map(it => `
         <button class="menu__item" ${pickAttrs(it)}>
-          <span class="menu__line"><b>${it.rank}. ${H.esc(it.name)}</b><i aria-hidden="true"></i><span class="menu__price">${H.community(it).rating.toFixed(1)}</span></span>
-          <small>${H.esc(it.meta)}</small>
+          <span class="menu__line"><b>${it.rank}. ${H.esc(H.nm(it))}</b><i aria-hidden="true"></i><span class="menu__price">${H.community(it).rating.toFixed(1)}</span></span>
+          <small${H.en()}>${H.esc(it.meta)}</small>
         </button>`).join('')}
       </div>
     </div>`,
@@ -159,11 +165,11 @@ const V = {
   cafes: items => `
     <div class="chalk">
       <div class="chalk__board">
-        <h3 class="chalk__title">Today’s top 10 <span aria-hidden="true">☕</span></h3>
+        <h3 class="chalk__title">${H.t('Today’s top 10')} <span aria-hidden="true">☕</span></h3>
         <ol class="chalk__list">${items.map(it => `
           <li><button class="chalk__item" ${pickAttrs(it)}>
             <span class="chalk__n">${it.rank}</span>
-            <span class="chalk__name">${H.esc(it.name)}</span>
+            <span class="chalk__name">${H.esc(H.nm(it))}</span>
             <span class="chalk__where">${H.esc(last(it.meta))}</span>
           </button></li>`).join('')}
         </ol>
@@ -177,7 +183,7 @@ const V = {
           <div class="fridge__shelf">${row.map(it => `
             <button class="drink ${isHot(it) ? 'drink--cup' : 'drink--bottle'}" ${pickAttrs(it)} style="--liq:${drinkColor(it)}">
               <span class="drink__body"><span class="drink__liquid"></span><span class="drink__tag">${it.rank}</span></span>
-              <span class="drink__name">${H.esc(it.name.replace(/\s*\(.*\)/, ''))}</span>
+              <span class="drink__name">${H.esc(H.nm(it).replace(/\s*\(.*\)/, ''))}</span>
             </button>`).join('')}
           </div>`).join('')}
       </div>
@@ -190,8 +196,8 @@ const V = {
       const h = PHONE[brand.toLowerCase()] ?? hue(brand);
       return `
       <button class="handset ${it.rank === 1 ? 'handset--hero' : ''}" ${pickAttrs(it)} style="--h:${h}">
-        <span class="handset__screen"><span class="handset__rank">${it.rank}</span><span class="handset__brand">${H.esc(brand)}</span></span>
-        <span class="handset__name">${H.esc(it.name)}</span>
+        <span class="handset__screen">${it.img ? H.thumb(it, 'thumb--phone') : ''}<span class="handset__rank">${it.rank}</span><span class="handset__brand">${H.esc(brand)}</span></span>
+        <span class="handset__name">${H.esc(H.nm(it))}</span>
       </button>`;
     }).join('')}
     </div>`,
@@ -202,8 +208,8 @@ const V = {
         <div class="homescreen__status"><b>9:41</b><span>Top 100</span></div>
         <div class="homescreen__grid">${items.map(it => `
           <button class="appicon" ${pickAttrs(it)}>
-            <span class="appicon__tile" style="background:${brandBg(it.name)}">${H.esc(initials(it.name))}<span class="appicon__badge">${it.rank}</span></span>
-            <span class="appicon__name">${H.esc(it.name)}</span>
+            <span class="appicon__tile${it.img ? ' appicon__tile--img' : ''}" style="background:${it.img ? '#fff' : brandBg(it.name)}">${it.img ? `<img src="${H.esc(it.img)}" alt="" loading="lazy" crossorigin="anonymous" referrerpolicy="no-referrer" onerror="this.parentNode.style.background='${brandBg(it.name)}';this.replaceWith(document.createTextNode('${H.esc(initials(it.name))}'))">` : H.esc(initials(it.name))}<span class="appicon__badge">${it.rank}</span></span>
+            <span class="appicon__name">${H.esc(H.nm(it))}</span>
           </button>`).join('')}
         </div>
         <div class="homescreen__dock" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -216,7 +222,7 @@ export function stageHTML(c, items) {
   const make = V[c.id];
   if (!make || items.length < 10) return '';
   return `
-  <section class="stage stage--${c.id}" style="--c:${c.color}" aria-label="Top 10 ${H.esc(c.name)}">
+  <section class="stage stage--${c.id}" style="--c:${c.color}" aria-label="${H.esc(H.t('Top 10 {cat}', { cat: H.cn(c) }))}">
     <div class="stage__visual">${make(items.slice(0, 10))}</div>
     <aside class="stage__spot spot" aria-live="polite"></aside>
   </section>`;
@@ -252,9 +258,10 @@ function select(rank, focusPick) {
   const el = cur.root;
   el.querySelectorAll('[data-pick]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.pick === rank));
   const bind = {
-    rank: it.rank, name: it.name, meta: it.meta, ar: it.nameAr || '', artist: first(it.meta),
+    rank: it.rank, name: H.nm(it), meta: it.meta, ar: H.isAr() ? it.name : (it.nameAr || ''), artist: first(it.meta),
   };
   el.querySelectorAll('[data-bind]').forEach(b => { b.textContent = bind[b.dataset.bind] ?? ''; });
+  el.querySelectorAll('[data-bind-thumb]').forEach(b => { b.innerHTML = it.img ? H.thumb(it, b.dataset.bindThumb) : ''; });
   el.style.setProperty('--ph', hue(it.name));
   el.style.setProperty('--liq-pick', drinkColor(it));
   // Restart the "switching" animation on screens.

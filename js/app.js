@@ -2,6 +2,7 @@ import { CATEGORIES, byId } from './categories.js';
 import { icon } from './icons.js';
 import { initStages, stageHTML, mountStage, refreshStage } from './stages.js';
 import { initMotion } from './motion.js';
+import { t, tag, isAr, setLang, applyLang, locale, CAT_AR } from './i18n.js';
 
 /* ------------------------------------------------------------------ *
  * Helpers
@@ -76,7 +77,8 @@ function loadCat(id) {
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(list => list
         .sort((a, b) => a.rank - b.rank)
-        .map(x => ({ ...x, cat: id, key: `${id}/${slug(x.name)}` })))
+        .map(x => ({ ...x, cat: id, key: `${id}/${slug(x.name)}` }))
+        .map(x => (knownItems.set(x.key, x), x)))
       .catch(err => { delete cache[id]; throw err; });
   }
   return cache[id];
@@ -87,24 +89,38 @@ const loadAll = () => Promise.all(CATEGORIES.map(c => loadCat(c.id).catch(() => 
  * Small UI pieces
  * ------------------------------------------------------------------ */
 const catStyle = c => `style="--c:${c.color}"`;
+// Language-aware names: in Arabic the Arabic name leads and the English one follows.
+const cn = c => (isAr() ? CAT_AR[c.id].name : c.name);
+const cTag = c => (isAr() ? CAT_AR[c.id].tagline : c.tagline);
+const cBlurb = c => (isAr() ? CAT_AR[c.id].blurb : c.blurb);
+const nm = it => (isAr() ? (it.nameAr || it.name) : it.name);
+const en = () => (isAr() ? ' lang="en" dir="ltr"' : '');
 const ar = s => s ? `<span class="ar" lang="ar" dir="rtl">${esc(s)}</span>` : '';
-const score = it => `<span class="score" title="Community rating">${icon('star', 'ico--fill')}<span data-score>${community(it).rating.toFixed(1)}</span></span>`;
-const mine = it => state.ratings[it.key] ? `<span class="mine" title="Your rating">You ${state.ratings[it.key]}</span>` : '';
+const subName = it => (isAr() ? (it.nameAr ? `<span class="ar" lang="en" dir="ltr">${esc(nm(it))}</span>` : '') : ar(it.nameAr));
+const score = it => `<span class="score" title="${t('Community rating')}">${icon('star', 'ico--fill')}<span data-score>${community(it).rating.toFixed(1)}</span></span>`;
+const mine = it => state.ratings[it.key] ? `<span class="mine" title="${t('Your rating')}">${t('You {n}', { n: state.ratings[it.key] })}</span>` : '';
 const heartBtn = it => {
   const on = !!state.saved[it.key];
-  return `<button class="heart" type="button" data-save="${esc(it.key)}" aria-pressed="${on}" aria-label="${on ? 'Remove from' : 'Save to'} My list: ${esc(it.name)}">${icon('heart')}</button>`;
+  return `<button class="heart" type="button" data-save="${esc(it.key)}" aria-pressed="${on}" aria-label="${esc(t(on ? 'Remove from My list: {name}' : 'Save to My list: {name}', { name: nm(it) }))}">${icon('heart')}</button>`;
 };
 const itemHref = it => `#/c/${it.cat}/${it.rank}`;
-initStages({ esc, icon, fmt, ar, heartBtn, itemHref, community, state });
+/* Item thumbnail: the Wikipedia/Wikimedia image when we have one, over an initials tile
+   (also the fallback if the image fails to load). Logos and phones are shown whole. */
+const hueOf = s => { let h = 2166136261; for (const ch of String(s)) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); } return (h >>> 0) % 360; };
+const initialsOf = s => String(s).replace(/\(.*?\)/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase();
+const CONTAIN = new Set(['apps', 'mobiles']);
+const thumb = (it, cls = '') => `<span class="thumb ${cls}${CONTAIN.has(it.cat) ? ' thumb--contain' : ''}" style="--h:${hueOf(it.name)}" aria-hidden="true"><span class="thumb__txt">${esc(initialsOf(it.name))}</span>${it.img ? `<img src="${esc(it.img)}" alt="" loading="lazy" decoding="async" crossorigin="anonymous" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</span>`;
+initStages({ esc, icon, fmt, ar, subName, heartBtn, itemHref, community, state, thumb, t, nm, cn, en, isAr });
 
 function row(it, { showCat = false } = {}) {
   const c = byId[it.cat];
   return `<li class="row" ${catStyle(c)}>
     <span class="row__rank">${it.rank}</span>
+    ${thumb(it, 'thumb--row')}
     <div class="row__main">
-      <a class="row__link" href="${itemHref(it)}">${esc(it.name)}</a>
-      ${ar(it.nameAr)}
-      <div class="row__meta">${showCat ? `<span class="pill" ${catStyle(c)}>${esc(c.name)}</span>` : ''}${esc(it.meta)}</div>
+      <a class="row__link" href="${itemHref(it)}">${esc(nm(it))}</a>
+      ${subName(it)}
+      <div class="row__meta">${showCat ? `<span class="pill" ${catStyle(c)}>${esc(cn(c))}</span>` : ''}<span${en()}>${esc(it.meta)}</span></div>
     </div>
     <div class="row__end">${mine(it)}${score(it)}${heartBtn(it)}</div>
   </li>`;
@@ -113,23 +129,23 @@ function row(it, { showCat = false } = {}) {
 function topCard(it, size) {
   const c = byId[it.cat];
   return `<article class="card card--${size}" ${catStyle(c)}>
-    <span class="card__rank" aria-label="Rank ${it.rank}">${it.rank}</span>
+    <div class="card__lead"><span class="card__rank" aria-label="${t('Rank {n}', { n: it.rank })}">${it.rank}</span>${thumb(it, 'thumb--card')}</div>
     ${heartBtn(it)}
-    <h3 class="card__name"><a href="${itemHref(it)}">${esc(it.name)}</a></h3>
-    ${ar(it.nameAr)}
-    <p class="card__meta">${esc(it.meta)}</p>
-    ${size !== 'sm' ? `<p class="card__desc">${esc(it.description)}</p>` : ''}
-    <div class="card__foot">${score(it)}${mine(it)}<span class="card__votes">${fmt(community(it).votes)} votes</span></div>
+    <h3 class="card__name"><a href="${itemHref(it)}">${esc(nm(it))}</a></h3>
+    ${subName(it)}
+    <p class="card__meta"><span${en()}>${esc(it.meta)}</span></p>
+    ${size !== 'sm' ? `<p class="card__desc"${en()}>${esc(it.description)}</p>` : ''}
+    <div class="card__foot">${score(it)}${mine(it)}<span class="card__votes">${fmt(community(it).votes)} ${t('votes')}</span></div>
   </article>`;
 }
 
 function tile(c, extra = '') {
   return `<a class="tile" href="#/c/${c.id}" ${catStyle(c)}>
     <span class="tile__ico">${icon(c.icon)}</span>
-    <span class="tile__name">${esc(c.name)}</span>
-    <span class="tile__blurb">${esc(c.blurb)}</span>
+    <span class="tile__name">${esc(cn(c))}</span>
+    <span class="tile__blurb">${esc(cBlurb(c))}</span>
     <img class="tile__art" src="assets/art/${c.id}.webp" alt="" loading="lazy" decoding="async">
-    <span class="tile__more">${extra || 'Top 100'} ${icon('arrowRight')}</span>
+    <span class="tile__more">${extra || t('Top 100')} ${icon('arrowRight')}</span>
   </a>`;
 }
 
@@ -138,8 +154,8 @@ function emptyState(title, body, cta = '') {
 }
 
 function errorState() {
-  return emptyState('Couldn’t load this list', 'Check your connection and try again. Lists you’ve opened before work offline.',
-    `<button class="btn btn--primary" type="button" data-action="retry">${icon('refresh')} Try again</button>`);
+  return emptyState(t('Couldn’t load this list'), t('Check your connection and try again. Lists you’ve opened before work offline.'),
+    `<button class="btn btn--primary" type="button" data-action="retry">${icon('refresh')} ${t('Try again')}</button>`);
 }
 
 /* ------------------------------------------------------------------ *
@@ -147,21 +163,21 @@ function errorState() {
  * ------------------------------------------------------------------ */
 const main = $('#main');
 
-function setTitle(t) { document.title = t ? `${t} · Top 100 Egypt` : 'Top 100 Egypt'; }
+function setTitle(x) { document.title = x ? `${x} · ${t('Top 100 Egypt')}` : t('Top 100 Egypt'); }
 
 async function viewHome() {
   setTitle('');
   main.innerHTML = `
   <section class="intro" id="herostage">
     <div class="intro__text">
-      <p class="eyebrow">Egypt · 10 categories · 1,000 picks</p>
-      <h1>The best 100 <span class="intro__of">of</span> <em>everything</em> in Egypt.</h1>
-      <p class="lead">Movies, songs, places, restaurants, phones and more. Ranked, rated and ready, so every choice gets easier.</p>
+      <p class="eyebrow">${t('Egypt · 10 categories · 1,000 picks')}</p>
+      <h1>${t('The best 100 <span class="intro__of">of</span> <em>everything</em> in Egypt.')}</h1>
+      <p class="lead">${t('Movies, songs, places, restaurants, phones and more. Ranked, rated and ready, so every choice gets easier.')}</p>
       <div class="intro__cta">
-        <button class="btn btn--primary btn--lg" type="button" data-action="search">${icon('search')} Search the lists</button>
-        <a class="btn btn--lg" href="#/categories">Browse categories</a>
+        <button class="btn btn--primary btn--lg" type="button" data-action="search">${icon('search')} ${t('Search the lists')}</button>
+        <a class="btn btn--lg" href="#/categories">${t('Browse categories')}</a>
       </div>
-      <ul class="tags" aria-label="Highlights"><li>Free</li><li>Offline</li><li>العربية</li><li>No account</li></ul>
+      <ul class="tags" aria-label="${t('Highlights')}"><li>${t('Free')}</li><li>${t('Offline')}</li><li>${isAr() ? 'English' : 'العربية'}</li><li>${t('No account')}</li></ul>
     </div>
     <div class="intro__visual" aria-hidden="true">
       <div class="intro__card">
@@ -170,7 +186,7 @@ async function viewHome() {
           <img src="assets/icons/mascot-body.png" alt="" width="256" height="256">
           <i class="pupil pupil--l"></i><i class="pupil pupil--r"></i>
         </div>
-        <span class="sticker">Ahlan!<br>I'm Top 100</span>
+        <span class="sticker">${t("Ahlan!<br>I'm Top 100")}</span>
         ${CATEGORIES.slice(0, 4).map((c, i) => `<span class="orbit orbit--${i}" ${catStyle(c)}>${icon(c.icon)}</span>`).join('')}
       </div>
     </div>
@@ -178,14 +194,14 @@ async function viewHome() {
 
   <div class="slab">
   <section class="section">
-    <p class="eyebrow">Ten top 100s</p>
-    <div class="section__head"><h2>Pick a category</h2><a class="link" href="#/categories">All categories ${icon('chevronRight')}</a></div>
+    <p class="eyebrow">${t('Ten top 100s')}</p>
+    <div class="section__head"><h2>${t('Pick a category')}</h2><a class="link" href="#/categories">${t('All categories')} ${icon('chevronRight')}</a></div>
     <div class="tiles">${CATEGORIES.map(c => tile(c)).join('')}</div>
   </section>
 
   <section class="section statement">
-    <p class="eyebrow">Why Top 100</p>
-    <p class="big scrub">Too many options, too little time. We rank the <mark>best of Egypt</mark>, from Umm Kulthum to koshary, so you spend less time searching and more time <mark>enjoying</mark>.</p>
+    <p class="eyebrow">${t('Why Top 100')}</p>
+    <p class="big scrub">${t('Too many options, too little time. We rank the <mark>best of Egypt</mark>, from Umm Kulthum to koshary, so you spend less time searching and more time <mark>enjoying</mark>.')}</p>
   </section>
 
   <section class="section duo">
@@ -196,34 +212,34 @@ async function viewHome() {
 
   <div class="slab slab--paper">
   <section class="section">
-    <p class="eyebrow">Hall of fame</p>
-    <div class="section__head"><h2>The number ones</h2></div>
+    <p class="eyebrow">${t('Hall of fame')}</p>
+    <div class="section__head"><h2>${t('The number ones')}</h2></div>
     <div class="scroller" id="ones">${CATEGORIES.map(() => '<div class="card card--sm skeleton"></div>').join('')}</div>
   </section>
 
-  <section class="section trend" aria-label="Trending this week">
-    <p class="eyebrow">This week</p>
-    <div class="section__head"><h2>Trending now</h2></div>
+  <section class="section trend" aria-label="${t('Trending this week')}">
+    <p class="eyebrow">${t('This week')}</p>
+    <div class="section__head"><h2>${t('Trending now')}</h2></div>
     <div class="trend__track" id="trend"></div>
   </section>
 
-  <section class="section numbers" id="numbers" aria-label="Top 100 by the numbers"></section>
+  <section class="section numbers" id="numbers" aria-label="${t('Top 100 by the numbers')}"></section>
   </div>
 
   <div class="slab">
   <section class="section" id="recent-sec" hidden>
-    <p class="eyebrow">Recently viewed</p>
-    <div class="section__head"><h2>Pick up where you left off</h2></div>
+    <p class="eyebrow">${t('Recently viewed')}</p>
+    <div class="section__head"><h2>${t('Pick up where you left off')}</h2></div>
     <div class="scroller" id="recent-home"></div>
   </section>
 
   <section class="section steps">
-    <p class="eyebrow">How it works</p>
-    <div class="section__head"><h2>Browse. Rate. Save.</h2><a class="link" href="#/how">Learn more ${icon('chevronRight')}</a></div>
+    <p class="eyebrow">${t('How it works')}</p>
+    <div class="section__head"><h2>${t('Browse. Rate. Save.')}</h2><a class="link" href="#/how">${t('Learn more')} ${icon('chevronRight')}</a></div>
     <ol class="steps__list">
-      <li><span>01</span><h3>Browse</h3><p>Open any of the 10 categories and explore its 100 ranked picks.</p></li>
-      <li><span>02</span><h3>Rate</h3><p>Give anything a score from 1 to 10 and see how it compares.</p></li>
-      <li><span>03</span><h3>Save</h3><p>Heart your favourites to build your own list, even offline.</p></li>
+      <li><span>01</span><h3>${t('Browse')}</h3><p>${t('Open any of the 10 categories and explore its 100 ranked picks.')}</p></li>
+      <li><span>02</span><h3>${t('Rate')}</h3><p>${t('Give anything a score from 1 to 10 and see how it compares.')}</p></li>
+      <li><span>03</span><h3>${t('Save')}</h3><p>${t('Heart your favourites to build your own list, even offline.')}</p></li>
     </ol>
   </section>
   </div>`;
@@ -233,8 +249,8 @@ async function viewHome() {
   if (!ones) return; // navigated away
   const firsts = all.map(list => list[0]).filter(Boolean);
   ones.innerHTML = firsts.length
-    ? firsts.map(it => `<div class="ones__item"><span class="ones__cat">${icon(byId[it.cat].icon)} ${esc(byId[it.cat].name)}</span>${topCard(it, 'sm')}</div>`).join('')
-    : '<p class="muted">Connect to the internet once to load the lists.</p>';
+    ? firsts.map(it => `<div class="ones__item"><span class="ones__cat">${icon(byId[it.cat].icon)} ${esc(cn(byId[it.cat]))}</span>${topCard(it, 'sm')}</div>`).join('')
+    : `<p class="muted">${t('Connect to the internet once to load the lists.')}</p>`;
   const flat = all.flat();
   if (!flat.length) { $('#daily').remove(); $('#tot').remove(); return; }
   homeExtras.all = flat;
@@ -260,17 +276,17 @@ function renderDaily() {
   const comm = community(it);
   el.setAttribute('style', `--c:${c.color}`);
   el.innerHTML = `
-    <img class="daily__art" src="assets/art/${c.id}.webp" alt="" loading="lazy">
-    <p class="daily__eyebrow">${icon('sparkle')} Pick of the day · ${new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })}</p>
-    <span class="daily__cat">${icon(c.icon)} ${esc(c.name)} · #${it.rank}</span>
-    <h3 class="daily__name"><a href="${itemHref(it)}">${esc(it.name)}</a></h3>
-    ${ar(it.nameAr)}
-    <p class="daily__desc">${esc(it.description)}</p>
+    ${it.img ? thumb(it, 'thumb--daily') : `<img class="daily__art" src="assets/art/${c.id}.webp" alt="" loading="lazy">`}
+    <p class="daily__eyebrow">${icon('sparkle')} ${t('Pick of the day')} · ${new Date().toLocaleDateString(locale(), { weekday: 'long', day: 'numeric', month: 'long', numberingSystem: 'latn' })}</p>
+    <span class="daily__cat">${icon(c.icon)} ${esc(cn(c))} · #${it.rank}</span>
+    <h3 class="daily__name"><a href="${itemHref(it)}">${esc(nm(it))}</a></h3>
+    ${subName(it)}
+    <p class="daily__desc"${en()}>${esc(it.description)}</p>
     <div class="daily__foot">
-      <span class="daily__score">${icon('star', 'ico--fill')} ${comm.rating.toFixed(1)} <small>${fmt(comm.votes)} votes</small></span>
+      <span class="daily__score">${icon('star', 'ico--fill')} ${comm.rating.toFixed(1)} <small>${fmt(comm.votes)} ${t('votes')}</small></span>
       <span class="daily__btns">
-        <a class="btn btn--light" href="${itemHref(it)}">Open</a>
-        <button class="btn btn--glass" type="button" data-action="surprise">${icon('shuffle')} Surprise me</button>
+        <a class="btn btn--light" href="${itemHref(it)}">${t('Open')}</a>
+        <button class="btn btn--glass" type="button" data-action="surprise">${icon('shuffle')} ${t('Surprise me')}</button>
       </span>
     </div>`;
 }
@@ -302,23 +318,23 @@ function renderThisOrThat() {
     const won = chosen && (it.rank < other.rank);
     return `<button class="tot__opt ${chosen ? (chosen === it ? 'is-chosen' : 'is-other') : ''}" type="button" data-tot="${it === a ? 'a' : 'b'}" ${chosen ? 'disabled' : ''}>
       <span class="tot__rank">#${it.rank}</span>
-      <b>${esc(it.name)}</b>
-      <small>${esc(it.meta)}</small>
-      ${chosen ? `<span class="tot__bar"><i style="width:${pct}%"></i></span><span class="tot__pct">${pct}%${won ? ' · ranked higher' : ''}</span>` : ''}
+      <b>${esc(nm(it))}</b>
+      <small><span${en()}>${esc(it.meta)}</span></small>
+      ${chosen ? `<span class="tot__bar"><i style="width:${pct}%"></i></span><span class="tot__pct">${pct}%${won ? ' · ' + t('ranked higher') : ''}</span>` : ''}
     </button>`;
   };
   let verdict = '';
   if (chosen) {
     const agree = (chosen === a) === (a.rank < b.rank);
-    verdict = `<p class="tot__verdict">${agree ? `${icon('check')} You agree with the Top 100!` : 'Bold pick — the list disagrees.'} <span class="muted">Streak: ${homeExtras.streak} · Played: ${homeExtras.played}</span></p>`;
+    verdict = `<p class="tot__verdict">${agree ? `${icon('check')} ${t('You agree with the Top 100!')}` : t('Bold pick — the list disagrees.')} <span class="muted">${t('Streak: {s} · Played: {p}', { s: homeExtras.streak, p: homeExtras.played })}</span></p>`;
   }
   el.setAttribute('style', `--c:${c.color}`);
   el.innerHTML = `
-    <p class="tot__eyebrow">${icon('swords')} This or that · ${esc(c.name)}</p>
-    <h3 class="tot__q">Which one is better?</h3>
-    <div class="tot__pair">${side(a, pa, b)}<span class="tot__vs">VS</span>${side(b, 100 - pa, a)}</div>
+    <p class="tot__eyebrow">${icon('swords')} ${t('This or that')} · ${esc(cn(c))}</p>
+    <h3 class="tot__q">${t('Which one is better?')}</h3>
+    <div class="tot__pair">${side(a, pa, b)}<span class="tot__vs">${t('VS')}</span>${side(b, 100 - pa, a)}</div>
     ${verdict}
-    <div class="tot__foot">${chosen ? `<button class="btn" type="button" data-action="tot-next">${icon('refresh')} Next pair</button>` : `<button class="btn btn--ghost" type="button" data-action="tot-next">Skip</button>`}</div>`;
+    <div class="tot__foot">${chosen ? `<button class="btn" type="button" data-action="tot-next">${icon('refresh')} ${t('Next pair')}</button>` : `<button class="btn btn--ghost" type="button" data-action="tot-next">${t('Skip')}</button>`}</div>`;
 }
 
 function chooseTot(which) {
@@ -339,7 +355,7 @@ function renderTrending() {
     const it = pool[Math.floor(rnd() * pool.length)];
     if (!picks.includes(it)) picks.push(it);
   }
-  const chip = it => `<a class="trend__chip" href="${itemHref(it)}" style="--c:${byId[it.cat].color}"><span class="trend__ico">${icon(byId[it.cat].icon)}</span>${esc(it.name)}<small>#${it.rank}</small></a>`;
+  const chip = it => `<a class="trend__chip" href="${itemHref(it)}" style="--c:${byId[it.cat].color}"><span class="trend__ico">${icon(byId[it.cat].icon)}</span>${esc(nm(it))}<small>#${it.rank}</small></a>`;
   // The list is doubled so the marquee loops seamlessly; the copy is hidden from screen readers.
   el.innerHTML = `<div class="trend__lane">${picks.map(chip).join('')}</div><div class="trend__lane" aria-hidden="true">${picks.map(chip).join('').replaceAll('<a ', '<a tabindex="-1" ')}</div>`;
 }
@@ -351,10 +367,10 @@ function renderNumbers() {
   const rated = Object.keys(state.ratings).length;
   const saved = Object.keys(state.saved).length;
   const stats = [
-    [all.length, 'picks ranked', 'list'],
-    [CATEGORIES.length, 'categories', 'grid'],
-    [votes, 'community votes', 'users'],
-    [rated + saved, rated + saved ? 'ratings & saves by you' : 'rate your first pick', 'heart'],
+    [all.length, t('picks ranked'), 'list'],
+    [CATEGORIES.length, t('categories'), 'grid'],
+    [votes, t('community votes'), 'users'],
+    [rated + saved, t(rated + saved ? 'ratings & saves by you' : 'rate your first pick'), 'heart'],
   ];
   el.innerHTML = stats.map(([n, label, ico]) => `
     <div class="numbers__item"><span class="numbers__ico">${icon(ico)}</span><b data-count="${n}">0</b><span>${esc(label)}</span></div>`).join('');
@@ -382,20 +398,20 @@ function renderRecentHome() {
   const items = state.recent.map(k => byKey.get(k)).filter(Boolean).slice(0, 8);
   if (!items.length) return;
   sec.hidden = false;
-  el.innerHTML = items.map(it => `<div class="ones__item"><span class="ones__cat">${icon(byId[it.cat].icon)} ${esc(byId[it.cat].name)} · #${it.rank}</span>${topCard(it, 'sm')}</div>`).join('');
+  el.innerHTML = items.map(it => `<div class="ones__item"><span class="ones__cat">${icon(byId[it.cat].icon)} ${esc(cn(byId[it.cat]))} · #${it.rank}</span>${topCard(it, 'sm')}</div>`).join('');
 }
 
 function viewCategories() {
-  setTitle('Categories');
+  setTitle(t('Categories'));
   main.innerHTML = `
   <section class="pagehead">
-    <p class="eyebrow">Browse</p>
-    <h1>Categories</h1>
-    <p class="lead">Ten areas of everyday life, each with its own top 100.</p>
+    <p class="eyebrow">${t('Browse')}</p>
+    <h1>${t('Categories')}</h1>
+    <p class="lead">${t('Ten areas of everyday life, each with its own top 100.')}</p>
   </section>
   <div class="tiles tiles--big">${CATEGORIES.map(c => {
     const n = Object.keys(state.saved).filter(k => k.startsWith(c.id + '/')).length;
-    return tile(c, n ? `${n} saved · Top 100` : 'Top 100');
+    return tile(c, n ? t('{n} saved · Top 100', { n }) : t('Top 100'));
   }).join('')}</div>`;
 }
 
@@ -404,15 +420,15 @@ const catUI = { id: null, q: '', sort: 'rank', tag: '' };
 async function viewCategory(id) {
   const c = byId[id];
   if (!c) return viewNotFound();
-  setTitle(c.name);
+  setTitle(cn(c));
   Object.assign(catUI, { id, q: '', sort: 'rank', tag: '' });
 
   main.innerHTML = `
   <section class="hero" ${catStyle(c)}>
     <div class="hero__text">
-      <a class="crumb" href="#/categories">${icon('arrowLeft')} Categories</a>
-      <h1>${icon(c.icon)} ${esc(c.name)}</h1>
-      <p>${esc(c.tagline)}</p>
+      <a class="crumb" href="#/categories">${icon('arrowLeft')} ${t('Categories')}</a>
+      <h1>${icon(c.icon)} ${esc(cn(c))}</h1>
+      <p>${esc(cTag(c))}</p>
       <div class="hero__stats" id="cat-stats"></div>
     </div>
     <img class="hero__art" src="assets/art/${c.id}.webp" alt="" decoding="async">
@@ -420,20 +436,20 @@ async function viewCategory(id) {
   <div class="toolbar" id="toolbar" hidden>
     <label class="field">
       ${icon('search')}
-      <input id="cat-q" type="search" placeholder="Filter ${esc(c.name.toLowerCase())}…" autocomplete="off" aria-label="Filter ${esc(c.name)}">
+      <input id="cat-q" type="search" placeholder="${esc(t('Filter {cat}…', { cat: isAr() ? cn(c) : c.name.toLowerCase() }))}" autocomplete="off" aria-label="${esc(t('Filter {cat}', { cat: cn(c) }))}">
     </label>
     <label class="field field--select">
       ${icon('sliders')}
-      <select id="cat-sort" aria-label="Sort by">
-        <option value="rank">Rank</option>
-        <option value="rating">Top rated</option>
-        <option value="votes">Most votes</option>
-        <option value="az">A–Z</option>
-        <option value="mine">Your ratings</option>
-        <option value="saved">Saved first</option>
+      <select id="cat-sort" aria-label="${t('Sort by')}">
+        <option value="rank">${t('Rank')}</option>
+        <option value="rating">${t('Top rated')}</option>
+        <option value="votes">${t('Most votes')}</option>
+        <option value="az">${t('A–Z')}</option>
+        <option value="mine">${t('Your ratings')}</option>
+        <option value="saved">${t('Saved first')}</option>
       </select>
     </label>
-    <div class="chips" id="cat-tags" role="group" aria-label="Filter by tag"></div>
+    <div class="chips" id="cat-tags" role="group" aria-label="${t('Filter by tag')}"></div>
   </div>
   <div id="listing" class="listing"><div class="podium">${'<div class="card card--lg skeleton"></div>'.repeat(3)}</div></div>`;
 
@@ -445,8 +461,8 @@ async function viewCategory(id) {
   const freq = {};
   list.forEach(it => (it.tags || []).forEach(t => { freq[t] = (freq[t] || 0) + 1; }));
   const tags = Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([t]) => t);
-  $('#cat-tags').innerHTML = ['All', ...tags].map(t =>
-    `<button type="button" class="chip" data-tag="${t === 'All' ? '' : esc(t)}" aria-pressed="${t === 'All'}">${esc(t)}</button>`).join('');
+  $('#cat-tags').innerHTML = ['All', ...tags].map(g =>
+    `<button type="button" class="chip" data-tag="${g === 'All' ? '' : esc(g)}" aria-pressed="${g === 'All'}">${esc(g === 'All' ? t('All') : tag(g))}</button>`).join('');
   $('#toolbar').hidden = false;
 
   updateCatStats(list);
@@ -466,7 +482,7 @@ function updateCatStats(list) {
   const el = $('#cat-stats'); if (!el || !list) return;
   const saved = list.filter(it => state.saved[it.key]).length;
   const rated = list.filter(it => state.ratings[it.key]).length;
-  el.innerHTML = `<span><b>100</b> picks</span><span><b>${saved}</b> saved</span><span><b>${rated}</b> rated by you</span>`;
+  el.innerHTML = `<span>${t('<b>100</b> picks')}</span><span>${t('<b>{n}</b> saved', { n: saved })}</span><span>${t('<b>{n}</b> rated by you', { n: rated })}</span>`;
 }
 
 function renderListing(list) {
@@ -480,15 +496,15 @@ function renderListing(list) {
     rank: (a, b) => a.rank - b.rank,
     rating: (a, b) => b.rating - a.rating || a.rank - b.rank,
     votes: (a, b) => b.votes - a.votes,
-    az: (a, b) => a.name.localeCompare(b.name),
+    az: (a, b) => nm(a).localeCompare(nm(b), locale()),
     mine: (a, b) => (state.ratings[b.key] || 0) - (state.ratings[a.key] || 0) || a.rank - b.rank,
     saved: (a, b) => (state.saved[b.key] ? 1 : 0) - (state.saved[a.key] ? 1 : 0) || a.rank - b.rank,
   };
   items = [...items].sort(sorters[catUI.sort]);
 
   if (!items.length) {
-    el.innerHTML = emptyState('Nothing matches', 'Try a different word or clear the filters.',
-      `<button class="btn" type="button" data-action="clear-filters">Clear filters</button>`);
+    el.innerHTML = emptyState(t('Nothing matches'), t('Try a different word or clear the filters.'),
+      `<button class="btn" type="button" data-action="clear-filters">${t('Clear filters')}</button>`);
     return;
   }
 
@@ -498,12 +514,12 @@ function renderListing(list) {
     const stage = stageHTML(c, items);
     el.innerHTML = stage
       ? `
-      <h2 class="listing__label">The top 10</h2>
+      <h2 class="listing__label">${t('The top 10')}</h2>
       ${stage}
       <h2 class="listing__label">11 – 100</h2>
       <ol class="rows">${items.slice(10).map(it => row(it)).join('')}</ol>`
       : `
-      <h2 class="sr-only">Top 3</h2>
+      <h2 class="sr-only">${t('Top 3')}</h2>
       <div class="podium">${items.slice(0, 3).map(it => topCard(it, 'lg')).join('')}</div>
       <h2 class="listing__label">4 – 10</h2>
       <div class="grid10">${items.slice(3, 10).map(it => topCard(it, 'md')).join('')}</div>
@@ -511,25 +527,25 @@ function renderListing(list) {
       <ol class="rows">${items.slice(10).map(it => row(it)).join('')}</ol>`;
     if (stage) mountStage(el, c, items);
   } else {
-    el.innerHTML = `<p class="listing__count">${items.length} of 100</p><ol class="rows">${items.map(it => row(it)).join('')}</ol>`;
+    el.innerHTML = `<p class="listing__count">${t('{n} of 100', { n: items.length })}</p><ol class="rows">${items.map(it => row(it)).join('')}</ol>`;
   }
 }
 
 async function viewLists() {
-  setTitle('My list');
+  setTitle(t('My list'));
   const keys = Object.keys(state.saved);
   const ratedKeys = Object.keys(state.ratings);
   main.innerHTML = `
   <section class="pagehead">
-    <p class="eyebrow">Saved on this device</p>
-    <h1>My list</h1>
-    <p class="lead">Everything you've hearted or rated. It lives in this browser, no account needed.</p>
+    <p class="eyebrow">${t('Saved on this device')}</p>
+    <h1>${t('My list')}</h1>
+    <p class="lead">${t("Everything you've hearted or rated. It lives in this browser, no account needed.")}</p>
     <div class="pagehead__actions" id="list-actions">
-      ${keys.length ? `<button class="btn" type="button" data-action="share-list">${icon('share')} Share my list</button>` : ''}
-      ${keys.length || ratedKeys.length ? `<button class="btn" type="button" data-action="export-list">${icon('download')} Back up</button>` : ''}
-      <button class="btn" type="button" data-action="import-list">${icon('refresh')} Restore backup</button>
+      ${keys.length ? `<button class="btn" type="button" data-action="share-list">${icon('share')} ${t('Share my list')}</button>` : ''}
+      ${keys.length || ratedKeys.length ? `<button class="btn" type="button" data-action="export-list">${icon('download')} ${t('Back up')}</button>` : ''}
+      <button class="btn" type="button" data-action="import-list">${icon('refresh')} ${t('Restore backup')}</button>
       <input type="file" id="import-file" accept="application/json,.json" hidden>
-      ${keys.length || ratedKeys.length ? `<button class="btn btn--ghost" type="button" data-action="clear-list">${icon('trash')} Clear all</button>` : ''}
+      ${keys.length || ratedKeys.length ? `<button class="btn btn--ghost" type="button" data-action="clear-list">${icon('trash')} ${t('Clear all')}</button>` : ''}
     </div>
   </section>
   <div id="mylist" class="listing"></div>`;
@@ -537,8 +553,8 @@ async function viewLists() {
   $('#import-file').addEventListener('change', e => { const f = e.target.files[0]; if (f) importBackup(f); });
   const el = $('#mylist');
   if (!keys.length && !ratedKeys.length) {
-    el.innerHTML = emptyState('Your list is empty', 'Tap the heart on anything you love, or give it a rating, and it will show up here.',
-      `<a class="btn btn--primary" href="#/categories">Browse categories</a>`);
+    el.innerHTML = emptyState(t('Your list is empty'), t('Tap the heart on anything you love, or give it a rating, and it will show up here.'),
+      `<a class="btn btn--primary" href="#/categories">${t('Browse categories')}</a>`);
     return;
   }
   const all = (await loadAll()).flat();
@@ -550,69 +566,69 @@ async function viewLists() {
 
   const groups = CATEGORIES.map(c => ({ c, items: savedItems.filter(it => it.cat === c.id) })).filter(g => g.items.length);
   el.innerHTML = `
-    ${groups.length ? `<h2 class="listing__label">${icon('heart')} Saved · ${savedItems.length}</h2>` +
-      groups.map(g => `<h3 class="group__title" ${catStyle(g.c)}>${icon(g.c.icon)} ${esc(g.c.name)}</h3><ol class="rows">${g.items.map(it => row(it)).join('')}</ol>`).join('') : ''}
-    ${ratedItems.length ? `<h2 class="listing__label">${icon('star')} Rated by you · ${ratedItems.length}</h2><ol class="rows">${ratedItems.map(it => row(it, { showCat: true })).join('')}</ol>` : ''}`;
+    ${groups.length ? `<h2 class="listing__label">${icon('heart')} ${t('Saved · {n}', { n: savedItems.length })}</h2>` +
+      groups.map(g => `<h3 class="group__title" ${catStyle(g.c)}>${icon(g.c.icon)} ${esc(cn(g.c))}</h3><ol class="rows">${g.items.map(it => row(it)).join('')}</ol>`).join('') : ''}
+    ${ratedItems.length ? `<h2 class="listing__label">${icon('star')} ${t('Rated by you · {n}', { n: ratedItems.length })}</h2><ol class="rows">${ratedItems.map(it => row(it, { showCat: true })).join('')}</ol>` : ''}`;
 }
 
 function viewAbout() {
-  setTitle('About us');
+  setTitle(t('About us'));
   const team = ['Sameh R. Bilal', 'Mohamed Faramawy', 'Amr Yasser', 'Sherif Salman', 'Ahmed Nasser', 'Abdallah Khaled', 'Mustafa Hegazi', 'Ahmed El Samahy', 'Mostafa Kamel', 'Mohamed El Tabey'];
   const initials = n => n.split(/\s+/).filter(w => /^[A-Z]/.test(w) && w.length > 2).slice(0, 2).map(w => w[0]).join('');
   main.innerHTML = `
   <section class="pagehead">
-    <p class="eyebrow">About us</p>
-    <h1>Who are we?</h1>
-    <p class="lead">Our mission is to limit the confusion that comes with the variety of options behind every decision, by giving everyone the power to share the pros and cons of their daily choices in categories like restaurants, drinks, places and more.</p>
+    <p class="eyebrow">${t('About us')}</p>
+    <h1>${t('Who are we?')}</h1>
+    <p class="lead">${t('Our mission is to limit the confusion that comes with the variety of options behind every decision, by giving everyone the power to share the pros and cons of their daily choices in categories like restaurants, drinks, places and more.')}</p>
   </section>
   <section class="section facts">
-    <div><b>2017</b><span>Started as a student project in Egypt</span></div>
-    <div><b>10</b><span>Categories of everyday life</span></div>
-    <div><b>1,000</b><span>Ranked picks to explore</span></div>
+    <div><b>2017</b><span>${t('Started as a student project in Egypt')}</span></div>
+    <div><b>10</b><span>${t('Categories of everyday life')}</span></div>
+    <div><b>1,000</b><span>${t('Ranked picks to explore')}</span></div>
   </section>
   <section class="section">
-    <div class="section__head"><h2>Our team</h2></div>
+    <div class="section__head"><h2>${t('Our team')}</h2></div>
     <ul class="team">${team.map((n, i) => `<li><span class="avatar" ${catStyle(CATEGORIES[i % 10])}>${initials(n)}</span>${esc(n)}</li>`).join('')}</ul>
   </section>`;
 }
 
 function viewHow() {
-  setTitle('How it works');
+  setTitle(t('How it works'));
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
   main.innerHTML = `
   <section class="pagehead">
-    <p class="eyebrow">How it works</p>
-    <h1>One list of 100 for every choice.</h1>
-    <p class="lead">The Top 100 rank defines the best 100 items in each of our categories, so you can decide faster and discover more.</p>
+    <p class="eyebrow">${t('How it works')}</p>
+    <h1>${t('One list of 100 for every choice.')}</h1>
+    <p class="lead">${t('The Top 100 rank defines the best 100 items in each of our categories, so you can decide faster and discover more.')}</p>
   </section>
   <section class="section video">
     <video controls preload="none" playsinline poster="assets/art/movies.webp">
       <source src="assets/video/how-it-works.mp4" type="video/mp4">
-      Your browser can't play this video.
+      ${t("Your browser can't play this video.")}
     </video>
   </section>
   <section class="section steps">
     <ol class="steps__list steps__list--4">
-      <li><span>1</span><h3>Pick a category</h3><p>Movies, series, music, books, places, restaurants, cafés, drinks, mobiles or apps.</p></li>
-      <li><span>2</span><h3>Explore the ranking</h3><p>See the top 10 up front, then the full 11 to 100. Filter by tag, search or re-sort.</p></li>
-      <li><span>3</span><h3>Rate from 1 to 10</h3><p>Open any pick to give it your score. Your ratings show next to the community score.</p></li>
-      <li><span>4</span><h3>Build your list</h3><p>Heart the things you love. Your list is saved on this device and works offline.</p></li>
+      <li><span>1</span><h3>${t('Pick a category')}</h3><p>${t('Movies, series, music, books, places, restaurants, cafés, drinks, mobiles or apps.')}</p></li>
+      <li><span>2</span><h3>${t('Explore the ranking')}</h3><p>${t('See the top 10 up front, then the full 11 to 100. Filter by tag, search or re-sort.')}</p></li>
+      <li><span>3</span><h3>${t('Rate from 1 to 10')}</h3><p>${t('Open any pick to give it your score. Your ratings show next to the community score.')}</p></li>
+      <li><span>4</span><h3>${t('Build your list')}</h3><p>${t('Heart the things you love. Your list is saved on this device and works offline.')}</p></li>
     </ol>
   </section>
   <section class="section faq">
-    <div class="section__head"><h2>Good to know</h2></div>
-    <details open><summary>Does it work offline?</summary><p>Yes. Top 100 is a Progressive Web App. Once loaded, every list is stored on your device, so you can browse without a connection.</p></details>
-    <details><summary>How do I install it?</summary><p>${ios
+    <div class="section__head"><h2>${t('Good to know')}</h2></div>
+    <details open><summary>${t('Does it work offline?')}</summary><p>${t('Yes. Top 100 is a Progressive Web App. Once loaded, every list is stored on your device, so you can browse without a connection.')}</p></details>
+    <details><summary>${t('How do I install it?')}</summary><p>${t(ios
       ? 'On iPhone or iPad, tap the Share button in Safari, then “Add to Home Screen”.'
-      : 'Use the install button in the top bar (or your browser menu → “Install app” / “Add to Home screen”).'}</p></details>
-    <details><summary>Where are my ratings stored?</summary><p>In your browser's local storage. Nothing is sent to a server and no account is needed. Clearing site data removes them.</p></details>
-    <details><summary>How are the rankings made?</summary><p>Each list is an editorial ranking based on popularity and acclaim in Egypt. The community score next to each pick reflects that ranking.</p></details>
+      : 'Use the install button in the top bar (or your browser menu → “Install app” / “Add to Home screen”).')}</p></details>
+    <details><summary>${t('Where are my ratings stored?')}</summary><p>${t("In your browser's local storage. Nothing is sent to a server and no account is needed. Clearing site data removes them.")}</p></details>
+    <details><summary>${t('How are the rankings made?')}</summary><p>${t('Each list is an editorial ranking based on popularity and acclaim in Egypt. The community score next to each pick reflects that ranking.')}</p></details>
   </section>`;
 }
 
 function viewNotFound() {
-  setTitle('Not found');
-  main.innerHTML = emptyState('Page not found', 'That page isn’t in our top 100.', `<a class="btn btn--primary" href="#/">Go home</a>`);
+  setTitle(t('Not found'));
+  main.innerHTML = emptyState(t('Page not found'), t('That page isn’t in our top 100.'), `<a class="btn btn--primary" href="#/">${t('Go home')}</a>`);
 }
 
 /* ------------------------------------------------------------------ *
@@ -643,37 +659,43 @@ function renderSheet(it, list) {
     <header class="sheet__head" ${catStyle(c)}>
       <img class="sheet__art" src="assets/art/${c.id}.webp" alt="">
       <div class="sheet__top">
-        <span class="sheet__badge">${icon(c.icon)} #${it.rank} in ${esc(c.name)}</span>
-        <button class="iconbtn iconbtn--onc" type="button" data-action="close-sheet" aria-label="Close">${icon('x')}</button>
+        <span class="sheet__badge">${icon(c.icon)} ${esc(t('#{rank} in {cat}', { rank: it.rank, cat: cn(c) }))}</span>
+        <button class="iconbtn iconbtn--onc" type="button" data-action="close-sheet" aria-label="${t('Close')}">${icon('x')}</button>
       </div>
-      <h2 id="sheet-title">${esc(it.name)}</h2>
-      ${ar(it.nameAr)}
-      <p class="sheet__meta">${esc(it.meta)}</p>
+      <div class="sheet__id">
+        ${thumb(it, 'thumb--sheet')}
+        <div>
+          <h2 id="sheet-title">${esc(nm(it))}</h2>
+          ${subName(it)}
+          <p class="sheet__meta"><span${en()}>${esc(it.meta)}</span></p>
+        </div>
+      </div>
     </header>
     <div class="sheet__body">
-      <p class="sheet__desc">${esc(it.description)}</p>
-      ${(it.tags || []).length ? `<div class="chips chips--static">${it.tags.map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div>` : ''}
+      <p class="sheet__desc"${en()}>${esc(it.description)}</p>
+      ${it.imgPage ? `<p class="credit">${t('Image:')} <a href="${esc(it.imgPage)}" target="_blank" rel="noopener noreferrer">Wikipedia</a></p>` : ''}
+      ${(it.tags || []).length ? `<div class="chips chips--static">${it.tags.map(g => `<span class="chip">${esc(tag(g))}</span>`).join('')}</div>` : ''}
       <div class="scores">
-        <div><span class="scores__big" id="comm-val">${community(it).rating.toFixed(1)}</span><span class="scores__label" id="comm-label">Community · ${fmt(community(it).votes)} votes${mineVal ? ' incl. yours' : ''}</span></div>
-        <div><span class="scores__big" id="mine-val">${mineVal || '–'}</span><span class="scores__label">Your rating</span></div>
+        <div><span class="scores__big" id="comm-val">${community(it).rating.toFixed(1)}</span><span class="scores__label" id="comm-label">${t(mineVal ? 'Community · {n} votes incl. yours' : 'Community · {n} votes', { n: fmt(community(it).votes) })}</span></div>
+        <div><span class="scores__big" id="mine-val">${mineVal || '–'}</span><span class="scores__label">${t('Your rating')}</span></div>
       </div>
       <fieldset class="rate">
-        <legend>Rate it</legend>
+        <legend>${t('Rate it')}</legend>
         <div class="rate__stars" id="rate-stars">
           ${Array.from({ length: 10 }, (_, i) => i + 1).map(v =>
-            `<button type="button" data-rate="${v}" aria-label="Rate ${v} out of 10" aria-pressed="${v === mineVal}" class="${v <= mineVal ? 'on' : ''}">${icon('star')}<span>${v}</span></button>`).join('')}
+            `<button type="button" data-rate="${v}" aria-label="${t('Rate {v} out of 10', { v })}" aria-pressed="${v === mineVal}" class="${v <= mineVal ? 'on' : ''}">${icon('star')}<span>${v}</span></button>`).join('')}
         </div>
       </fieldset>
       <div class="sheet__actions">
-        <button class="btn ${saved ? 'btn--on' : 'btn--primary'}" type="button" data-save="${esc(it.key)}" aria-pressed="${saved}">${icon('heart')} <span>${saved ? 'Saved' : 'Save to My list'}</span></button>
-        <button class="btn" type="button" data-action="share-item">${icon('share')} Share</button>
+        <button class="btn ${saved ? 'btn--on' : 'btn--primary'}" type="button" data-save="${esc(it.key)}" aria-pressed="${saved}">${icon('heart')} <span>${t(saved ? 'Saved' : 'Save to My list')}</span></button>
+        <button class="btn" type="button" data-action="share-item">${icon('share')} ${t('Share')}</button>
       </div>
       <div class="extlinks">
-        <p class="extlinks__label">Find it</p>
+        <p class="extlinks__label">${t('Find it')}</p>
         <div class="extlinks__row">${(LINKS[it.cat]?.(it) || []).map(([label, ico, href]) =>
-          `<a class="btn btn--ghost btn--sm" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${icon(ico)} ${esc(label)}</a>`).join('')}</div>
+          `<a class="btn btn--ghost btn--sm" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${icon(ico)} ${esc(t(label))}</a>`).join('')}</div>
       </div>
-      <nav class="sheet__nav" aria-label="Neighbouring picks">
+      <nav class="sheet__nav" aria-label="${t('Neighbouring picks')}">
         ${prev ? `<a class="btn btn--ghost" href="${itemHref(prev)}" data-replace>${icon('chevronLeft')} #${prev.rank}</a>` : '<span></span>'}
         ${next ? `<a class="btn btn--ghost" href="${itemHref(next)}" data-replace>#${next.rank} ${icon('chevronRight')}</a>` : '<span></span>'}
       </nav>
@@ -718,22 +740,22 @@ function renderPalette(raw) {
   const resultItem = (it, i) => {
     const c = byId[it.cat];
     return `<li><a href="${itemHref(it)}" role="option" class="${i === 0 ? 'active' : ''}" ${catStyle(c)}>
-      <span class="palette__ico">${icon(c.icon)}</span>
-      <span class="palette__text"><b>${esc(it.name)}</b> ${ar(it.nameAr)}<small>#${it.rank} in ${esc(c.name)} · ${esc(it.meta)}</small></span>
+      ${thumb(it, 'thumb--pal')}
+      <span class="palette__text"><b>${esc(nm(it))}</b> ${subName(it)}<small>${esc(t('#{rank} in {cat}', { rank: it.rank, cat: cn(c) }))} · <span${en()}>${esc(it.meta)}</span></small></span>
       ${score(it)}</a></li>`;
   };
   if (!q) {
     const byKey = index ? new Map(index.map(e => [e.it.key, e.it])) : null;
     const recent = byKey ? state.recent.map(k => byKey.get(k)).filter(Boolean) : [];
     pResults.innerHTML = `
-      ${recent.length ? `<div class="palette__head"><p class="palette__label">Recently viewed</p><button type="button" class="palette__clear" data-action="clear-recent">Clear</button></div>
+      ${recent.length ? `<div class="palette__head"><p class="palette__label">${t('Recently viewed')}</p><button type="button" class="palette__clear" data-action="clear-recent">${t('Clear')}</button></div>
         <ul class="palette__list" role="listbox">${recent.map(resultItem).join('')}</ul>` : ''}
       <p class="palette__label">Jump to a category</p>
-      <div class="palette__cats">${CATEGORIES.map(c => `<a href="#/c/${c.id}" ${catStyle(c)}>${icon(c.icon)}${esc(c.name)}</a>`).join('')}</div>`;
+      <div class="palette__cats">${CATEGORIES.map(c => `<a href="#/c/${c.id}" ${catStyle(c)}>${icon(c.icon)}${esc(cn(c))}</a>`).join('')}</div>`;
     return;
   }
-  if (!index) { pResults.innerHTML = '<p class="palette__label">Loading lists…</p>'; return; }
-  const cats = CATEGORIES.filter(c => norm(c.name).includes(q) || c.id.includes(q) || norm(c.singular).includes(q));
+  if (!index) { pResults.innerHTML = `<p class="palette__label">${t('Loading lists…')}</p>`; return; }
+  const cats = CATEGORIES.filter(c => norm(c.name).includes(q) || c.id.includes(q) || norm(c.singular).includes(q) || norm(CAT_AR[c.id].name).includes(q) || norm(CAT_AR[c.id].singular).includes(q));
   const hits = [];
   for (const e of index) {
     let s = 0;
@@ -745,10 +767,10 @@ function renderPalette(raw) {
   hits.sort((a, b) => b[0] - a[0] || a[1].rank - b[1].rank);
   const top = hits.slice(0, 40);
   const catHtml = cats.length
-    ? `<p class="palette__label">Categories</p><div class="palette__cats">${cats.map(c => `<a href="#/c/${c.id}" ${catStyle(c)}>${icon(c.icon)}${esc(c.name)}</a>`).join('')}</div>` : '';
+    ? `<p class="palette__label">${t('Categories')}</p><div class="palette__cats">${cats.map(c => `<a href="#/c/${c.id}" ${catStyle(c)}>${icon(c.icon)}${esc(cn(c))}</a>`).join('')}</div>` : '';
   pResults.innerHTML = catHtml + (top.length
-    ? `<p class="palette__label">${hits.length} result${hits.length > 1 ? 's' : ''}</p><ul class="palette__list" role="listbox">${top.map(([, it], i) => resultItem(it, i)).join('')}</ul>`
-    : (cats.length ? '' : `<p class="palette__label">No matches for “${esc(raw.trim())}”</p>`));
+    ? `<p class="palette__label">${hits.length > 1 ? t('{n} results', { n: hits.length }) : t('1 result')}</p><ul class="palette__list" role="listbox">${top.map(([, it], i) => resultItem(it, i)).join('')}</ul>`
+    : (cats.length ? '' : `<p class="palette__label">${esc(t('No matches for “{q}”', { q: raw.trim() }))}</p>`));
 }
 
 pInput.addEventListener('input', () => renderPalette(pInput.value));
@@ -772,6 +794,8 @@ palette.addEventListener('click', e => { if (e.target === palette) palette.close
 /* ------------------------------------------------------------------ *
  * Saving & rating
  * ------------------------------------------------------------------ */
+const itemByKey = key => knownItems.get(key);
+const knownItems = new Map();
 function toggleSave(key) {
   const on = !state.saved[key];
   if (on) state.saved[key] = Date.now(); else delete state.saved[key];
@@ -780,12 +804,13 @@ function toggleSave(key) {
     b.setAttribute('aria-pressed', on);
     if (b.classList.contains('btn')) {
       b.classList.toggle('btn--on', on); b.classList.toggle('btn--primary', !on);
-      b.querySelector('span').textContent = on ? 'Saved' : 'Save to My list';
+      b.querySelector('span').textContent = t(on ? 'Saved' : 'Save to My list');
     } else {
-      b.setAttribute('aria-label', b.getAttribute('aria-label').replace(/^(Remove from|Save to)/, on ? 'Remove from' : 'Save to'));
+      const it = itemByKey(key);
+      if (it) b.setAttribute('aria-label', t(on ? 'Remove from My list: {name}' : 'Save to My list: {name}', { name: nm(it) }));
     }
   });
-  toast(on ? 'Saved to My list' : 'Removed from My list', on ? { label: 'View', href: '#/lists' } : null);
+  toast(t(on ? 'Saved to My list' : 'Removed from My list'), on ? { label: t('View'), href: '#/lists' } : null);
   refreshStats();
   refreshStage(key);
 }
@@ -804,14 +829,14 @@ function setRating(v) {
   $('#mine-val').textContent = val || '–';
   const comm = community(it);
   $('#comm-val').textContent = comm.rating.toFixed(1);
-  $('#comm-label').textContent = `Community · ${fmt(comm.votes)} votes${val ? ' incl. yours' : ''}`;
+  $('#comm-label').textContent = t(val ? 'Community · {n} votes incl. yours' : 'Community · {n} votes', { n: fmt(comm.votes) });
   // update visible list rows/cards for this item
   $$(`[data-save="${CSS.escape(it.key)}"]`).forEach(b => {
     const host = b.closest('.row__end, .card'); if (!host) return;
     const holder = host.classList.contains('card') ? host.querySelector('.card__foot') : host;
     holder.querySelector('[data-score]').textContent = comm.rating.toFixed(1);
     const votes = holder.querySelector('.card__votes');
-    if (votes) votes.textContent = `${fmt(comm.votes)} votes`;
+    if (votes) votes.textContent = `${fmt(comm.votes)} ${t('votes')}`;
     holder.querySelector('.mine')?.remove();
     if (val) holder.querySelector('.score').insertAdjacentHTML(host.classList.contains('card') ? 'afterend' : 'beforebegin', mine(it));
   });
@@ -830,9 +855,9 @@ async function share(data) {
   try {
     if (navigator.share) { await navigator.share(data); return; }
     await navigator.clipboard.writeText([data.text, data.url].filter(Boolean).join('\n'));
-    toast('Copied to clipboard');
+    toast(t('Copied to clipboard'));
   } catch (err) {
-    if (err?.name !== 'AbortError') toast('Sharing isn’t available here');
+    if (err?.name !== 'AbortError') toast(t('Sharing isn’t available here'));
   }
 }
 
@@ -840,8 +865,8 @@ async function shareList() {
   const all = (await loadAll()).flat();
   const find = Object.fromEntries(all.map(it => [it.key, it]));
   const lines = Object.keys(state.saved).map(k => find[k]).filter(Boolean)
-    .map(it => `• ${it.name} (#${it.rank} ${byId[it.cat].name})`);
-  share({ title: 'My Top 100 list', text: `My Top 100 Egypt list:\n${lines.join('\n')}`, url: location.href.split('#')[0] });
+    .map(it => `• ${nm(it)} (#${it.rank} ${cn(byId[it.cat])})`);
+  share({ title: t('My Top 100 list'), text: `${t('My Top 100 Egypt list:')}\n${lines.join('\n')}`, url: location.href.split('#')[0] });
 }
 
 /* Backup / restore — replaces the old account login as a way to move your list between devices. */
@@ -851,7 +876,7 @@ function exportBackup() {
   const a = Object.assign(document.createElement('a'), { href: url, download: `top100-my-list-${new Date().toISOString().slice(0, 10)}.json` });
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
-  toast('Backup downloaded');
+  toast(t('Backup downloaded'));
 }
 
 async function importBackup(file) {
@@ -865,9 +890,9 @@ async function importBackup(file) {
     state.ratings = { ...state.ratings, ...ratings };
     store.set('saved', state.saved); store.set('ratings', state.ratings);
     state.view = null; render();
-    toast(`Restored ${Object.keys(saved).length} saved and ${Object.keys(ratings).length} rated`);
+    toast(t('Restored {s} saved and {r} rated', { s: Object.keys(saved).length, r: Object.keys(ratings).length }));
   } catch {
-    toast('That file isn’t a Top 100 backup');
+    toast(t('That file isn’t a Top 100 backup'));
   }
 }
 
@@ -897,7 +922,7 @@ const isDark = () => (document.documentElement.dataset.theme || (mq.matches ? 'd
 function paintThemeBtn() {
   const b = $('[data-action="theme"]');
   b.innerHTML = icon(isDark() ? 'sun' : 'moon');
-  b.setAttribute('aria-label', isDark() ? 'Switch to light mode' : 'Switch to dark mode');
+  b.setAttribute('aria-label', t(isDark() ? 'Switch to light mode' : 'Switch to dark mode'));
   $('meta[name="theme-color"]').content = isDark() ? '#151313' : '#e34b2a';
 }
 function toggleTheme() {
@@ -972,6 +997,7 @@ document.addEventListener('click', async e => {
     case 'surprise': surprise(); break;
     case 'tot-next': newPair(); renderThisOrThat(); break;
     case 'theme': toggleTheme(); break;
+    case 'lang': setLang(isAr() ? 'en' : 'ar'); paintShell(); paintThemeBtn(); state.view = null; render(); break;
     case 'close-sheet': closeSheet(); break;
     case 'install': promptInstall(); break;
     case 'retry': state.view = null; render(); break;
@@ -983,7 +1009,7 @@ document.addEventListener('click', async e => {
       break;
     case 'share-item': {
       const it = state.sheetItem; if (!it) break;
-      share({ title: it.name, text: `${it.name} is #${it.rank} in Top 100 ${byId[it.cat].name} Egypt`, url: location.href });
+      share({ title: nm(it), text: t('{name} is #{rank} in Top 100 {cat} Egypt', { name: nm(it), rank: it.rank, cat: cn(byId[it.cat]) }), url: location.href });
       break;
     }
     case 'share-list': shareList(); break;
@@ -991,11 +1017,11 @@ document.addEventListener('click', async e => {
     case 'export-list': exportBackup(); break;
     case 'import-list': $('#import-file')?.click(); break;
     case 'clear-list':
-      if (confirm('Remove all saved items and your ratings from this device?')) {
+      if (confirm(t('Remove all saved items and your ratings from this device?'))) {
         state.saved = {}; state.ratings = {};
         store.set('saved', {}); store.set('ratings', {});
         state.view = null; render();
-        toast('My list cleared');
+        toast(t('My list cleared'));
       }
       break;
   }
@@ -1008,7 +1034,7 @@ document.addEventListener('keydown', e => {
   }
   if (sheet.open && !typing && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
     const it = state.sheetItem; if (!it) return;
-    const n = it.rank + (e.key === 'ArrowRight' ? 1 : -1);
+    const n = it.rank + ((e.key === 'ArrowRight') !== isAr() ? 1 : -1);
     if (n >= 1 && n <= 100) location.replace(`#/c/${it.cat}/${n}`);
   }
 });
@@ -1020,7 +1046,7 @@ let deferredInstall = null;
 const installBtn = $('[data-action="install"]');
 installBtn.innerHTML = icon('download');
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredInstall = e; installBtn.hidden = false; });
-window.addEventListener('appinstalled', () => { installBtn.hidden = true; deferredInstall = null; toast('Top 100 installed'); });
+window.addEventListener('appinstalled', () => { installBtn.hidden = true; deferredInstall = null; toast(t('Top 100 installed')); });
 async function promptInstall() {
   if (!deferredInstall) return;
   deferredInstall.prompt();
@@ -1032,7 +1058,7 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   window.addEventListener('load', async () => {
     try {
       const reg = await navigator.serviceWorker.register('sw.js');
-      const offerUpdate = w => toast('A new version is available', { label: 'Reload', onClick: () => w.postMessage('skipWaiting') }, 0);
+      const offerUpdate = w => toast(t('A new version is available'), { label: t('Reload'), onClick: () => w.postMessage('skipWaiting') }, 0);
       if (reg.waiting && navigator.serviceWorker.controller) offerUpdate(reg.waiting);
       reg.addEventListener('updatefound', () => {
         const w = reg.installing;
@@ -1046,8 +1072,8 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   });
 }
 
-window.addEventListener('offline', () => toast('You’re offline. Saved lists still work.'));
-window.addEventListener('online', () => toast('Back online'));
+window.addEventListener('offline', () => toast(t('You’re offline. Saved lists still work.')));
+window.addEventListener('online', () => toast(t('Back online')));
 
 /* ------------------------------------------------------------------ *
  * Boot
@@ -1056,6 +1082,19 @@ $$('[data-ico]').forEach(s => { s.outerHTML = icon(s.dataset.ico); });
 $('.searchbtn__ico').outerHTML = icon('search');
 $('.palette__ico').outerHTML = icon('search');
 $$('[data-year]').forEach(s => { s.textContent = new Date().getFullYear(); });
+/* Static shell text (nav, footer, search box) follows the language too. */
+function paintShell() {
+  applyLang();
+  $$('[data-i18n]').forEach(el => { el.dataset.i18nEn ??= el.innerHTML; el.innerHTML = t(el.dataset.i18nEn); });
+  $$('[data-i18n-attr]').forEach(el => el.dataset.i18nAttr.split(',').forEach(a => {
+    const k = 'i18nEn' + a.replace(/(^|-)(.)/g, (m, d, ch) => ch.toUpperCase());
+    el.dataset[k] ??= el.getAttribute(a);
+    el.setAttribute(a, t(el.dataset[k]));
+  }));
+  const lb = $('[data-action="lang"]');
+  if (lb) { lb.textContent = isAr() ? 'EN' : 'ع'; lb.setAttribute('lang', isAr() ? 'en' : 'ar'); lb.setAttribute('aria-label', isAr() ? 'Switch to English' : 'التبديل إلى العربية'); }
+}
+paintShell();
 paintThemeBtn();
 initMotion();
 render();
