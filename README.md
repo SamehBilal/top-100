@@ -47,6 +47,14 @@ node scripts/serve.mjs 8080
 
 Then open http://localhost:8080.
 
+## Sharing and search engines
+
+- **Share card:** `assets/social/og-image.jpg` (1200×630) is used for Open Graph and Twitter/X `summary_large_image` cards (Facebook, WhatsApp, LinkedIn, Telegram, X, iMessage).
+- **Meta tags:** `index.html` has the description, canonical URL, `hreflang` for English/Arabic, theme colours, home-screen tags and JSON-LD (WebSite, Organization, WebApplication).
+- **Per page:** every page and every opened pick updates the title, description and share tags while you browse.
+- **Crawling:** `robots.txt` and `sitemap.xml` are in the root.
+- **Site address:** the live address is assumed to be `https://samehbilal.github.io/top-100/`. If you host it elsewhere, replace that URL in `index.html`, `robots.txt` and `sitemap.xml`; social cards need the full address to show the image.
+
 ## Deploy
 
 Upload the folder to any static host, such as GitHub Pages, Netlify or Cloudflare Pages. All paths are relative and routing uses the URL hash (`#/c/movies/12`), so it also works from a sub-path like `username.github.io/top-100/`.

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samehbilal.github.io/top-100/sitemap.xml

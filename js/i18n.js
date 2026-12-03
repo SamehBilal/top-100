@@ -153,6 +153,7 @@ const AR = {
   'Top 10 {cat}': 'أفضل 10 {cat}',
   'Top 100 Egypt presents': 'توب 100 مصر تقدّم', 'To': 'إلى', 'Destination': 'الوجهة', 'Cold & hot picks': 'مشروبات ساقعة وسخنة', 'Open or close the fridge': 'افتح أو اقفل التلاجة',
   'Top 10 phones': 'أفضل 10 موبايلات', 'Brand': 'الماركة', 'Highlight': 'ميزة', 'Phones': 'موبايلات', 'Apps': 'تطبيقات', 'Top 10 apps': 'أفضل 10 تطبيقات',
+  'The best 100 of everything in Egypt': 'أفضل 100 في كل حاجة في مصر', 'in': 'في',
   'Remote control': 'الريموت', 'Power': 'تشغيل/إيقاف', 'Input': 'المدخل', 'Last channel': 'القناة السابقة', 'Channel 1': 'القناة 1',
   'Volume up': 'علّي الصوت', 'Volume down': 'وطّي الصوت', 'Vol': 'صوت', 'Mute': 'كتم', 'Info': 'معلومات', 'Channel surf': 'تقليب القنوات',
   'Remote light/dark': 'ريموت فاتح/داكن', 'Disc shelf': 'رف الأسطوانات', 'Artist': 'الفنان', 'Year': 'السنة',

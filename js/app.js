@@ -96,7 +96,7 @@ const cBlurb = c => (isAr() ? CAT_AR[c.id].blurb : c.blurb);
 const nm = it => (isAr() ? (it.nameAr || it.name) : it.name);
 const en = () => (isAr() ? ' lang="en" dir="ltr"' : '');
 const ar = s => s ? `<span class="ar" lang="ar" dir="rtl">${esc(s)}</span>` : '';
-const subName = it => (isAr() ? (it.nameAr ? `<span class="ar" lang="en" dir="ltr">${esc(nm(it))}</span>` : '') : ar(it.nameAr));
+const subName = it => (isAr() ? (it.nameAr ? `<span class="ar" lang="en" dir="ltr">${esc(it.name)}</span>` : '') : ar(it.nameAr));
 const score = it => `<span class="score" title="${t('Community rating')}">${icon('star', 'ico--fill')}<span data-score>${community(it).rating.toFixed(1)}</span></span>`;
 const mine = it => state.ratings[it.key] ? `<span class="mine" title="${t('Your rating')}">${t('You {n}', { n: state.ratings[it.key] })}</span>` : '';
 const heartBtn = it => {
@@ -163,7 +163,27 @@ function errorState() {
  * ------------------------------------------------------------------ */
 const main = $('#main');
 
-function setTitle(x) { document.title = x ? `${x} · ${t('Top 100 Egypt')}` : t('Top 100 Egypt'); }
+/* Title + description + share tags for the current view (used by the browser, share sheets and bookmarks). */
+const DEFAULT_DESC = () => t('Movies, songs, places, restaurants, phones and more. Ranked, rated and ready, so every choice gets easier.');
+function setMeta(name, value, attr = 'name') {
+  let m = document.head.querySelector(`meta[${attr}="${name}"]`);
+  if (!m) { m = document.createElement('meta'); m.setAttribute(attr, name); document.head.append(m); }
+  m.setAttribute('content', value);
+}
+function setTitle(x, desc, image) {
+  document.title = x ? `${x} · ${t('Top 100 Egypt')}` : `${t('Top 100 Egypt')} · ${t('The best 100 of everything in Egypt')}`;
+  const d = desc || DEFAULT_DESC();
+  setMeta('description', d);
+  setMeta('og:title', document.title, 'property');
+  setMeta('og:description', d, 'property');
+  setMeta('og:url', location.href, 'property');
+  setMeta('og:locale', isAr() ? 'ar_EG' : 'en_US', 'property');
+  setMeta('twitter:title', document.title);
+  setMeta('twitter:description', d);
+  const img = image || new URL('assets/social/og-image.jpg', location.href).href;
+  setMeta('og:image', img, 'property');
+  setMeta('twitter:image', img);
+}
 
 async function viewHome() {
   setTitle('');
@@ -406,7 +426,7 @@ const catUI = { id: null, q: '', sort: 'rank', tag: '' };
 async function viewCategory(id) {
   const c = byId[id];
   if (!c) return viewNotFound();
-  setTitle(cn(c));
+  setTitle(cn(c), cTag(c) + ' · ' + cBlurb(c));
   Object.assign(catUI, { id, q: '', sort: 'rank', tag: '' });
 
   main.innerHTML = `
@@ -887,6 +907,7 @@ async function openSheet(catId, rank) {
 }
 
 function renderSheet(it, list) {
+  setTitle(nm(it), `#${it.rank} ${t('in')} ${cn(byId[it.cat])} · ${it.description || ''}`, it.img);
   const c = byId[it.cat];
   const mineVal = state.ratings[it.key] || 0;
   const saved = !!state.saved[it.key];
@@ -943,11 +964,16 @@ function closeSheet() {
   sheet.close();
 }
 
-sheet.addEventListener('close', () => {
+// Some browsers fire only `toggle` (not `close`) when a dialog closes, so handle both; running twice is harmless.
+function onSheetClosed() {
+  if (sheet.open) return;
   state.sheetItem = null;
   const r = route();
+  if (r.parts[0] === 'c' && byId[r.parts[1]]) { const c = byId[r.parts[1]]; setTitle(cn(c), cTag(c) + ' · ' + cBlurb(c)); }
   if (r.parts[0] === 'c' && r.parts[2]) location.replace(`#/c/${r.parts[1]}`);
-});
+}
+sheet.addEventListener('close', onSheetClosed);
+sheet.addEventListener('toggle', e => { if (e.newState === 'closed') onSheetClosed(); });
 sheet.addEventListener('click', e => { if (e.target === sheet) closeSheet(); }); // backdrop
 
 /* ------------------------------------------------------------------ *
@@ -1159,7 +1185,12 @@ function paintThemeBtn() {
   const b = $('[data-action="theme"]');
   b.innerHTML = icon(isDark() ? 'sun' : 'moon');
   b.setAttribute('aria-label', t(isDark() ? 'Switch to light mode' : 'Switch to dark mode'));
-  $('meta[name="theme-color"]').content = isDark() ? '#151313' : '#e34b2a';
+  // With a theme picked by hand, both tags follow it; otherwise each keeps matching its own media query.
+  const forced = document.documentElement.dataset.theme;
+  $$('meta[name="theme-color"]').forEach(m => {
+    const mediaDark = /dark/.test(m.media || '');
+    m.content = (forced ? isDark() : mediaDark) ? '#0F0F0F' : '#F5F1E9';
+  });
 }
 function toggleTheme() {
   const next = isDark() ? 'light' : 'dark';

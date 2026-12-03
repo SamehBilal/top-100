@@ -1,7 +1,7 @@
 {
   "name": "Top 100 Egypt",
   "short_name": "Top 100",
-  "description": "The best 100 in Egypt across 10 categories: movies, series, music, books, places, restaurants, cafés, drinks, mobiles and apps.",
+  "description": "The best 100 of everything in Egypt: movies, series, music, books, places, restaurants, cafés, drinks, phones and apps. Rate picks, build your list, works offline, in English and Arabic.",
   "id": "./",
   "start_url": "./#/",
   "scope": "./",
@@ -11,13 +11,16 @@
     "standalone"
   ],
   "orientation": "any",
-  "background_color": "#faf6f2",
-  "theme_color": "#e34b2a",
+  "background_color": "#0F0F0F",
+  "theme_color": "#0F0F0F",
   "lang": "en",
   "categories": [
     "entertainment",
     "lifestyle",
-    "travel"
+    "travel",
+    "food",
+    "books",
+    "music"
   ],
   "icons": [
     {
@@ -45,56 +48,56 @@
       "sizes": "1440x900",
       "type": "image/webp",
       "form_factor": "wide",
-      "label": "Home: pick of the day, this-or-that and the number ones"
+      "label": "Home: the best 100 of everything in Egypt"
     },
     {
       "src": "assets/screenshots/wide-category.webp",
       "sizes": "1440x900",
       "type": "image/webp",
       "form_factor": "wide",
-      "label": "Movies: the top 10 on a cinema screen"
+      "label": "Movies: a Netflix-style top 10 that plays itself"
     },
     {
       "src": "assets/screenshots/wide-item.webp",
       "sizes": "1440x900",
       "type": "image/webp",
       "form_factor": "wide",
-      "label": "Music: spin the top 10 songs on a turntable"
+      "label": "Music: browse a 3D shelf of CDs and open one"
     },
     {
       "src": "assets/screenshots/wide-search.webp",
       "sizes": "1440x900",
       "type": "image/webp",
       "form_factor": "wide",
-      "label": "Search all 1,000 picks in English or Arabic"
+      "label": "Places: every top-10 spot as a ticket, plus search"
     },
     {
       "src": "assets/screenshots/narrow-home.webp",
       "sizes": "824x1830",
       "type": "image/webp",
       "form_factor": "narrow",
-      "label": "Pick a category"
+      "label": "Ten categories, each with its own top 100"
     },
     {
       "src": "assets/screenshots/narrow-category.webp",
       "sizes": "824x1830",
       "type": "image/webp",
       "form_factor": "narrow",
-      "label": "Series: flip channels through the top 10"
+      "label": "Series: flip channels with a smart TV remote"
     },
     {
       "src": "assets/screenshots/narrow-item.webp",
       "sizes": "824x1830",
       "type": "image/webp",
       "form_factor": "narrow",
-      "label": "Drinks: a fridge full of Egypt’s favourites"
+      "label": "Drinks: open the fridge and pick a drink"
     },
     {
       "src": "assets/screenshots/narrow-search.webp",
       "sizes": "824x1830",
       "type": "image/webp",
       "form_factor": "narrow",
-      "label": "Search everything, even in Arabic"
+      "label": "Search in Arabic or English"
     }
   ],
   "shortcuts": [
@@ -104,17 +107,19 @@
       "icons": [
         {
           "src": "assets/icons/icon-192.png",
-          "sizes": "192x192"
+          "sizes": "192x192",
+          "type": "image/png"
         }
       ]
     },
     {
-      "name": "Restaurants",
-      "url": "./#/c/restaurants",
+      "name": "Music",
+      "url": "./#/c/music",
       "icons": [
         {
           "src": "assets/icons/icon-192.png",
-          "sizes": "192x192"
+          "sizes": "192x192",
+          "type": "image/png"
         }
       ]
     },
@@ -124,7 +129,8 @@
       "icons": [
         {
           "src": "assets/icons/icon-192.png",
-          "sizes": "192x192"
+          "sizes": "192x192",
+          "type": "image/png"
         }
       ]
     },
@@ -134,9 +140,15 @@
       "icons": [
         {
           "src": "assets/icons/icon-192.png",
-          "sizes": "192x192"
+          "sizes": "192x192",
+          "type": "image/png"
         }
       ]
     }
-  ]
+  ],
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  }
 }
