@@ -1,9 +1,9 @@
 {
   "name": "Top 100 Egypt",
   "short_name": "Top 100",
-  "description": "The top 100 in Egypt across 10 categories: movies, series, music, books, places, restaurants, cafés, drinks, mobiles and apps.",
+  "description": "The best 100 in Egypt across 10 categories: movies, series, music, books, places, restaurants, cafés, drinks, mobiles and apps.",
   "id": "./",
-  "start_url": "./index.html",
+  "start_url": "./#/",
   "scope": "./",
   "display": "standalone",
   "display_override": [
@@ -11,7 +11,7 @@
     "standalone"
   ],
   "orientation": "any",
-  "background_color": "#ffffff",
+  "background_color": "#faf6f2",
   "theme_color": "#e34b2a",
   "lang": "en",
   "categories": [
@@ -45,21 +45,21 @@
       "sizes": "1440x900",
       "type": "image/webp",
       "form_factor": "wide",
-      "label": "Home: the top 100 in Egypt, in 10 categories"
+      "label": "Home: pick of the day, this-or-that and the number ones"
     },
     {
       "src": "assets/screenshots/wide-category.webp",
       "sizes": "1440x900",
       "type": "image/webp",
       "form_factor": "wide",
-      "label": "Movies: the top 100 Egyptian films"
+      "label": "Movies: the top 10 on a cinema screen"
     },
     {
       "src": "assets/screenshots/wide-item.webp",
       "sizes": "1440x900",
       "type": "image/webp",
       "form_factor": "wide",
-      "label": "Music: the top 100 songs, open any song on YouTube"
+      "label": "Music: spin the top 10 songs on a turntable"
     },
     {
       "src": "assets/screenshots/wide-search.webp",
@@ -73,21 +73,21 @@
       "sizes": "824x1830",
       "type": "image/webp",
       "form_factor": "narrow",
-      "label": "Home"
+      "label": "Pick a category"
     },
     {
       "src": "assets/screenshots/narrow-category.webp",
       "sizes": "824x1830",
       "type": "image/webp",
       "form_factor": "narrow",
-      "label": "The top 100 restaurants in Egypt"
+      "label": "Series: flip channels through the top 10"
     },
     {
       "src": "assets/screenshots/narrow-item.webp",
       "sizes": "824x1830",
       "type": "image/webp",
       "form_factor": "narrow",
-      "label": "Log in to rate any pick from 1 to 10"
+      "label": "Drinks: a fridge full of Egypt’s favourites"
     },
     {
       "src": "assets/screenshots/narrow-search.webp",
@@ -100,7 +100,7 @@
   "shortcuts": [
     {
       "name": "Movies",
-      "url": "./categories/movies.html",
+      "url": "./#/c/movies",
       "icons": [
         {
           "src": "assets/icons/icon-192.png",
@@ -110,7 +110,7 @@
     },
     {
       "name": "Restaurants",
-      "url": "./categories/restaurants.html",
+      "url": "./#/c/restaurants",
       "icons": [
         {
           "src": "assets/icons/icon-192.png",
@@ -120,7 +120,7 @@
     },
     {
       "name": "Places",
-      "url": "./categories/places.html",
+      "url": "./#/c/places",
       "icons": [
         {
           "src": "assets/icons/icon-192.png",
@@ -129,8 +129,8 @@
       ]
     },
     {
-      "name": "My Lists",
-      "url": "./my-lists.html",
+      "name": "My list",
+      "url": "./#/lists",
       "icons": [
         {
           "src": "assets/icons/icon-192.png",

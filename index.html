@@ -1,352 +1,92 @@
-
-<!DOCTYPE html>
-<html lang="en" class="no-js">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Aham 100 | Home Page</title>
-    <meta name="description" content="" />
-    <meta name="keywords" content="" />
-    <meta name="author" content="aham 100" />
-    <link rel="shortcut icon" href="">
-
-
-    <link rel="stylesheet" type="text/css" href="css/normalize.css" />
-    <link rel="stylesheet" type="text/css" href="fonts/font-awesome-4.2.0/css/font-awesome.min.css" />
-    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
-    <link rel="stylesheet" type="text/css" href="css/menu_topside(2).css" />
-    <link rel="stylesheet" type="text/css" href="css/menu.css" />
-    <link href="css/app.css" rel="stylesheet">
-    <script src="js/jquery-3.1.1.min.js"></script>
-    <!--[if IE]>
-    <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]--><script>document.documentElement.className = 'js';</script>
-    
-    <script>
-        $(document).ready(function () {
-
-
-        });
-
-    </script>
-
-    <link rel="manifest" href="manifest.webmanifest">
-    <meta name="theme-color" content="#e34b2a">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
-    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Top 100">
-    <script src="js/top100.js" data-root="./"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Top 100 Egypt</title>
+  <meta name="description" content="The top 100 in Egypt across 10 categories: movies, series, music, books, places, restaurants, cafés, drinks, mobiles and apps.">
+  <meta name="theme-color" content="#e34b2a">
+  <meta name="color-scheme" content="light dark">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Top 100">
+  <meta property="og:title" content="Top 100 Egypt">
+  <meta property="og:description" content="The best 100 in 10 categories, ranked for Egypt.">
+  <meta property="og:image" content="assets/icons/icon-512.png">
+  <link rel="preload" href="assets/fonts/nexa-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/stages.css">
+  <script>
+    // Apply saved theme before first paint to avoid a flash.
+    try { const t = localStorage.getItem('t100:theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script type="module" src="js/app.js"></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <div class="container-div">
-            <div class="menu-wrap">
-
-                <nav class="menu-top">
-                    <div class="profile">
-
-                        <template data-auth="user">                            <img src="img/top100.png" alt="" width="42" height="42" />
-                        <span style="font-size: large;font-weight: bold"><span data-user-name>Top 100</span></span>
-                            </template><script>T100.auth(document.currentScript)</script>
-
-                        <template data-auth="guest">                                <img src="img/top100.png" alt="" width="42" height="42" />
-                        <span>Top 100</span>
-                            </template><script>T100.auth(document.currentScript)</script>
-                    </div>
-                    <template data-auth="user">                    <div class="icon-list">
-                        <a href="admin-panel.html">
-                            <i class="fa fa-lock" aria-hidden="true"></i>
-                            Admin Panel
-                        </a>
-                        
-                        <a href="index.html"
-                           onclick="event.preventDefault(); T100.logout();">
-                            <i class="fa fa-external-link" aria-hidden="true"></i>
-                            Logout
-                        </a>
-
-                        <form id="logout-form" action="index.html" method="POST">
-                            
-                        </form>
-                    </div>
-                    </template><script>T100.auth(document.currentScript)</script>
-                </nav>
-
-                <nav class="menu-side">
-                    <br>
-                    <a href="index.html">
-                        <i class="fa fa-home" aria-hidden="true"></i>
-                        Home
-                    </a>
-                    <a href="categories.html">
-                        <i class="fa fa-align-right" aria-hidden="true"></i>
-                        Categories
-                    </a>
-                    <a href="about.html">
-                        <i class="fa fa-user-secret" aria-hidden="true"></i>
-                        About Us
-                    </a>
-                    <a href="how-it-works.html">
-                        <i class="fa fa-key" aria-hidden="true"></i>
-                        How it Works
-                    </a>
-                </nav>
-            </div>
-
-            <button class="menu-button" id="open-button">
-                <img src="img/top100.png" alt="" width="50px" height="50px">
-            </button>
-
-            <div  class="content-wrap">
-                <div id="resizeSlider" class="content">
-
-
-                    <div id="morphsearch" class="morphsearch">
-                        <form class="morphsearch-form">
-                            <input class="morphsearch-input" type="search" placeholder="Search..." name="input" />
-                            <button class="morphsearch-submit" type="submit">Search</button>
-                        </form>
-                        <div class="morphsearch-content">
-                            <div class="dummy-column">
-                                <h2>Suggested</h2>
-                                <a class="dummy-media-object aja" href="categories/cafes.html">
-                                   <i class="fa fa-coffee" aria-hidden="true"></i>
-                                    <h3>Cafés</h3>
-                                </a>
-                                <a class="dummy-media-object" href="categories/movies.html">
-                                    <i class="fa fa-film" aria-hidden="true"></i>
-                                    <h3>Movies</h3>
-                                </a>
-                                <a class="dummy-media-object" href="categories/music.html">
-                                    <i class="fa fa-music" aria-hidden="true"></i>
-                                    <h3>Music</h3>
-                                </a>
-                                <a class="dummy-media-object" href="categories/mobiles.html">
-                                    <i class="fa fa-tablet" aria-hidden="true"></i>
-                                    <h3>Mobiles</h3>
-                                </a>
-                            </div>
-                            <div class="dummy-column dummy1">
-                                <h2>Popular</h2>
-                                <a class="dummy-media-object aja" href="categories/cafes.html">
-                                    <i class="fa fa-coffee" aria-hidden="true"></i>
-                                    <h3>Cafés</h3>
-                                </a>
-                                <a class="dummy-media-object" href="categories/movies.html">
-                                    <i class="fa fa-film" aria-hidden="true"></i>
-                                    <h3>Movies</h3>
-                                </a>
-                                <a class="dummy-media-object" href="categories/music.html">
-                                    <i class="fa fa-music" aria-hidden="true"></i>
-                                    <h3>Music</h3>
-                                </a>
-                                <a class="dummy-media-object" href="categories/mobiles.html">
-                                    <i class="fa fa-tablet" aria-hidden="true"></i>
-                                    <h3>Mobiles</h3>
-                                </a>
-                            </div>
-                            <div class="dummy-column dummy1">
-                                <h2>Recent</h2>
-                                <a class="dummy-media-object aja" href="categories/cafes.html">
-                                    <i class="fa fa-coffee" aria-hidden="true"></i>
-                                    <h3>Cafés</h3>
-                                </a>
-                                <a class="dummy-media-object" href="categories/movies.html">
-                                    <i class="fa fa-film" aria-hidden="true"></i>
-                                    <h3>Movies</h3>
-                                </a>
-                                <a class="dummy-media-object" href="categories/music.html">
-                                    <i class="fa fa-music" aria-hidden="true"></i>
-                                    <h3>Music</h3>
-                                </a>
-                                <a class="dummy-media-object" href="categories/mobiles.html">
-                                    <i class="fa fa-tablet" aria-hidden="true"></i>
-                                    <h3>Mobiles</h3>
-                                </a>
-                            </div>
-                        </div>
-                        <span class="morphsearch-close"></span>
-                        <div class="overlay"></div>
-                    </div>
-
-                <div class="dummy-fixed">
-                    <template data-auth="guest">                    <a id="sign-up" href="register.html">
-                        <img class="down" src="img/new user.png" alt="" width="70px" height="90px">
-                    </a>
-                    <div class="checkout">
-                        <a class="checkout__button" href="">
-                                <span class="checkout__text">
-                                    <span class=" checkout__text-inner checkout__initial-text">Log In</span>
-                                </span>
-                        </a>
-                        <div class="checkout__order">
-                            <div class="checkout__order-inner">
-                                <div class="checkout__summary input-container">
-
-                                    <form class="form-horizontal" role="form" method="POST" action="login.html">
-                                        
-
-                                        <div class="form-group">
-                                            <label for="email" class="col-md-4 control-label">E-Mail</label>
-
-                                            <div class="col-md-6">
-                                                <input id="email" type="email" class="form-control" name="email" value="" required autofocus>
-
-                                                
-                                            </div>
-                                        </div>
-
-                                        <div class="form-group">
-                                            <label for="password" class="col-md-4 control-label">Password</label>
-
-                                            <div class="col-md-6">
-                                                <input id="password" type="password" class="form-control" name="password" required>
-
-                                                
-                                            </div>
-                                        </div>
-
-                                        <div class="form-group">
-                                            <div class="col-md-6 col-md-offset-4">
-                                                <div class="checkbox">
-                                                    <label>
-                                                        <input type="checkbox" name="remember"> Remember Me
-                                                    </label>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                                        <div class="form-group">
-                                            <div class="col-md-8 col-md-offset-4">
-                                                <button type="submit" class="btn btn-primary">
-                                                    Login
-                                                </button>
-
-                                                <a class="btn btn-link" href="login.html">
-                                                    Forgot Your Password?
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </form>
-                                </div>
-                                <button class="checkout__close checkout__cancel"><i class="icon fa fa-fw fa-close"></i>Close</button>
-                            </div>
-                        </div>
-                    </div>
-                    </template><script>T100.auth(document.currentScript)</script>
-                        <template data-auth="user">                    <span class="copyrights">Copyright © 2017 Top 100. All rights reserved</span>
-                        </template><script>T100.auth(document.currentScript)</script>
-                    <a href=""><div class="checkout__count">
-                            <i class="fa fa-youtube-play" aria-hidden="true"></i>
-                        </div></a>
-                    <a href=""><div class=" one">
-                            <i class="fa fa-instagram" aria-hidden="true"></i>
-                        </div></a>
-                    <a href=""><div class=" two">
-                            <i class="fa fa-twitter" aria-hidden="true"></i>
-                        </div></a>
-                    <a href="">
-                        <div class=" three">
-                            <i class="fa fa-facebook" aria-hidden="true"></i>
-                        </div>
-                    </a>
-                </div>
-                </div>
-            </div>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#/" aria-label="Top 100 home">
+        <img src="assets/icons/logo.png" alt="" width="36" height="36">
+        <span>Top&nbsp;100</span>
+      </a>
+      <nav class="topnav" aria-label="Main">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/categories" data-nav="categories">Categories</a>
+        <a href="#/lists" data-nav="lists">My list</a>
+        <a href="#/how" data-nav="how">How it works</a>
+        <a href="#/about" data-nav="about">About</a>
+      </nav>
+      <div class="topbar__actions">
+        <button class="searchbtn" type="button" data-action="search" aria-label="Search all lists">
+          <span class="searchbtn__ico"></span><span class="searchbtn__label">Search 1,000 picks</span><kbd>/</kbd>
+        </button>
+        <button class="iconbtn" type="button" data-action="install" hidden aria-label="Install app"></button>
+        <button class="iconbtn" type="button" data-action="theme" aria-label="Toggle dark mode"></button>
+      </div>
     </div>
-<script src="js/classie.js"></script>
-<script src="js/main.js"></script>
-<script src="js/demo2.js"></script>
-<script src="js/app.js"></script>
-<script src="js/jquery.min.js"></script>
-<script src="js/jquery-3.1.1.min.js"></script>
-<script src="js/clipboard.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
-<script type="text/javascript" src="js/resize-slider-min.js"></script>
-<script type="text/javascript" src="js/example.js"></script>
+  </header>
 
+  <main id="main" tabindex="-1">
+    <div class="boot" aria-busy="true"><img src="assets/icons/logo.png" alt="" width="72" height="72"></div>
+  </main>
 
-<script src="js/classiee.js"></script>
-<script>
-    (function() {
-        var dummy = document.getElementById('dummy-grid');
-        [].slice.call( document.querySelectorAll( '.checkout' ) ).forEach( function( el ) {
-            var openCtrl = el.querySelector( '.checkout__button' ),
-                    closeCtrl = el.querySelector( '.checkout__cancel' );
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="brand brand--small"><img src="assets/icons/logo.png" alt="" width="28" height="28"><span>Top&nbsp;100</span></div>
+      <p>The best 100 in Egypt, in 10 categories. Rankings are editorial picks; your ratings and list stay on this device.</p>
+      <p class="footer__copy">© 2017–<span data-year></span> Top 100</p>
+    </div>
+  </footer>
 
-            openCtrl.addEventListener( 'click', function(ev) {
-                ev.preventDefault();
-                classie.add( el, 'checkout--active' );
-                classie.add( dummy, 'dummy-grid--highlight' );
-            } );
+  <nav class="tabbar" aria-label="Main">
+    <a href="#/" data-nav="home"><span data-ico="home"></span>Home</a>
+    <a href="#/categories" data-nav="categories"><span data-ico="grid"></span>Browse</a>
+    <button type="button" data-action="search"><span data-ico="search"></span>Search</button>
+    <a href="#/lists" data-nav="lists"><span data-ico="heart"></span>My list</a>
+    <a href="#/about" data-nav="about"><span data-ico="info"></span>About</a>
+  </nav>
 
-            closeCtrl.addEventListener( 'click', function() {
-                classie.remove( el, 'checkout--active' );
-                classie.remove( dummy, 'dummy-grid--highlight' );
-            } );
-        } );
-    })();
-</script>
+  <!-- Search palette -->
+  <dialog class="palette" id="palette" aria-label="Search">
+    <form class="palette__bar" method="dialog" role="search">
+      <span class="palette__ico"></span>
+      <input id="palette-input" type="search" placeholder="Search movies, places, songs, apps…" autocomplete="off" spellcheck="false" aria-label="Search all lists">
+      <button class="palette__close" type="submit" value="close" aria-label="Close search">Esc</button>
+    </form>
+    <div class="palette__body" id="palette-results"></div>
+  </dialog>
 
+  <!-- Item details -->
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet__content" id="sheet-content" tabindex="-1" autofocus></div>
+  </dialog>
 
-<script src="js/classieee.js"></script>
-<script>
-    (function() {
-        var morphSearch = document.getElementById( 'morphsearch' ),
-                input = morphSearch.querySelector( 'input.morphsearch-input' ),
-                ctrlClose = morphSearch.querySelector( 'span.morphsearch-close' ),
-                isOpen = isAnimating = false,
-        // show/hide search area
-                toggleSearch = function(evt) {
-                    // return if open and the input gets focused
-                    if( evt.type.toLowerCase() === 'focus' && isOpen ) return false;
-
-                    var offsets = morphsearch.getBoundingClientRect();
-                    if( isOpen ) {
-                        classie.remove( morphSearch, 'open' );
-
-                        // trick to hide input text once the search overlay closes
-                        // todo: hardcoded times, should be done after transition ends
-                        if( input.value !== '' ) {
-                            setTimeout(function() {
-                                classie.add( morphSearch, 'hideInput' );
-                                setTimeout(function() {
-                                    classie.remove( morphSearch, 'hideInput' );
-                                    input.value = '';
-                                }, 300 );
-                            }, 500);
-                        }
-
-                        input.blur();
-                    }
-                    else {
-                        classie.add( morphSearch, 'open' );
-                    }
-                    isOpen = !isOpen;
-                };
-
-        // events
-        input.addEventListener( 'focus', toggleSearch );
-        ctrlClose.addEventListener( 'click', toggleSearch );
-        // esc key closes search overlay
-        // keyboard navigation events
-        document.addEventListener( 'keydown', function( ev ) {
-            var keyCode = ev.keyCode || ev.which;
-            if( keyCode === 27 && isOpen ) {
-                toggleSearch(ev);
-            }
-        } );
-
-
-        /***** for demo purposes only: don't allow to submit the form *****/
-        morphSearch.querySelector( 'button[type="submit"]' ).addEventListener( 'click', function(ev) { ev.preventDefault(); } );
-    })();
-
-</script>
-
-
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
 </body>
 </html>
