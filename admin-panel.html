@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aham 100 | Admin Panel</title>
+
+    <link rel="stylesheet" type="text/css" href="fonts/font-awesome-4.2.0/css/font-awesome.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/admin-panel.css" />
+    
+    <script src="js/jquery-3.1.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+
+
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#e34b2a">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Top 100">
+    <script src="js/top100.js" data-root="./"></script>
+</head>
+<body>
+    <div class="container">
+        <ul class="nav nav-tabs" role="tablist">
+            <li class="nav-item">
+                <a class="nav-link active" data-toggle="tab" href="#movies" role="tab">
+                    <i class="fa fa-film" aria-hidden="true"></i> Movies
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-toggle="tab" href="#music" role="tab">
+                    <i class="fa fa-music " aria-hidden="true"></i> Music
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-toggle="tab" href="#series" role="tab">
+                    <i class="fa fa-tv " aria-hidden="true"></i> Series
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-toggle="tab" href="#books" role="tab">
+                    <i class="fa fa-book" aria-hidden="true"></i> Books
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-toggle="tab" href="#places" role="tab">
+                    <i class="fa fa-map-marker" aria-hidden="true"></i> Places
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-toggle="tab" href="#mobiles" role="tab">
+                    <i class="fa fa-mobile" aria-hidden="true"></i> Mobiles
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-toggle="tab" href="#apps" role="tab">
+                    <i class="fa fa-th-large" aria-hidden="true"></i> Applications
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-toggle="tab" href="#restaurants" role="tab">
+                    <i class="fa fa-cutlery" aria-hidden="true"></i> Restaurants
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-toggle="tab" href="#cafes" role="tab">
+                    <i class="fa fa-coffee" aria-hidden="true"></i> Cafés
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-toggle="tab" href="#drinks" role="tab">
+                    <i class="fa fa-beer" aria-hidden="true"></i> Drinks
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="index.html" >
+                    <i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i>
+                </a>
+            </li>
+        </ul>
+
+    <!-- Tab panes -->
+        <div class="tab-content">
+            <div class="tab-pane active" id="movies" role="tabpanel">
+                <br>
+                <h1><i class="fa fa-film" aria-hidden="true"></i> Movies</h1>
+                <br>
+                <form action="#" data-form="movies" method="post">
+                    
+                    <div class="row">
+
+                        <div class="form-group col-3">
+                            <label for="input" class=" col-form-label">Name</label>
+                            <input class="form-control" type="text"  id="input" name="name">
+                        </div>
+                        <div class="form-group col-4">
+                            <label for="description" class=" col-form-label">Description</label>
+                            <input class="form-control" type="text"  id="description" name="description">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="position" class=" col-form-label">Position</label>
+                            <input class="form-control" type="number"  id="position" name="position">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="rate" class=" col-form-label">Rate</label>
+                            <input class="form-control" type="number"  id="rate" name="rate">
+                        </div>
+                        <div class="form-group col-2">
+                            <label for="number of rates" class=" col-form-label">Number Of Rates</label>
+                            <input class="form-control" type="number" value="0"  id="number of rates" name="numofrates">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="average" class=" col-form-label">Average</label>
+                            <input class="form-control" type="text"  id="average" name="average">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success" name="button">Submit</button>
+
+                    <button type="submit" class="btn btn-danger" name="stop">Stop Rating</button>
+                </form>
+                <br>
+            </div>
+
+            <div class="tab-pane" id="music" role="tabpanel">
+                <br>
+                <h1><i class="fa fa-music" aria-hidden="true"></i> Music</h1>
+                <br>
+                <form action="#" data-form="music" method="post">
+                    
+                    <div class="row">
+
+                        <div class="form-group col-3">
+                            <label for="input" class=" col-form-label">Name</label>
+                            <input class="form-control" type="text"  id="input" name="name">
+                        </div>
+                        <div class="form-group col-4">
+                            <label for="description" class=" col-form-label">Description</label>
+                            <input class="form-control" type="text"  id="description" name="description">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="position" class=" col-form-label">Position</label>
+                            <input class="form-control" type="number"  id="position" name="position">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="rate" class=" col-form-label">Rate</label>
+                            <input class="form-control" type="number"  id="rate" name="rate">
+                        </div>
+                        <div class="form-group col-2">
+                            <label for="number of rates" class=" col-form-label">Number Of Rates</label>
+                            <input class="form-control" type="number" value="0"  id="number of rates" name="numofrates">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="average" class=" col-form-label">Average</label>
+                            <input class="form-control" type="text"  id="average" name="average">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success" name="button">Submit</button>
+                </form>
+                <br>
+            </div>
+
+            <div class="tab-pane" id="series" role="tabpanel">
+                <br>
+                <h1><i class="fa fa-tv" aria-hidden="true"></i> Series</h1>
+                <br>
+                <form action="#" data-form="series" method="post">
+                    
+                        <div class="row">
+                            <div class="form-group col-3">
+                                <label for="input" class=" col-form-label">Name</label>
+                                <input class="form-control" type="text"  id="input" name="name">
+                            </div>
+                            <div class="form-group col-4">
+                                <label for="description" class=" col-form-label">Description</label>
+                                <input class="form-control" type="text"  id="description" name="description">
+                            </div>
+                            <div class="form-group col-1">
+                                <label for="position" class=" col-form-label">Position</label>
+                                <input class="form-control" type="number"  id="position" name="position">
+                            </div>
+                            <div class="form-group col-1">
+                                <label for="rate" class=" col-form-label">Rate</label>
+                                <input class="form-control" type="number"  id="rate" name="rate">
+                            </div>
+                            <div class="form-group col-2">
+                                <label for="number of rates" class=" col-form-label">Number Of Rates</label>
+                                <input class="form-control" type="number" value="0"  id="number of rates" name="numofrates">
+                            </div>
+                            <div class="form-group col-1">
+                                <label for="average" class=" col-form-label">Average</label>
+                                <input class="form-control" type="text"  id="average" name="average">
+                            </div>
+                        </div>
+                    <button type="submit" class="btn btn-success" name="button">Submit</button>
+                </form>
+                <br>
+            </div>
+
+            <div class="tab-pane" id="books" role="tabpanel">
+                <br>
+                <h1><i class="fa fa-book" aria-hidden="true"></i> Books</h1>
+                <br>
+                <form action="#" data-form="books" method="post">
+                    
+                    <div class="row">
+
+                        <div class="form-group col-3">
+                            <label for="input" class=" col-form-label">Name</label>
+                            <input class="form-control" type="text"  id="input" name="name">
+                        </div>
+                        <div class="form-group col-4">
+                            <label for="description" class=" col-form-label">Description</label>
+                            <input class="form-control" type="text"  id="description" name="description">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="position" class=" col-form-label">Position</label>
+                            <input class="form-control" type="number"  id="position" name="position">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="rate" class=" col-form-label">Rate</label>
+                            <input class="form-control" type="number"  id="rate" name="rate">
+                        </div>
+                        <div class="form-group col-2">
+                            <label for="number of rates" class=" col-form-label">Number Of Rates</label>
+                            <input class="form-control" type="number" value="0"  id="number of rates" name="numofrates">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="average" class=" col-form-label">Average</label>
+                            <input class="form-control" type="text"  id="average" name="average">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success" name="button">Submit</button>
+                </form>
+                <br>
+            </div>
+
+            <div class="tab-pane" id="places" role="tabpanel">
+                <br>
+                <h1><i class="fa fa-map-marker" aria-hidden="true"></i> Places</h1>
+                <br>
+                <form action="#" data-form="places" method="post">
+                    
+                    <div class="row">
+
+                        <div class="form-group col-3">
+                            <label for="input" class=" col-form-label">Name</label>
+                            <input class="form-control" type="text"  id="input" name="name">
+                        </div>
+                        <div class="form-group col-4">
+                            <label for="description" class=" col-form-label">Description</label>
+                            <input class="form-control" type="text"  id="description" name="description">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="position" class=" col-form-label">Position</label>
+                            <input class="form-control" type="number"  id="position" name="position">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="rate" class=" col-form-label">Rate</label>
+                            <input class="form-control" type="number"  id="rate" name="rate">
+                        </div>
+                        <div class="form-group col-2">
+                            <label for="number of rates" class=" col-form-label">Number Of Rates</label>
+                            <input class="form-control" type="number" value="0"  id="number of rates" name="numofrates">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="average" class=" col-form-label">Average</label>
+                            <input class="form-control" type="text"  id="average" name="average">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success" name="button">Submit</button>
+                </form>
+                <br>
+            </div>
+
+            <div class="tab-pane" id="mobiles" role="tabpanel">
+                <br>
+                <h1><i class="fa fa-mobile" aria-hidden="true"></i> Mobiles</h1>
+                <br>
+                <form action="#" data-form="mobiles" method="post">
+                    
+                    <div class="row">
+
+                        <div class="form-group col-3">
+                            <label for="input" class=" col-form-label">Name</label>
+                            <input class="form-control" type="text"  id="input" name="name">
+                        </div>
+                        <div class="form-group col-4">
+                            <label for="description" class=" col-form-label">Description</label>
+                            <input class="form-control" type="text"  id="description" name="description">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="position" class=" col-form-label">Position</label>
+                            <input class="form-control" type="number"  id="position" name="position">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="rate" class=" col-form-label">Rate</label>
+                            <input class="form-control" type="number"  id="rate" name="rate">
+                        </div>
+                        <div class="form-group col-2">
+                            <label for="number of rates" class=" col-form-label">Number Of Rates</label>
+                            <input class="form-control" type="number" value="0"  id="number of rates" name="numofrates">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="average" class=" col-form-label">Average</label>
+                            <input class="form-control" type="text"  id="average" name="average">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success" name="button">Submit</button>
+                </form>
+                <br>
+            </div>
+
+            <div class="tab-pane" id="apps" role="tabpanel">
+                <br>
+                <h1><i class="fa fa-th-large" aria-hidden="true"></i> applications</h1>
+                <br>
+                <form action="#" data-form="apps" method="post">
+                    
+                    <div class="row">
+
+                        <div class="form-group col-3">
+                            <label for="input" class=" col-form-label">Name</label>
+                            <input class="form-control" type="text"  id="input" name="name">
+                        </div>
+                        <div class="form-group col-4">
+                            <label for="description" class=" col-form-label">Description</label>
+                            <input class="form-control" type="text"  id="description" name="description">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="position" class=" col-form-label">Position</label>
+                            <input class="form-control" type="number"  id="position" name="position">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="rate" class=" col-form-label">Rate</label>
+                            <input class="form-control" type="number"  id="rate" name="rate">
+                        </div>
+                        <div class="form-group col-2">
+                            <label for="number of rates" class=" col-form-label">Number Of Rates</label>
+                            <input class="form-control" type="number" value="0"  id="number of rates" name="numofrates">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="average" class=" col-form-label">Average</label>
+                            <input class="form-control" type="text"  id="average" name="average">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success" name="button">Submit</button>
+                </form>
+                <br>
+            </div>
+
+            <div class="tab-pane" id="restaurants" role="tabpanel">
+                <br>
+                <h1><i class="fa fa-cutlery" aria-hidden="true"></i> Restaurants</h1>
+                <br>
+                <form action="#" data-form="restaurants" method="post">
+                    
+                    <div class="row">
+
+                        <div class="form-group col-3">
+                            <label for="input" class=" col-form-label">Name</label>
+                            <input class="form-control" type="text"  id="input" name="name">
+                        </div>
+                        <div class="form-group col-4">
+                            <label for="description" class=" col-form-label">Description</label>
+                            <input class="form-control" type="text"  id="description" name="description">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="position" class=" col-form-label">Position</label>
+                            <input class="form-control" type="number"  id="position" name="position">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="rate" class=" col-form-label">Rate</label>
+                            <input class="form-control" type="number"  id="rate" name="rate">
+                        </div>
+                        <div class="form-group col-2">
+                            <label for="number of rates" class=" col-form-label">Number Of Rates</label>
+                            <input class="form-control" type="number" value="0"  id="number of rates" name="numofrates">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="average" class=" col-form-label">Average</label>
+                            <input class="form-control" type="text"  id="average" name="average">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success" name="button">Submit</button>
+                </form>
+                <br>
+            </div>
+
+            <div class="tab-pane" id="cafes" role="tabpanel">
+                <br>
+                <h1><i class="fa fa-coffee" aria-hidden="true"></i> Cafés</h1>
+                <br>
+                <form action="#" data-form="cafes" method="post">
+                    
+                    <div class="row">
+
+                        <div class="form-group col-3">
+                            <label for="input" class=" col-form-label">Name</label>
+                            <input class="form-control" type="text"  id="input" name="name">
+                        </div>
+                        <div class="form-group col-4">
+                            <label for="description" class=" col-form-label">Description</label>
+                            <input class="form-control" type="text"  id="description" name="description">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="position" class=" col-form-label">Position</label>
+                            <input class="form-control" type="number"  id="position" name="position">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="rate" class=" col-form-label">Rate</label>
+                            <input class="form-control" type="number"  id="rate" name="rate">
+                        </div>
+                        <div class="form-group col-2">
+                            <label for="number of rates" class=" col-form-label">Number Of Rates</label>
+                            <input class="form-control" type="number" value="0"  id="number of rates" name="numofrates">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="average" class=" col-form-label">Average</label>
+                            <input class="form-control" type="text"  id="average" name="average">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success" name="button">Submit</button>
+                </form>
+                <br>
+            </div>
+
+            <div class="tab-pane" id="drinks" role="tabpanel">
+                <br>
+                <h1><i class="fa fa-beer" aria-hidden="true"></i> Drinks</h1>
+                <br>
+                <form action="#" data-form="drinks" method="post">
+                    
+                    <div class="row">
+
+                        <div class="form-group col-3">
+                            <label for="input" class=" col-form-label">Name</label>
+                            <input class="form-control" type="text"  id="input" name="name">
+                        </div>
+                        <div class="form-group col-4">
+                            <label for="description" class=" col-form-label">Description</label>
+                            <input class="form-control" type="text"  id="description" name="description">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="position" class=" col-form-label">Position</label>
+                            <input class="form-control" type="number"  id="position" name="position">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="rate" class=" col-form-label">Rate</label>
+                            <input class="form-control" type="number"  id="rate" name="rate">
+                        </div>
+                        <div class="form-group col-2">
+                            <label for="number of rates" class=" col-form-label">Number Of Rates</label>
+                            <input class="form-control" type="number" value="0"  id="number of rates" name="numofrates">
+                        </div>
+                        <div class="form-group col-1">
+                            <label for="average" class=" col-form-label">Average</label>
+                            <input class="form-control" type="text"  id="average" name="average">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success" name="button">Submit</button>
+                </form>
+                <br>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
