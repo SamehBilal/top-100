@@ -110,7 +110,7 @@ const hueOf = s => { let h = 2166136261; for (const ch of String(s)) { h ^= ch.c
 const initialsOf = s => String(s).replace(/\(.*?\)/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase();
 const CONTAIN = new Set(['apps', 'mobiles']);
 const thumb = (it, cls = '') => `<span class="thumb ${cls}${CONTAIN.has(it.cat) ? ' thumb--contain' : ''}" style="--h:${hueOf(it.name)}" aria-hidden="true"><span class="thumb__txt">${esc(initialsOf(it.name))}</span>${it.img ? `<img src="${esc(it.img)}" alt="" loading="lazy" decoding="async" crossorigin="anonymous" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</span>`;
-initStages({ esc, icon, fmt, ar, subName, heartBtn, itemHref, community, state, thumb, t, nm, cn, en, isAr });
+initStages({ esc, icon, fmt, ar, subName, heartBtn, itemHref, community, state, thumb, t, nm, cn, en, isAr, tag });
 
 function row(it, { showCat = false } = {}) {
   const c = byId[it.cat];

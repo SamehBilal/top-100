@@ -427,3 +427,64 @@
 }
 
 .stage--movies .spot__rank, .stage--series .spot__rank, .stage--places .spot__rank, .stage--cafes .spot__rank { background: var(--brand); }
+
+/* ---------- movies: Netflix-style top 10 reel (after jh3y's "Top 10" pen) ---------- */
+.reel { position: relative; margin: 0 calc(-1 * clamp(16px, 3vw, 28px)); }
+.reel__track {
+  list-style: none; margin: 0; padding: 14px 64px 18px;
+  display: flex; overflow-x: auto; overflow-y: hidden;
+  scrollbar-width: none; counter-reset: reel; scroll-snap-type: x proximity; overscroll-behavior-x: contain;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 56px, #000 calc(100% - 56px), transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 56px, #000 calc(100% - 56px), transparent);
+}
+.reel__track::-webkit-scrollbar { display: none; }
+.reel__item {
+  --w: clamp(104px, 11vw, 128px); --g: clamp(46px, 5vw, 60px);
+  position: relative; flex: 0 0 calc(var(--w) + var(--g)); height: calc(var(--w) * 1.48);
+  counter-increment: reel; scroll-snap-align: center;
+}
+/* the big outlined rank number sits behind the card's leading edge */
+.reel__item::before {
+  content: counter(reel);
+  position: absolute; inset-inline-start: 0; bottom: -4px; z-index: 0;
+  font: 900 calc(var(--w) * 1.42) / .72 'Archivo', var(--display);
+  letter-spacing: -.1em; color: #120f0e;
+  -webkit-text-stroke: 3px rgba(255, 255, 255, .88);
+  text-shadow: 6px 0 22px rgba(0, 0, 0, .9);
+  transform: translateX(-8%); pointer-events: none;
+}
+.reel__item:last-child::before { letter-spacing: -.16em; font-size: calc(var(--w) * 1.22); }
+[dir="rtl"] .reel__item::before { transform: translateX(8%); }
+.stage .reel__card {
+  position: absolute; inset-inline-end: 0; top: 0; bottom: 0; z-index: 1; width: var(--w); padding: 0;
+  border-radius: 12px; overflow: hidden; background: #1f1c1b;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .55);
+  transition: transform .35s var(--ease, ease), box-shadow .35s;
+}
+.reel__card .thumb--fill { border-radius: 0; font-size: 1.4rem; }
+.reel__card .thumb--fill img { filter: saturate(.45) brightness(.9); transition: filter .3s; }
+.reel__card:hover .thumb--fill img, .reel__card[aria-pressed="true"] .thumb--fill img { filter: none; }
+.reel__card::after { content: ''; position: absolute; inset: 45% 0 0; z-index: 1; background: linear-gradient(transparent, rgba(0, 0, 0, .85)); pointer-events: none; }
+.reel__card:hover { transform: translateY(-4px); }
+.reel__card[aria-pressed="true"] { transform: translateY(-8px); box-shadow: 0 0 0 3px #ffd36b, 0 20px 34px rgba(0, 0, 0, .7); }
+.reel__title {
+  position: absolute; inset-inline: 9px; bottom: 9px; z-index: 2;
+  font: 800 .8rem/1.2 var(--display); color: #fff; text-align: start; text-shadow: 0 1px 6px #000;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.reel__arrow {
+  position: absolute; top: 50%; translate: 0 -50%; z-index: 3;
+  display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, .28); background: rgba(15, 15, 15, .72); color: #fff;
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  transition: transform .2s, background .2s, border-color .2s;
+}
+.reel__arrow:hover { background: #ffd36b; color: #1a1410; border-color: #ffd36b; transform: scale(1.06); }
+.reel__arrow .ico { width: 20px; height: 20px; }
+.reel__arrow--prev { inset-inline-start: 10px; }
+.reel__arrow--next { inset-inline-end: 10px; }
+@media (max-width: 560px) {
+  .reel__track { padding-inline: 48px; }
+  .reel__arrow { width: 36px; height: 36px; }
+}
+.stage .reel__card .thumb--fill { background: linear-gradient(150deg, hsl(var(--h) 50% 34%), hsl(calc(var(--h) + 50) 55% 14%)); }

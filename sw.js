@@ -1,6 +1,6 @@
 // Top 100 service worker: precached app shell + data, offline-first.
 // Bump VERSION whenever you change any file so clients pick up the update.
-const VERSION = 'v1.6.0';
+const VERSION = 'v1.10.0';
 const CACHE = `top100-${VERSION}`;
 const RUNTIME = `top100-runtime-${VERSION}`;
 
@@ -12,6 +12,9 @@ const PRECACHE = [
   'css/styles.css',
   'css/stages.css',
   'css/theme.css',
+  'css/remote-discs.css',
+  'css/stages2.css',
+  'css/stages3.css',
   'css/pages.css',
   'css/rtl.css',
   'js/app.js',

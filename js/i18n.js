@@ -151,6 +151,12 @@ const AR = {
   'Now showing': 'يُعرض الآن', 'Now playing': 'يعمل الآن', 'Previous channel': 'القناة السابقة', 'Next channel': 'القناة التالية', 'CH': 'قناة',
   'Gate': 'بوابة', 'The Menu': 'المنيو', 'Chef’s top ten': 'أفضل 10 من الشيف', 'Top 100 · Egypt': 'توب 100 · مصر', 'Today’s top 10': 'أفضل 10 النهارده',
   'Top 10 {cat}': 'أفضل 10 {cat}',
+  'Top 100 Egypt presents': 'توب 100 مصر تقدّم', 'To': 'إلى', 'Destination': 'الوجهة', 'Cold & hot picks': 'مشروبات ساقعة وسخنة', 'Open or close the fridge': 'افتح أو اقفل التلاجة',
+  'Top 10 phones': 'أفضل 10 موبايلات', 'Brand': 'الماركة', 'Highlight': 'ميزة', 'Phones': 'موبايلات', 'Apps': 'تطبيقات', 'Top 10 apps': 'أفضل 10 تطبيقات',
+  'Remote control': 'الريموت', 'Power': 'تشغيل/إيقاف', 'Input': 'المدخل', 'Last channel': 'القناة السابقة', 'Channel 1': 'القناة 1',
+  'Volume up': 'علّي الصوت', 'Volume down': 'وطّي الصوت', 'Vol': 'صوت', 'Mute': 'كتم', 'Info': 'معلومات', 'Channel surf': 'تقليب القنوات',
+  'Remote light/dark': 'ريموت فاتح/داكن', 'Disc shelf': 'رف الأسطوانات', 'Artist': 'الفنان', 'Year': 'السنة',
+  'Album shelf. Left and right arrows browse; Enter opens the album, Escape closes it.': 'رف الأسطوانات. الأسهم يمين وشمال للتنقل، Enter لفتح الألبوم وEscape لقفله.',
 
   // content pages
   'At a glance': 'نظرة سريعة', 'Every category, side by side': 'كل الفئات جنب بعض', 'Average score': 'متوسط التقييم', 'Votes': 'الأصوات', 'Top theme': 'أبرز وسم',

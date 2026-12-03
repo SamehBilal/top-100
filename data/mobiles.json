@@ -11,7 +11,9 @@
       "Flagship",
       "Camera",
       "S Pen"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.00.07.100.png/330px-%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.00.07.100.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S25"
   },
   {
     "rank": 2,
@@ -24,7 +26,9 @@
     "tags": [
       "Flagship",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/IPhone_16_Vector.svg/330px-IPhone_16_Vector.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/IPhone_16"
   },
   {
     "rank": 3,
@@ -37,7 +41,9 @@
     "tags": [
       "Mid-range",
       "Display"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Samsung_Galaxy_A55_5G_2024.jpg/330px-Samsung_Galaxy_A55_5G_2024.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A55_5G"
   },
   {
     "rank": 4,
@@ -50,7 +56,9 @@
     "tags": [
       "Mid-range",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_shop_%E5%B0%8F%E7%B1%B3%E7%B4%85%E7%B1%B3%E5%95%86%E5%BA%97_Xiaomi_Redmi_Store_May_2024_R12S_06.jpg/330px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_shop_%E5%B0%8F%E7%B1%B3%E7%B4%85%E7%B1%B3%E5%95%86%E5%BA%97_Xiaomi_Redmi_Store_May_2024_R12S_06.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Redmi_Note_13"
   },
   {
     "rank": 5,
@@ -63,7 +71,9 @@
     "tags": [
       "Flagship",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/IPhone_16_Vector.svg/330px-IPhone_16_Vector.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/IPhone_16"
   },
   {
     "rank": 6,
@@ -76,7 +86,9 @@
     "tags": [
       "Mid-range",
       "Value"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Samsung_Galaxy_A35_5G_2024_%281%29.jpg/330px-Samsung_Galaxy_A35_5G_2024_%281%29.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A35_5G"
   },
   {
     "rank": 7,
@@ -102,7 +114,9 @@
     "tags": [
       "Flagship",
       "S Pen"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/330px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S24"
   },
   {
     "rank": 9,
@@ -115,7 +129,9 @@
     "tags": [
       "Flagship",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Vector.svg/330px-IPhone_15_Pro_Vector.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/IPhone_15_Pro"
   },
   {
     "rank": 10,
@@ -128,7 +144,9 @@
     "tags": [
       "Budget",
       "Battery"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Logo_Samsung_Galaxy_A15.png/330px-Logo_Samsung_Galaxy_A15.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A15"
   },
   {
     "rank": 11,
@@ -141,7 +159,9 @@
     "tags": [
       "Budget",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Redmi_13_Product_photography_05.jpg/330px-Redmi_13_Product_photography_05.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Redmi_13"
   },
   {
     "rank": 12,
@@ -219,7 +239,9 @@
     "tags": [
       "Flagship",
       "Performance"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/IPhone_16_Vector.svg/330px-IPhone_16_Vector.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/IPhone_16"
   },
   {
     "rank": 18,
@@ -232,7 +254,9 @@
     "tags": [
       "Budget",
       "5G"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Samsung_Galaxy_A25_5G_2024.jpg/330px-Samsung_Galaxy_A25_5G_2024.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A25_5G"
   },
   {
     "rank": 19,
@@ -245,7 +269,9 @@
     "tags": [
       "Flagship",
       "Compact"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/330px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S24"
   },
   {
     "rank": 20,
@@ -258,7 +284,9 @@
     "tags": [
       "Flagship",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_14T_Pro_and_Xiaomi_14T_at_the_Ayala_Malls_Central_Bloc_%282025-01-09%29.jpg/330px-Xiaomi_14T_Pro_and_Xiaomi_14T_at_the_Ayala_Malls_Central_Bloc_%282025-01-09%29.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Xiaomi_14T"
   },
   {
     "rank": 21,
@@ -310,7 +338,9 @@
     "tags": [
       "Budget",
       "Display"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_shop_%E5%B0%8F%E7%B1%B3%E7%B4%85%E7%B1%B3%E5%95%86%E5%BA%97_Xiaomi_Redmi_Store_May_2024_R12S_06.jpg/330px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_shop_%E5%B0%8F%E7%B1%B3%E7%B4%85%E7%B1%B3%E5%95%86%E5%BA%97_Xiaomi_Redmi_Store_May_2024_R12S_06.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Redmi_Note_13"
   },
   {
     "rank": 25,
@@ -362,7 +392,9 @@
     "tags": [
       "Flagship",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Huawei_Pura_70_Ultra.jpg/330px-Huawei_Pura_70_Ultra.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Huawei_Pura_70"
   },
   {
     "rank": 29,
@@ -388,7 +420,9 @@
     "tags": [
       "Budget",
       "Display"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Tecno_Spark_20.jpg/330px-Tecno_Spark_20.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Tecno_Spark_20"
   },
   {
     "rank": 31,
@@ -414,7 +448,9 @@
     "tags": [
       "Budget",
       "Updates"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Samsung_Galaxy_A16_5G_2025.jpg/330px-Samsung_Galaxy_A16_5G_2025.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A16"
   },
   {
     "rank": 33,
@@ -427,7 +463,9 @@
     "tags": [
       "Flagship",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Vector.svg/330px-IPhone_15_Pro_Vector.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/IPhone_15_Pro"
   },
   {
     "rank": 34,
@@ -440,7 +478,9 @@
     "tags": [
       "Flagship",
       "Value"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/330px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S24"
   },
   {
     "rank": 35,
@@ -453,7 +493,9 @@
     "tags": [
       "Flagship",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/23116PN5BC.jpg/330px-23116PN5BC.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Xiaomi_14"
   },
   {
     "rank": 36,
@@ -479,7 +521,9 @@
     "tags": [
       "Budget",
       "5G"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/OPPO_A2%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg/330px-OPPO_A2%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Oppo_A79_5G"
   },
   {
     "rank": 38,
@@ -505,7 +549,9 @@
     "tags": [
       "Budget",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/%E5%8D%8E%E4%B8%BA%E7%95%85%E4%BA%AB70_Pro.jpg/330px-%E5%8D%8E%E4%B8%BA%E7%95%85%E4%BA%AB70_Pro.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Huawei_Nova_12i"
   },
   {
     "rank": 40,
@@ -648,7 +694,9 @@
     "tags": [
       "Flagship",
       "Battery"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/IPhone_16_Vector.svg/330px-IPhone_16_Vector.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/IPhone_16"
   },
   {
     "rank": 51,
@@ -661,7 +709,9 @@
     "tags": [
       "Flagship",
       "Compact"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.00.07.100.png/330px-%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.00.07.100.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S25"
   },
   {
     "rank": 52,
@@ -674,7 +724,9 @@
     "tags": [
       "Flagship",
       "Display"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.00.07.100.png/330px-%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.00.07.100.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S25"
   },
   {
     "rank": 53,
@@ -687,7 +739,9 @@
     "tags": [
       "Flagship",
       "Compact"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Xiaomi_15_Ultra_001.jpg/330px-Xiaomi_15_Ultra_001.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Xiaomi_15"
   },
   {
     "rank": 54,
@@ -778,7 +832,9 @@
     "tags": [
       "Budget",
       "Audio"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Tecno_Spark_20.jpg/330px-Tecno_Spark_20.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Tecno_Spark_20"
   },
   {
     "rank": 61,
@@ -804,7 +860,9 @@
     "tags": [
       "Foldable",
       "Flagship"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Huawei_phones_%2854260635922%29.jpg/330px-Huawei_phones_%2854260635922%29.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Huawei_Mate_X6"
   },
   {
     "rank": 63,
@@ -817,7 +875,9 @@
     "tags": [
       "Battery",
       "Value"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Galaxy_M35_front.jpg/330px-Galaxy_M35_front.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_M35_5G"
   },
   {
     "rank": 64,
@@ -830,7 +890,9 @@
     "tags": [
       "Budget",
       "Value"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Samsung_Galaxy_A06_5G_2025.jpg/330px-Samsung_Galaxy_A06_5G_2025.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A06"
   },
   {
     "rank": 65,
@@ -869,7 +931,9 @@
     "tags": [
       "Flagship",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Star_Grey_Oppo_Find_X8.jpg/330px-Star_Grey_Oppo_Find_X8.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Oppo_Find_X8"
   },
   {
     "rank": 68,
@@ -934,7 +998,9 @@
     "tags": [
       "Flagship",
       "Battery"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/OnePlus_13_back.jpg/330px-OnePlus_13_back.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/OnePlus_13"
   },
   {
     "rank": 73,
@@ -1012,7 +1078,9 @@
     "tags": [
       "Foldable",
       "Value"
-    ]
+    ],
+    "img": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Tecno_Phantom_V_Flip.png",
+    "imgPage": "https://en.wikipedia.org/wiki/Tecno_Phantom_V_Flip"
   },
   {
     "rank": 79,
@@ -1103,7 +1171,9 @@
     "tags": [
       "Flagship",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Huawei_Pura_70_Ultra.jpg/330px-Huawei_Pura_70_Ultra.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Huawei_Pura_70"
   },
   {
     "rank": 86,
@@ -1116,7 +1186,9 @@
     "tags": [
       "Mid-range",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_14T_Pro_and_Xiaomi_14T_at_the_Ayala_Malls_Central_Bloc_%282025-01-09%29.jpg/330px-Xiaomi_14T_Pro_and_Xiaomi_14T_at_the_Ayala_Malls_Central_Bloc_%282025-01-09%29.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Xiaomi_14T"
   },
   {
     "rank": 87,
@@ -1194,7 +1266,9 @@
     "tags": [
       "Flagship",
       "Performance"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Vector.svg/330px-IPhone_15_Pro_Vector.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/IPhone_15_Pro"
   },
   {
     "rank": 93,
@@ -1220,7 +1294,9 @@
     "tags": [
       "Mid-range",
       "Camera"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Back_of_the_Samsung_Galaxy_A54_5G.jpg/330px-Back_of_the_Samsung_Galaxy_A54_5G.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A54_5G"
   },
   {
     "rank": 95,
@@ -1233,7 +1309,9 @@
     "tags": [
       "Mid-range",
       "5G"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_A34.jpg/330px-%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_A34.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A34_5G"
   },
   {
     "rank": 96,
@@ -1246,7 +1324,9 @@
     "tags": [
       "Budget",
       "Display"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Redmi_Note_12_front.jpg/330px-Redmi_Note_12_front.jpg",
+    "imgPage": "https://en.wikipedia.org/wiki/Redmi_Note_12"
   },
   {
     "rank": 97,
@@ -1272,7 +1352,9 @@
     "tags": [
       "Value",
       "Performance"
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/IPhone_16e_Vector.svg/330px-IPhone_16e_Vector.svg.png",
+    "imgPage": "https://en.wikipedia.org/wiki/IPhone_16e"
   },
   {
     "rank": 99,
