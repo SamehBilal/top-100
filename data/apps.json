@@ -1,0 +1,1302 @@
+[
+  {
+    "rank": 1,
+    "name": "WhatsApp",
+    "nameAr": "واتساب",
+    "meta": "Messaging · Meta",
+    "description": "Egypt's default messaging app for chats, voice notes, calls and groups.",
+    "rating": 9.7,
+    "votes": 9000,
+    "tags": [
+      "Messaging",
+      "Calls"
+    ]
+  },
+  {
+    "rank": 2,
+    "name": "Facebook",
+    "nameAr": "فيسبوك",
+    "meta": "Social · Meta",
+    "description": "The most widely used social network in Egypt for news, groups and Marketplace.",
+    "rating": 9.7,
+    "votes": 8697,
+    "tags": [
+      "Social",
+      "News"
+    ]
+  },
+  {
+    "rank": 3,
+    "name": "YouTube",
+    "nameAr": "يوتيوب",
+    "meta": "Video · Google",
+    "description": "Top destination for videos, music, series clips and Egyptian creators.",
+    "rating": 9.6,
+    "votes": 7727,
+    "tags": [
+      "Video",
+      "Entertainment"
+    ]
+  },
+  {
+    "rank": 4,
+    "name": "TikTok",
+    "nameAr": "تيك توك",
+    "meta": "Social · ByteDance",
+    "description": "Short-form video platform hugely popular with Egyptian youth.",
+    "rating": 9.6,
+    "votes": 9000,
+    "tags": [
+      "Video",
+      "Social"
+    ]
+  },
+  {
+    "rank": 5,
+    "name": "Instagram",
+    "nameAr": "إنستجرام",
+    "meta": "Social · Meta",
+    "description": "Photos, Reels and Stories, widely used by Egyptian brands and shops.",
+    "rating": 9.6,
+    "votes": 8453,
+    "tags": [
+      "Social",
+      "Photos"
+    ]
+  },
+  {
+    "rank": 6,
+    "name": "InstaPay",
+    "nameAr": "إنستاباي",
+    "meta": "Payments · Egyptian Banks Company",
+    "description": "Instant bank-to-bank transfers across Egyptian banks, available 24/7.",
+    "rating": 9.6,
+    "votes": 8397,
+    "tags": [
+      "Payments",
+      "Banking"
+    ]
+  },
+  {
+    "rank": 7,
+    "name": "Vodafone Cash",
+    "nameAr": "فودافون كاش",
+    "meta": "Mobile Wallet · Vodafone Egypt",
+    "description": "Egypt's largest mobile wallet for transfers, bills and cash-outs.",
+    "rating": 9.5,
+    "votes": 7474,
+    "tags": [
+      "Wallet",
+      "Payments"
+    ]
+  },
+  {
+    "rank": 8,
+    "name": "Messenger",
+    "nameAr": "ماسنجر",
+    "meta": "Messaging · Meta",
+    "description": "Facebook's chat app for messages, voice and video calls.",
+    "rating": 9.5,
+    "votes": 7348,
+    "tags": [
+      "Messaging",
+      "Calls"
+    ]
+  },
+  {
+    "rank": 9,
+    "name": "Google Maps",
+    "nameAr": "خرائط جوجل",
+    "meta": "Navigation · Google",
+    "description": "Navigation, live traffic and places search across Egyptian cities.",
+    "rating": 9.5,
+    "votes": 8596,
+    "tags": [
+      "Navigation",
+      "Maps"
+    ]
+  },
+  {
+    "rank": 10,
+    "name": "Talabat",
+    "nameAr": "طلبات",
+    "meta": "Food Delivery · Talabat",
+    "description": "Leading food and grocery delivery app in Egypt with Talabat Mart.",
+    "rating": 9.5,
+    "votes": 8230,
+    "tags": [
+      "Delivery",
+      "Food"
+    ]
+  },
+  {
+    "rank": 11,
+    "name": "Fawry",
+    "nameAr": "فوري",
+    "meta": "Payments · Fawry",
+    "description": "Pay bills, top up mobiles and settle government services in one app.",
+    "rating": 9.4,
+    "votes": 7787,
+    "tags": [
+      "Payments",
+      "Bills"
+    ]
+  },
+  {
+    "rank": 12,
+    "name": "Ana Vodafone",
+    "nameAr": "أنا فودافون",
+    "meta": "Telecom · Vodafone Egypt",
+    "description": "Manage Vodafone lines, bundles, recharges and offers.",
+    "rating": 9.4,
+    "votes": 8280,
+    "tags": [
+      "Telecom",
+      "Account"
+    ]
+  },
+  {
+    "rank": 13,
+    "name": "Telegram",
+    "nameAr": "تيليجرام",
+    "meta": "Messaging · Telegram FZ-LLC",
+    "description": "Cloud messaging with large channels and groups popular for study and news.",
+    "rating": 9.4,
+    "votes": 7958,
+    "tags": [
+      "Messaging",
+      "Channels"
+    ]
+  },
+  {
+    "rank": 14,
+    "name": "Snapchat",
+    "nameAr": "سناب شات",
+    "meta": "Social · Snap Inc.",
+    "description": "Disappearing photos, Stories and fun lenses for close friends.",
+    "rating": 9.3,
+    "votes": 8286,
+    "tags": [
+      "Social",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 15,
+    "name": "Uber",
+    "nameAr": "أوبر",
+    "meta": "Ride-hailing · Uber Technologies",
+    "description": "Popular ride-hailing app across Cairo, Alexandria and other cities.",
+    "rating": 9.3,
+    "votes": 7257,
+    "tags": [
+      "Rides",
+      "Transport"
+    ]
+  },
+  {
+    "rank": 16,
+    "name": "Truecaller",
+    "nameAr": "تروكولر",
+    "meta": "Utilities · Truecaller AB",
+    "description": "Caller ID and spam blocking widely used to identify unknown numbers.",
+    "rating": 9.3,
+    "votes": 6806,
+    "tags": [
+      "Caller ID",
+      "Utilities"
+    ]
+  },
+  {
+    "rank": 17,
+    "name": "ChatGPT",
+    "nameAr": "شات جي بي تي",
+    "meta": "AI Assistant · OpenAI",
+    "description": "AI chatbot used for study, work and writing in Arabic and English.",
+    "rating": 9.3,
+    "votes": 7323,
+    "tags": [
+      "AI",
+      "Productivity"
+    ]
+  },
+  {
+    "rank": 18,
+    "name": "CapCut",
+    "nameAr": "كاب كات",
+    "meta": "Video Editing · ByteDance",
+    "description": "Easy video editor favored by creators for Reels and TikToks.",
+    "rating": 9.2,
+    "votes": 6547,
+    "tags": [
+      "Editing",
+      "Video"
+    ]
+  },
+  {
+    "rank": 19,
+    "name": "Noon",
+    "nameAr": "نون",
+    "meta": "Shopping · Noon",
+    "description": "Major e-commerce marketplace with electronics, fashion and fast delivery.",
+    "rating": 9.2,
+    "votes": 7978,
+    "tags": [
+      "Shopping",
+      "E-commerce"
+    ]
+  },
+  {
+    "rank": 20,
+    "name": "Amazon.eg",
+    "nameAr": "أمازون مصر",
+    "meta": "Shopping · Amazon",
+    "description": "Amazon's Egyptian store with Prime delivery and wide selection.",
+    "rating": 9.2,
+    "votes": 6892,
+    "tags": [
+      "Shopping",
+      "E-commerce"
+    ]
+  },
+  {
+    "rank": 21,
+    "name": "Jumia",
+    "nameAr": "جوميا",
+    "meta": "Shopping · Jumia",
+    "description": "Long-running Egyptian online marketplace with frequent sales events.",
+    "rating": 9.2,
+    "votes": 7474,
+    "tags": [
+      "Shopping",
+      "E-commerce"
+    ]
+  },
+  {
+    "rank": 22,
+    "name": "My WE",
+    "nameAr": "ماي وي",
+    "meta": "Telecom · Telecom Egypt",
+    "description": "Manage WE home internet and mobile lines, quotas and payments.",
+    "rating": 9.1,
+    "votes": 7039,
+    "tags": [
+      "Telecom",
+      "Internet"
+    ]
+  },
+  {
+    "rank": 23,
+    "name": "My Orange",
+    "nameAr": "ماي أورانج",
+    "meta": "Telecom · Orange Egypt",
+    "description": "Account management, bundles and rewards for Orange Egypt customers.",
+    "rating": 9.1,
+    "votes": 6172,
+    "tags": [
+      "Telecom",
+      "Account"
+    ]
+  },
+  {
+    "rank": 24,
+    "name": "Careem",
+    "nameAr": "كريم",
+    "meta": "Ride-hailing · Careem",
+    "description": "Ride-hailing service offering cars and bikes in Egyptian cities.",
+    "rating": 9.1,
+    "votes": 6138,
+    "tags": [
+      "Rides",
+      "Transport"
+    ]
+  },
+  {
+    "rank": 25,
+    "name": "inDrive",
+    "nameAr": "إن درايف",
+    "meta": "Ride-hailing · inDrive",
+    "description": "Ride-hailing app where passengers propose their own fare.",
+    "rating": 9,
+    "votes": 6869,
+    "tags": [
+      "Rides",
+      "Transport"
+    ]
+  },
+  {
+    "rank": 26,
+    "name": "Shahid",
+    "nameAr": "شاهد",
+    "meta": "Streaming · MBC Group",
+    "description": "Arabic streaming platform with Egyptian series, films and live TV.",
+    "rating": 9,
+    "votes": 6632,
+    "tags": [
+      "Streaming",
+      "Arabic"
+    ]
+  },
+  {
+    "rank": 27,
+    "name": "Watch iT",
+    "nameAr": "واتش ات",
+    "meta": "Streaming · United Media Services",
+    "description": "Egyptian streaming service for exclusive Ramadan series and classics.",
+    "rating": 9,
+    "votes": 7461,
+    "tags": [
+      "Streaming",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 28,
+    "name": "Anghami",
+    "nameAr": "أنغامي",
+    "meta": "Music · Anghami",
+    "description": "Leading Arabic music streaming app with huge Egyptian catalogue.",
+    "rating": 9,
+    "votes": 5728,
+    "tags": [
+      "Music",
+      "Arabic"
+    ]
+  },
+  {
+    "rank": 29,
+    "name": "Netflix",
+    "nameAr": "نتفليكس",
+    "meta": "Streaming · Netflix",
+    "description": "Global streaming service with Egyptian and Arabic originals.",
+    "rating": 8.9,
+    "votes": 7308,
+    "tags": [
+      "Streaming",
+      "Movies"
+    ]
+  },
+  {
+    "rank": 30,
+    "name": "Spotify",
+    "nameAr": "سبوتيفاي",
+    "meta": "Music · Spotify",
+    "description": "Music and podcast streaming with curated Arabic playlists.",
+    "rating": 8.9,
+    "votes": 7209,
+    "tags": [
+      "Music",
+      "Podcasts"
+    ]
+  },
+  {
+    "rank": 31,
+    "name": "Breadfast",
+    "nameAr": "بريدفاست",
+    "meta": "Grocery · Breadfast",
+    "description": "Egyptian grocery delivery app with its own bakery and fast delivery.",
+    "rating": 8.9,
+    "votes": 6548,
+    "tags": [
+      "Grocery",
+      "Delivery"
+    ]
+  },
+  {
+    "rank": 32,
+    "name": "Rabbit",
+    "nameAr": "رابيت",
+    "meta": "Grocery · Rabbit",
+    "description": "Quick-commerce app delivering groceries in around 20 minutes.",
+    "rating": 8.9,
+    "votes": 6493,
+    "tags": [
+      "Grocery",
+      "Quick"
+    ]
+  },
+  {
+    "rank": 33,
+    "name": "elmenus",
+    "nameAr": "المنيوز",
+    "meta": "Food · elmenus",
+    "description": "Discover restaurants, browse menus and order food across Egypt.",
+    "rating": 8.8,
+    "votes": 6243,
+    "tags": [
+      "Food",
+      "Discovery"
+    ]
+  },
+  {
+    "rank": 34,
+    "name": "Yango",
+    "nameAr": "يانجو",
+    "meta": "Ride-hailing · Yango",
+    "description": "Ride-hailing app with competitive fares in Cairo.",
+    "rating": 8.8,
+    "votes": 6054,
+    "tags": [
+      "Rides",
+      "Transport"
+    ]
+  },
+  {
+    "rank": 35,
+    "name": "DiDi Rider",
+    "nameAr": "ديدي",
+    "meta": "Ride-hailing · DiDi Global",
+    "description": "Affordable ride-hailing service operating in major Egyptian cities.",
+    "rating": 8.8,
+    "votes": 6079,
+    "tags": [
+      "Rides",
+      "Transport"
+    ]
+  },
+  {
+    "rank": 36,
+    "name": "valU",
+    "nameAr": "ڤاليو",
+    "meta": "Fintech · valU",
+    "description": "Buy now, pay later platform for installments at thousands of merchants.",
+    "rating": 8.7,
+    "votes": 5492,
+    "tags": [
+      "BNPL",
+      "Fintech"
+    ]
+  },
+  {
+    "rank": 37,
+    "name": "CIB Mobile Banking",
+    "nameAr": "بنك CIB",
+    "meta": "Banking · Commercial International Bank",
+    "description": "Full-featured banking app for CIB customers with InstaPay support.",
+    "rating": 8.7,
+    "votes": 5395,
+    "tags": [
+      "Banking",
+      "Payments"
+    ]
+  },
+  {
+    "rank": 38,
+    "name": "Al Ahly Net",
+    "nameAr": "الأهلي نت",
+    "meta": "Banking · National Bank of Egypt",
+    "description": "Mobile banking from Egypt's largest bank, the National Bank of Egypt.",
+    "rating": 8.7,
+    "votes": 5093,
+    "tags": [
+      "Banking",
+      "Government"
+    ]
+  },
+  {
+    "rank": 39,
+    "name": "BM Online",
+    "nameAr": "بنك مصر أونلاين",
+    "meta": "Banking · Banque Misr",
+    "description": "Banque Misr's app for transfers, bill payments and card management.",
+    "rating": 8.7,
+    "votes": 5447,
+    "tags": [
+      "Banking",
+      "Payments"
+    ]
+  },
+  {
+    "rank": 40,
+    "name": "Digital Egypt",
+    "nameAr": "مصر الرقمية",
+    "meta": "Government · Ministry of Communications and IT",
+    "description": "Access Egyptian government services such as records and traffic online.",
+    "rating": 8.6,
+    "votes": 6558,
+    "tags": [
+      "Government",
+      "Services"
+    ]
+  },
+  {
+    "rank": 41,
+    "name": "Vezeeta",
+    "nameAr": "ڤيزيتا",
+    "meta": "Health · Vezeeta",
+    "description": "Book doctor appointments, teleconsultations and pharmacy orders.",
+    "rating": 8.6,
+    "votes": 5842,
+    "tags": [
+      "Health",
+      "Booking"
+    ]
+  },
+  {
+    "rank": 42,
+    "name": "Dubizzle",
+    "nameAr": "دوبيزل",
+    "meta": "Classifieds · Dubizzle Group",
+    "description": "Egypt's top classifieds app (formerly OLX) for cars, property and goods.",
+    "rating": 8.6,
+    "votes": 5041,
+    "tags": [
+      "Classifieds",
+      "Marketplace"
+    ]
+  },
+  {
+    "rank": 43,
+    "name": "Property Finder",
+    "nameAr": "بروبرتي فايندر",
+    "meta": "Real Estate · Property Finder",
+    "description": "Search apartments and villas for sale or rent across Egypt.",
+    "rating": 8.6,
+    "votes": 5814,
+    "tags": [
+      "Real Estate",
+      "Search"
+    ]
+  },
+  {
+    "rank": 44,
+    "name": "Nawy",
+    "nameAr": "ناوي",
+    "meta": "Real Estate · Nawy",
+    "description": "Egyptian proptech app for comparing new compounds and developers.",
+    "rating": 8.5,
+    "votes": 4994,
+    "tags": [
+      "Real Estate",
+      "Proptech"
+    ]
+  },
+  {
+    "rank": 45,
+    "name": "WUZZUF",
+    "nameAr": "وظف",
+    "meta": "Jobs · BasharSoft",
+    "description": "Egypt's leading jobs platform for professionals and fresh graduates.",
+    "rating": 8.5,
+    "votes": 5673,
+    "tags": [
+      "Jobs",
+      "Careers"
+    ]
+  },
+  {
+    "rank": 46,
+    "name": "Forasna",
+    "nameAr": "فرصنا",
+    "meta": "Jobs · BasharSoft",
+    "description": "Job search app focused on blue-collar and entry-level roles.",
+    "rating": 8.5,
+    "votes": 5918,
+    "tags": [
+      "Jobs",
+      "Careers"
+    ]
+  },
+  {
+    "rank": 47,
+    "name": "Halan",
+    "nameAr": "حالا",
+    "meta": "Fintech · MNT-Halan",
+    "description": "Super app for lending, payments, BNPL and ride-hailing.",
+    "rating": 8.4,
+    "votes": 4713,
+    "tags": [
+      "Fintech",
+      "Super App"
+    ]
+  },
+  {
+    "rank": 48,
+    "name": "Sympl",
+    "nameAr": "سيمبل",
+    "meta": "Fintech · Sympl",
+    "description": "Buy now, pay later in installments online and in stores.",
+    "rating": 8.4,
+    "votes": 4290,
+    "tags": [
+      "BNPL",
+      "Fintech"
+    ]
+  },
+  {
+    "rank": 49,
+    "name": "Khazna",
+    "nameAr": "خزنة",
+    "meta": "Fintech · Khazna",
+    "description": "Financial super app offering salary advances, bills and installments.",
+    "rating": 8.4,
+    "votes": 5083,
+    "tags": [
+      "Fintech",
+      "Payments"
+    ]
+  },
+  {
+    "rank": 50,
+    "name": "Telda",
+    "nameAr": "تيلدا",
+    "meta": "Fintech · Telda",
+    "description": "Digital money app with a prepaid card for spending and transfers.",
+    "rating": 8.4,
+    "votes": 5407,
+    "tags": [
+      "Fintech",
+      "Cards"
+    ]
+  },
+  {
+    "rank": 51,
+    "name": "Bosta",
+    "nameAr": "بوسطة",
+    "meta": "Logistics · Bosta",
+    "description": "Shipping and delivery app used widely by Egyptian online sellers.",
+    "rating": 8.3,
+    "votes": 5105,
+    "tags": [
+      "Shipping",
+      "Business"
+    ]
+  },
+  {
+    "rank": 52,
+    "name": "Mylerz",
+    "nameAr": "مايلرز",
+    "meta": "Logistics · Mylerz",
+    "description": "Last-mile delivery and fulfilment service for Egyptian e-commerce.",
+    "rating": 8.3,
+    "votes": 4310,
+    "tags": [
+      "Shipping",
+      "Business"
+    ]
+  },
+  {
+    "rank": 53,
+    "name": "Swvl",
+    "nameAr": "سويفل",
+    "meta": "Transport · Swvl",
+    "description": "Egyptian-founded app for booking seats on fixed-route buses.",
+    "rating": 8.3,
+    "votes": 5175,
+    "tags": [
+      "Transport",
+      "Bus"
+    ]
+  },
+  {
+    "rank": 54,
+    "name": "e& Egypt",
+    "nameAr": "إي آند مصر",
+    "meta": "Telecom · e& Egypt",
+    "description": "Manage e& Egypt (formerly Etisalat) lines, bundles and offers.",
+    "rating": 8.3,
+    "votes": 5416,
+    "tags": [
+      "Telecom",
+      "Account"
+    ]
+  },
+  {
+    "rank": 55,
+    "name": "Google Translate",
+    "nameAr": "ترجمة جوجل",
+    "meta": "Utilities · Google",
+    "description": "Translate text, speech and images between Arabic and other languages.",
+    "rating": 8.2,
+    "votes": 3956,
+    "tags": [
+      "Utilities",
+      "Language"
+    ]
+  },
+  {
+    "rank": 56,
+    "name": "Gmail",
+    "nameAr": "جيميل",
+    "meta": "Email · Google",
+    "description": "Most widely used email client in Egypt for personal and work mail.",
+    "rating": 8.2,
+    "votes": 3632,
+    "tags": [
+      "Email",
+      "Productivity"
+    ]
+  },
+  {
+    "rank": 57,
+    "name": "Google Chrome",
+    "nameAr": "جوجل كروم",
+    "meta": "Browser · Google",
+    "description": "Default web browser on most Android phones in Egypt.",
+    "rating": 8.2,
+    "votes": 3938,
+    "tags": [
+      "Browser",
+      "Web"
+    ]
+  },
+  {
+    "rank": 58,
+    "name": "Zoom",
+    "nameAr": "زووم",
+    "meta": "Video Calls · Zoom Communications",
+    "description": "Video meetings for online classes, work and webinars.",
+    "rating": 8.1,
+    "votes": 3750,
+    "tags": [
+      "Meetings",
+      "Education"
+    ]
+  },
+  {
+    "rank": 59,
+    "name": "Microsoft Teams",
+    "nameAr": "مايكروسوفت تيمز",
+    "meta": "Collaboration · Microsoft",
+    "description": "Chat and meetings used by companies and universities.",
+    "rating": 8.1,
+    "votes": 4162,
+    "tags": [
+      "Work",
+      "Meetings"
+    ]
+  },
+  {
+    "rank": 60,
+    "name": "Google Meet",
+    "nameAr": "جوجل ميت",
+    "meta": "Video Calls · Google",
+    "description": "Browser and app video calls integrated with Google Workspace.",
+    "rating": 8.1,
+    "votes": 3709,
+    "tags": [
+      "Meetings",
+      "Work"
+    ]
+  },
+  {
+    "rank": 61,
+    "name": "Pinterest",
+    "nameAr": "بنترست",
+    "meta": "Social · Pinterest",
+    "description": "Visual inspiration for fashion, decor and recipes.",
+    "rating": 8.1,
+    "votes": 4585,
+    "tags": [
+      "Inspiration",
+      "Social"
+    ]
+  },
+  {
+    "rank": 62,
+    "name": "X",
+    "nameAr": "إكس",
+    "meta": "Social · X Corp.",
+    "description": "Real-time news, sports and trending conversations.",
+    "rating": 8,
+    "votes": 3596,
+    "tags": [
+      "News",
+      "Social"
+    ]
+  },
+  {
+    "rank": 63,
+    "name": "LinkedIn",
+    "nameAr": "لينكد إن",
+    "meta": "Professional · Microsoft",
+    "description": "Professional networking and job hunting for Egyptian graduates.",
+    "rating": 8,
+    "votes": 3151,
+    "tags": [
+      "Careers",
+      "Networking"
+    ]
+  },
+  {
+    "rank": 64,
+    "name": "Threads",
+    "nameAr": "ثريدز",
+    "meta": "Social · Meta",
+    "description": "Text-based social app linked to Instagram accounts.",
+    "rating": 8,
+    "votes": 3335,
+    "tags": [
+      "Social",
+      "Text"
+    ]
+  },
+  {
+    "rank": 65,
+    "name": "Shein",
+    "nameAr": "شي إن",
+    "meta": "Shopping · Shein",
+    "description": "Online fast-fashion store popular for affordable clothing.",
+    "rating": 8,
+    "votes": 3516,
+    "tags": [
+      "Fashion",
+      "Shopping"
+    ]
+  },
+  {
+    "rank": 66,
+    "name": "AliExpress",
+    "nameAr": "علي إكسبريس",
+    "meta": "Shopping · Alibaba Group",
+    "description": "International marketplace for gadgets and accessories.",
+    "rating": 7.9,
+    "votes": 2905,
+    "tags": [
+      "Shopping",
+      "Global"
+    ]
+  },
+  {
+    "rank": 67,
+    "name": "Waze",
+    "nameAr": "ويز",
+    "meta": "Navigation · Google",
+    "description": "Community-powered navigation with live traffic and police alerts.",
+    "rating": 7.9,
+    "votes": 4223,
+    "tags": [
+      "Navigation",
+      "Traffic"
+    ]
+  },
+  {
+    "rank": 68,
+    "name": "Duolingo",
+    "nameAr": "دولينجو",
+    "meta": "Education · Duolingo",
+    "description": "Gamified language learning for English, French, German and more.",
+    "rating": 7.9,
+    "votes": 2692,
+    "tags": [
+      "Education",
+      "Language"
+    ]
+  },
+  {
+    "rank": 69,
+    "name": "Muslim Pro",
+    "nameAr": "مسلم برو",
+    "meta": "Lifestyle · Bitsmedia",
+    "description": "Prayer times, Qibla direction and Quran in one app.",
+    "rating": 7.8,
+    "votes": 4173,
+    "tags": [
+      "Religion",
+      "Lifestyle"
+    ]
+  },
+  {
+    "rank": 70,
+    "name": "SHAREit",
+    "nameAr": "شير إت",
+    "meta": "Utilities · Smart Media4U",
+    "description": "Fast offline file sharing between phones.",
+    "rating": 7.8,
+    "votes": 2654,
+    "tags": [
+      "Utilities",
+      "File Sharing"
+    ]
+  },
+  {
+    "rank": 71,
+    "name": "Google Lens",
+    "nameAr": "عدسة جوجل",
+    "meta": "Utilities · Google",
+    "description": "Search, translate and identify things using the camera.",
+    "rating": 7.8,
+    "votes": 3714,
+    "tags": [
+      "Utilities",
+      "AI"
+    ]
+  },
+  {
+    "rank": 72,
+    "name": "Canva",
+    "nameAr": "كانفا",
+    "meta": "Design · Canva",
+    "description": "Easy graphic design for social posts, CVs and presentations.",
+    "rating": 7.8,
+    "votes": 2724,
+    "tags": [
+      "Design",
+      "Creativity"
+    ]
+  },
+  {
+    "rank": 73,
+    "name": "InShot",
+    "nameAr": "إن شوت",
+    "meta": "Video Editing · InShot Inc.",
+    "description": "Simple video and photo editor for social media content.",
+    "rating": 7.7,
+    "votes": 3702,
+    "tags": [
+      "Editing",
+      "Video"
+    ]
+  },
+  {
+    "rank": 74,
+    "name": "Google Drive",
+    "nameAr": "جوجل درايف",
+    "meta": "Productivity · Google",
+    "description": "Cloud storage and file sharing for students and teams.",
+    "rating": 7.7,
+    "votes": 2798,
+    "tags": [
+      "Storage",
+      "Productivity"
+    ]
+  },
+  {
+    "rank": 75,
+    "name": "Google Gemini",
+    "nameAr": "جوجل جيميناي",
+    "meta": "AI Assistant · Google",
+    "description": "Google's AI assistant for questions, writing and images.",
+    "rating": 7.7,
+    "votes": 2832,
+    "tags": [
+      "AI",
+      "Productivity"
+    ]
+  },
+  {
+    "rank": 76,
+    "name": "Money Fellows",
+    "nameAr": "موني فيلوز",
+    "meta": "Fintech · MoneyFellows",
+    "description": "Digital version of the traditional Egyptian gam'eya savings circle.",
+    "rating": 7.7,
+    "votes": 3064,
+    "tags": [
+      "Savings",
+      "Fintech"
+    ]
+  },
+  {
+    "rank": 77,
+    "name": "e& money",
+    "nameAr": "إي آند موني",
+    "meta": "Mobile Wallet · e& Egypt",
+    "description": "Mobile wallet (formerly Etisalat Cash) for transfers and payments.",
+    "rating": 7.6,
+    "votes": 2768,
+    "tags": [
+      "Wallet",
+      "Payments"
+    ]
+  },
+  {
+    "rank": 78,
+    "name": "Orange Cash",
+    "nameAr": "أورانج كاش",
+    "meta": "Mobile Wallet · Orange Egypt",
+    "description": "Orange's mobile wallet for transfers, bills and purchases.",
+    "rating": 7.6,
+    "votes": 3172,
+    "tags": [
+      "Wallet",
+      "Payments"
+    ]
+  },
+  {
+    "rank": 79,
+    "name": "WE Pay",
+    "nameAr": "وي باي",
+    "meta": "Mobile Wallet · Telecom Egypt",
+    "description": "Telecom Egypt's mobile wallet for payments and transfers.",
+    "rating": 7.6,
+    "votes": 3148,
+    "tags": [
+      "Wallet",
+      "Payments"
+    ]
+  },
+  {
+    "rank": 80,
+    "name": "Instashop",
+    "nameAr": "إنستاشوب",
+    "meta": "Grocery · Delivery Hero",
+    "description": "Order from local supermarkets and pharmacies for delivery.",
+    "rating": 7.5,
+    "votes": 2983,
+    "tags": [
+      "Grocery",
+      "Delivery"
+    ]
+  },
+  {
+    "rank": 81,
+    "name": "Mrsool",
+    "nameAr": "مرسول",
+    "meta": "Delivery · Mrsool",
+    "description": "Courier app to get anything delivered from any store.",
+    "rating": 7.5,
+    "votes": 2439,
+    "tags": [
+      "Delivery",
+      "Courier"
+    ]
+  },
+  {
+    "rank": 82,
+    "name": "Chefaa",
+    "nameAr": "شفاء",
+    "meta": "Health · Chefaa",
+    "description": "Pharmacy delivery app for medicines and chronic prescriptions.",
+    "rating": 7.5,
+    "votes": 2187,
+    "tags": [
+      "Health",
+      "Pharmacy"
+    ]
+  },
+  {
+    "rank": 83,
+    "name": "Yodawy",
+    "nameAr": "يوداوي",
+    "meta": "Health · Yodawy",
+    "description": "Order medicines and manage insurance prescriptions online.",
+    "rating": 7.5,
+    "votes": 2638,
+    "tags": [
+      "Health",
+      "Pharmacy"
+    ]
+  },
+  {
+    "rank": 84,
+    "name": "Carrefour Egypt",
+    "nameAr": "كارفور مصر",
+    "meta": "Grocery · Majid Al Futtaim",
+    "description": "Order groceries and household items from Carrefour for home delivery.",
+    "rating": 7.4,
+    "votes": 2900,
+    "tags": [
+      "Grocery",
+      "Shopping"
+    ]
+  },
+  {
+    "rank": 85,
+    "name": "Hatla2ee",
+    "nameAr": "هتلاقي",
+    "meta": "Automotive · Hatla2ee",
+    "description": "Buy and sell new and used cars with price guides in Egypt.",
+    "rating": 7.4,
+    "votes": 3047,
+    "tags": [
+      "Cars",
+      "Marketplace"
+    ]
+  },
+  {
+    "rank": 86,
+    "name": "Aqarmap",
+    "nameAr": "عقارماب",
+    "meta": "Real Estate · Aqarmap",
+    "description": "Egyptian property portal for buying and renting homes.",
+    "rating": 7.4,
+    "votes": 2031,
+    "tags": [
+      "Real Estate",
+      "Search"
+    ]
+  },
+  {
+    "rank": 87,
+    "name": "Shezlong",
+    "nameAr": "شيزلونج",
+    "meta": "Health · Shezlong",
+    "description": "Online therapy sessions with licensed Arabic-speaking therapists.",
+    "rating": 7.4,
+    "votes": 1348,
+    "tags": [
+      "Mental Health",
+      "Health"
+    ]
+  },
+  {
+    "rank": 88,
+    "name": "Coursera",
+    "nameAr": "كورسيرا",
+    "meta": "Education · Coursera",
+    "description": "Online courses and certificates from global universities.",
+    "rating": 7.3,
+    "votes": 1306,
+    "tags": [
+      "Education",
+      "Courses"
+    ]
+  },
+  {
+    "rank": 89,
+    "name": "Discord",
+    "nameAr": "ديسكورد",
+    "meta": "Communication · Discord Inc.",
+    "description": "Voice and text communities popular with gamers and students.",
+    "rating": 7.3,
+    "votes": 2703,
+    "tags": [
+      "Gaming",
+      "Community"
+    ]
+  },
+  {
+    "rank": 90,
+    "name": "Google Photos",
+    "nameAr": "صور جوجل",
+    "meta": "Photos · Google",
+    "description": "Photo backup, search and editing with AI tools.",
+    "rating": 7.3,
+    "votes": 2028,
+    "tags": [
+      "Photos",
+      "Storage"
+    ]
+  },
+  {
+    "rank": 91,
+    "name": "Facebook Lite",
+    "nameAr": "فيسبوك لايت",
+    "meta": "Social · Meta",
+    "description": "Lightweight Facebook for low-end phones and slow connections.",
+    "rating": 7.2,
+    "votes": 1981,
+    "tags": [
+      "Social",
+      "Lite"
+    ]
+  },
+  {
+    "rank": 92,
+    "name": "Viber",
+    "nameAr": "ڤايبر",
+    "meta": "Messaging · Rakuten Viber",
+    "description": "Messaging and calls app still used by many Egyptian families.",
+    "rating": 7.2,
+    "votes": 2490,
+    "tags": [
+      "Messaging",
+      "Calls"
+    ]
+  },
+  {
+    "rank": 93,
+    "name": "imo",
+    "nameAr": "إيمو",
+    "meta": "Messaging · imo.im",
+    "description": "Free video calls app popular for calling family abroad.",
+    "rating": 7.2,
+    "votes": 2282,
+    "tags": [
+      "Calls",
+      "Messaging"
+    ]
+  },
+  {
+    "rank": 94,
+    "name": "Booking.com",
+    "nameAr": "بوكينج",
+    "meta": "Travel · Booking.com",
+    "description": "Hotel bookings for local getaways to Sahel, Hurghada and Sharm.",
+    "rating": 7.2,
+    "votes": 2227,
+    "tags": [
+      "Travel",
+      "Hotels"
+    ]
+  },
+  {
+    "rank": 95,
+    "name": "Google Classroom",
+    "nameAr": "جوجل كلاس روم",
+    "meta": "Education · Google",
+    "description": "Virtual classrooms used by Egyptian schools and universities for assignments.",
+    "rating": 7.1,
+    "votes": 2210,
+    "tags": [
+      "Education",
+      "School"
+    ]
+  },
+  {
+    "rank": 96,
+    "name": "Microsoft Outlook",
+    "nameAr": "مايكروسوفت أوتلوك",
+    "meta": "Email · Microsoft",
+    "description": "Email and calendar app used widely by companies in Egypt.",
+    "rating": 7.1,
+    "votes": 665,
+    "tags": [
+      "Email",
+      "Work"
+    ]
+  },
+  {
+    "rank": 97,
+    "name": "Microsoft Copilot",
+    "nameAr": "مايكروسوفت كوبايلوت",
+    "meta": "AI Assistant · Microsoft",
+    "description": "Microsoft's AI assistant for chat, writing and image generation.",
+    "rating": 7.1,
+    "votes": 1209,
+    "tags": [
+      "AI",
+      "Productivity"
+    ]
+  },
+  {
+    "rank": 98,
+    "name": "Udemy",
+    "nameAr": "يوديمي",
+    "meta": "Education · Udemy",
+    "description": "Affordable on-demand courses in programming, design and business.",
+    "rating": 7.1,
+    "votes": 1145,
+    "tags": [
+      "Education",
+      "Skills"
+    ]
+  },
+  {
+    "rank": 99,
+    "name": "Airbnb",
+    "nameAr": "إير بي إن بي",
+    "meta": "Travel · Airbnb",
+    "description": "Book vacation homes and apartments for local and international trips.",
+    "rating": 7,
+    "votes": 416,
+    "tags": [
+      "Travel",
+      "Stays"
+    ]
+  },
+  {
+    "rank": 100,
+    "name": "Thndr",
+    "nameAr": "ثندر",
+    "meta": "Investing · Thndr",
+    "description": "Egyptian app for investing in EGX stocks and mutual funds.",
+    "rating": 7,
+    "votes": 1126,
+    "tags": [
+      "Investing",
+      "Fintech"
+    ]
+  }
+]

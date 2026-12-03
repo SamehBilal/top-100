@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Top 100 Egypt</title>
+  <meta name="description" content="The top 100 in Egypt across 10 categories: movies, series, music, books, places, restaurants, cafés, drinks, mobiles and apps.">
+  <meta name="theme-color" content="#e34b2a">
+  <meta name="color-scheme" content="light dark">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Top 100">
+  <meta property="og:title" content="Top 100 Egypt">
+  <meta property="og:description" content="The best 100 in 10 categories, ranked for Egypt.">
+  <meta property="og:image" content="assets/icons/icon-512.png">
+  <link rel="preload" href="assets/fonts/nexa-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    // Apply saved theme before first paint to avoid a flash.
+    try { const t = localStorage.getItem('t100:theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#/" aria-label="Top 100 home">
+        <img src="assets/icons/logo.png" alt="" width="36" height="36">
+        <span>Top&nbsp;100</span>
+      </a>
+      <nav class="topnav" aria-label="Main">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/categories" data-nav="categories">Categories</a>
+        <a href="#/lists" data-nav="lists">My list</a>
+        <a href="#/how" data-nav="how">How it works</a>
+        <a href="#/about" data-nav="about">About</a>
+      </nav>
+      <div class="topbar__actions">
+        <button class="searchbtn" type="button" data-action="search" aria-label="Search all lists">
+          <span class="searchbtn__ico"></span><span class="searchbtn__label">Search 1,000 picks</span><kbd>/</kbd>
+        </button>
+        <button class="iconbtn" type="button" data-action="install" hidden aria-label="Install app"></button>
+        <button class="iconbtn" type="button" data-action="theme" aria-label="Toggle dark mode"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="boot" aria-busy="true"><img src="assets/icons/logo.png" alt="" width="72" height="72"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="brand brand--small"><img src="assets/icons/logo.png" alt="" width="28" height="28"><span>Top&nbsp;100</span></div>
+      <p>The best 100 in Egypt, in 10 categories. Rankings are editorial picks; your ratings and list stay on this device.</p>
+      <p class="footer__copy">© 2017–<span data-year></span> Top 100</p>
+    </div>
+  </footer>
+
+  <nav class="tabbar" aria-label="Main">
+    <a href="#/" data-nav="home"><span data-ico="home"></span>Home</a>
+    <a href="#/categories" data-nav="categories"><span data-ico="grid"></span>Browse</a>
+    <button type="button" data-action="search"><span data-ico="search"></span>Search</button>
+    <a href="#/lists" data-nav="lists"><span data-ico="heart"></span>My list</a>
+    <a href="#/about" data-nav="about"><span data-ico="info"></span>About</a>
+  </nav>
+
+  <!-- Search palette -->
+  <dialog class="palette" id="palette" aria-label="Search">
+    <form class="palette__bar" method="dialog" role="search">
+      <span class="palette__ico"></span>
+      <input id="palette-input" type="search" placeholder="Search movies, places, songs, apps…" autocomplete="off" spellcheck="false" aria-label="Search all lists">
+      <button class="palette__close" type="submit" value="close" aria-label="Close search">Esc</button>
+    </form>
+    <div class="palette__body" id="palette-results"></div>
+  </dialog>
+
+  <!-- Item details -->
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet__content" id="sheet-content" tabindex="-1" autofocus></div>
+  </dialog>
+
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>

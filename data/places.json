@@ -1,0 +1,1302 @@
+[
+  {
+    "rank": 1,
+    "name": "Giza Pyramids",
+    "nameAr": "أهرامات الجيزة",
+    "meta": "Giza · Giza",
+    "description": "The last surviving Wonder of the Ancient World, built for pharaohs Khufu, Khafre and Menkaure.",
+    "rating": 9.7,
+    "votes": 8758,
+    "tags": [
+      "Pharaonic",
+      "UNESCO"
+    ]
+  },
+  {
+    "rank": 2,
+    "name": "Grand Egyptian Museum",
+    "nameAr": "المتحف المصري الكبير",
+    "meta": "Giza · Giza",
+    "description": "Vast new museum near the pyramids housing the complete Tutankhamun collection.",
+    "rating": 9.7,
+    "votes": 7968,
+    "tags": [
+      "Museum",
+      "Pharaonic"
+    ]
+  },
+  {
+    "rank": 3,
+    "name": "Karnak Temple",
+    "nameAr": "معبد الكرنك",
+    "meta": "Luxor · Luxor",
+    "description": "Huge temple complex to Amun-Ra, famous for its Great Hypostyle Hall of 134 columns.",
+    "rating": 9.6,
+    "votes": 8477,
+    "tags": [
+      "Pharaonic",
+      "Temple"
+    ]
+  },
+  {
+    "rank": 4,
+    "name": "Abu Simbel Temples",
+    "nameAr": "معابد أبو سمبل",
+    "meta": "Abu Simbel · Aswan",
+    "description": "Twin rock-cut temples of Ramesses II, relocated in the 1960s to escape Lake Nasser.",
+    "rating": 9.6,
+    "votes": 8990,
+    "tags": [
+      "Pharaonic",
+      "UNESCO"
+    ]
+  },
+  {
+    "rank": 5,
+    "name": "Valley of the Kings",
+    "nameAr": "وادي الملوك",
+    "meta": "Luxor · Luxor",
+    "description": "Royal burial valley on the West Bank, home to the tombs of Tutankhamun and Seti I.",
+    "rating": 9.6,
+    "votes": 8638,
+    "tags": [
+      "Pharaonic",
+      "Tombs"
+    ]
+  },
+  {
+    "rank": 6,
+    "name": "Great Sphinx of Giza",
+    "nameAr": "تمثال أبو الهول",
+    "meta": "Giza · Giza",
+    "description": "Colossal limestone statue with a lion's body and a pharaoh's head guarding the plateau.",
+    "rating": 9.6,
+    "votes": 8220,
+    "tags": [
+      "Pharaonic",
+      "Monument"
+    ]
+  },
+  {
+    "rank": 7,
+    "name": "Luxor Temple",
+    "nameAr": "معبد الأقصر",
+    "meta": "Luxor · Luxor",
+    "description": "Riverside temple linked to Karnak by the Avenue of Sphinxes, spectacular when lit at night.",
+    "rating": 9.5,
+    "votes": 8963,
+    "tags": [
+      "Pharaonic",
+      "Temple"
+    ]
+  },
+  {
+    "rank": 8,
+    "name": "Khan el-Khalili",
+    "nameAr": "خان الخليلي",
+    "meta": "Cairo · Cairo",
+    "description": "Historic bazaar dating to the 14th century, packed with spice, lantern and jewellery shops.",
+    "rating": 9.5,
+    "votes": 8990,
+    "tags": [
+      "Market",
+      "Islamic Cairo"
+    ]
+  },
+  {
+    "rank": 9,
+    "name": "Egyptian Museum",
+    "nameAr": "المتحف المصري بالتحرير",
+    "meta": "Cairo · Cairo",
+    "description": "Tahrir Square museum opened in 1902 with one of the world's largest pharaonic collections.",
+    "rating": 9.5,
+    "votes": 6904,
+    "tags": [
+      "Museum",
+      "Pharaonic"
+    ]
+  },
+  {
+    "rank": 10,
+    "name": "Siwa Oasis",
+    "nameAr": "واحة سيوة",
+    "meta": "Siwa · Matrouh",
+    "description": "Remote Western Desert oasis known for salt lakes, date palms and the Oracle of Amun.",
+    "rating": 9.5,
+    "votes": 8990,
+    "tags": [
+      "Oasis",
+      "Desert"
+    ]
+  },
+  {
+    "rank": 11,
+    "name": "Blue Hole",
+    "nameAr": "البلو هول",
+    "meta": "Dahab · South Sinai",
+    "description": "Famous deep marine sinkhole near Dahab, popular for snorkelling and freediving.",
+    "rating": 9.4,
+    "votes": 7078,
+    "tags": [
+      "Diving",
+      "Red Sea"
+    ]
+  },
+  {
+    "rank": 12,
+    "name": "Ras Mohammed National Park",
+    "nameAr": "محمية رأس محمد",
+    "meta": "Sharm El Sheikh · South Sinai",
+    "description": "Egypt's first national park, with world-class coral reefs at the tip of Sinai.",
+    "rating": 9.4,
+    "votes": 6964,
+    "tags": [
+      "Nature",
+      "Diving"
+    ]
+  },
+  {
+    "rank": 13,
+    "name": "White Desert",
+    "nameAr": "الصحراء البيضاء",
+    "meta": "Farafra · New Valley",
+    "description": "Protected area of surreal white chalk formations, a favourite for desert camping.",
+    "rating": 9.4,
+    "votes": 8808,
+    "tags": [
+      "Desert",
+      "Nature"
+    ]
+  },
+  {
+    "rank": 14,
+    "name": "Temple of Hatshepsut",
+    "nameAr": "معبد حتشبسوت",
+    "meta": "Deir el-Bahari, Luxor · Luxor",
+    "description": "Terraced mortuary temple of Queen Hatshepsut set against the cliffs of Deir el-Bahari.",
+    "rating": 9.3,
+    "votes": 6492,
+    "tags": [
+      "Pharaonic",
+      "Temple"
+    ]
+  },
+  {
+    "rank": 15,
+    "name": "Philae Temple",
+    "nameAr": "معبد فيلة",
+    "meta": "Aswan · Aswan",
+    "description": "Island temple of Isis, rescued and moved to Agilkia Island during the Aswan Dam project.",
+    "rating": 9.3,
+    "votes": 7197,
+    "tags": [
+      "Pharaonic",
+      "Temple"
+    ]
+  },
+  {
+    "rank": 16,
+    "name": "Saint Catherine's Monastery",
+    "nameAr": "دير سانت كاترين",
+    "meta": "Saint Catherine · South Sinai",
+    "description": "One of the oldest working Christian monasteries, at the foot of Mount Sinai.",
+    "rating": 9.3,
+    "votes": 6273,
+    "tags": [
+      "Monastery",
+      "UNESCO"
+    ]
+  },
+  {
+    "rank": 17,
+    "name": "Mount Sinai",
+    "nameAr": "جبل موسى",
+    "meta": "Saint Catherine · South Sinai",
+    "description": "Sacred peak where hikers climb overnight to watch sunrise over the Sinai mountains.",
+    "rating": 9.3,
+    "votes": 6298,
+    "tags": [
+      "Hiking",
+      "Religious"
+    ]
+  },
+  {
+    "rank": 18,
+    "name": "Bibliotheca Alexandrina",
+    "nameAr": "مكتبة الإسكندرية",
+    "meta": "Alexandria · Alexandria",
+    "description": "Modern library and cultural centre reviving the legacy of the ancient Library of Alexandria.",
+    "rating": 9.2,
+    "votes": 7667,
+    "tags": [
+      "Library",
+      "Modern"
+    ]
+  },
+  {
+    "rank": 19,
+    "name": "Citadel of Saladin",
+    "nameAr": "قلعة صلاح الدين",
+    "meta": "Cairo · Cairo",
+    "description": "Medieval Islamic fortress on the Mokattam hills with sweeping views over Cairo.",
+    "rating": 9.2,
+    "votes": 8193,
+    "tags": [
+      "Islamic",
+      "Fortress"
+    ]
+  },
+  {
+    "rank": 20,
+    "name": "Al-Azhar Park",
+    "nameAr": "حديقة الأزهر",
+    "meta": "Cairo · Cairo",
+    "description": "Landscaped hilltop park built on a former rubbish dump, overlooking historic Cairo.",
+    "rating": 9.2,
+    "votes": 7843,
+    "tags": [
+      "Park",
+      "Views"
+    ]
+  },
+  {
+    "rank": 21,
+    "name": "Al-Azhar Mosque",
+    "nameAr": "الجامع الأزهر",
+    "meta": "Cairo · Cairo",
+    "description": "Founded in 970 AD, one of the oldest mosques and centres of learning in the Islamic world.",
+    "rating": 9.2,
+    "votes": 7604,
+    "tags": [
+      "Mosque",
+      "Islamic Cairo"
+    ]
+  },
+  {
+    "rank": 22,
+    "name": "Mosque of Muhammad Ali",
+    "nameAr": "جامع محمد علي",
+    "meta": "Cairo · Cairo",
+    "description": "Ottoman-style alabaster mosque crowning the Citadel and dominating Cairo's skyline.",
+    "rating": 9.1,
+    "votes": 5903,
+    "tags": [
+      "Mosque",
+      "Islamic"
+    ]
+  },
+  {
+    "rank": 23,
+    "name": "Saqqara & Step Pyramid",
+    "nameAr": "سقارة وهرم زوسر",
+    "meta": "Saqqara · Giza",
+    "description": "Vast necropolis centred on Djoser's Step Pyramid, the oldest large stone building known.",
+    "rating": 9.1,
+    "votes": 7158,
+    "tags": [
+      "Pharaonic",
+      "Necropolis"
+    ]
+  },
+  {
+    "rank": 24,
+    "name": "Citadel of Qaitbay",
+    "nameAr": "قلعة قايتباي",
+    "meta": "Alexandria · Alexandria",
+    "description": "15th-century fortress built on the site of the ancient Lighthouse of Alexandria.",
+    "rating": 9.1,
+    "votes": 6790,
+    "tags": [
+      "Fortress",
+      "Seaside"
+    ]
+  },
+  {
+    "rank": 25,
+    "name": "Wadi El Rayan",
+    "nameAr": "وادي الريان",
+    "meta": "Fayoum · Fayoum",
+    "description": "Protected area of desert lakes and Egypt's largest waterfalls, linked by a natural channel.",
+    "rating": 9,
+    "votes": 6014,
+    "tags": [
+      "Nature",
+      "Lakes"
+    ]
+  },
+  {
+    "rank": 26,
+    "name": "Wadi Al-Hitan",
+    "nameAr": "وادي الحيتان",
+    "meta": "Fayoum · Fayoum",
+    "description": "UNESCO site preserving fossil skeletons of ancient whales in the open desert.",
+    "rating": 9,
+    "votes": 7592,
+    "tags": [
+      "UNESCO",
+      "Fossils"
+    ]
+  },
+  {
+    "rank": 27,
+    "name": "Kom Ombo Temple",
+    "nameAr": "معبد كوم أمبو",
+    "meta": "Kom Ombo · Aswan",
+    "description": "Unusual double temple dedicated to Sobek and Horus on a bend of the Nile.",
+    "rating": 9,
+    "votes": 5540,
+    "tags": [
+      "Pharaonic",
+      "Temple"
+    ]
+  },
+  {
+    "rank": 28,
+    "name": "Edfu Temple",
+    "nameAr": "معبد إدفو",
+    "meta": "Edfu · Aswan",
+    "description": "Ptolemaic temple of Horus, one of the best-preserved temples in Egypt.",
+    "rating": 9,
+    "votes": 7227,
+    "tags": [
+      "Pharaonic",
+      "Temple"
+    ]
+  },
+  {
+    "rank": 29,
+    "name": "Medinet Habu",
+    "nameAr": "مدينة هابو",
+    "meta": "Luxor · Luxor",
+    "description": "Mortuary temple of Ramesses III with vividly coloured reliefs on the West Bank.",
+    "rating": 8.9,
+    "votes": 5576,
+    "tags": [
+      "Pharaonic",
+      "Temple"
+    ]
+  },
+  {
+    "rank": 30,
+    "name": "Valley of the Queens",
+    "nameAr": "وادي الملكات",
+    "meta": "Luxor · Luxor",
+    "description": "Burial ground of royal wives, including the exquisitely painted tomb of Nefertari.",
+    "rating": 8.9,
+    "votes": 5215,
+    "tags": [
+      "Pharaonic",
+      "Tombs"
+    ]
+  },
+  {
+    "rank": 31,
+    "name": "Colossi of Memnon",
+    "nameAr": "تمثالا ممنون",
+    "meta": "Luxor · Luxor",
+    "description": "Two giant seated statues of Amenhotep III standing on Luxor's West Bank.",
+    "rating": 8.9,
+    "votes": 6795,
+    "tags": [
+      "Pharaonic",
+      "Monument"
+    ]
+  },
+  {
+    "rank": 32,
+    "name": "Nubian Village (Gharb Soheil)",
+    "nameAr": "قرية غرب سهيل النوبية",
+    "meta": "Aswan · Aswan",
+    "description": "Colourful Nubian village on the Nile known for painted houses and local hospitality.",
+    "rating": 8.9,
+    "votes": 6773,
+    "tags": [
+      "Culture",
+      "Nile"
+    ]
+  },
+  {
+    "rank": 33,
+    "name": "Al-Muizz Street",
+    "nameAr": "شارع المعز",
+    "meta": "Cairo · Cairo",
+    "description": "Open-air museum street lined with Fatimid and Mamluk mosques, madrasas and palaces.",
+    "rating": 8.8,
+    "votes": 6997,
+    "tags": [
+      "Islamic Cairo",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 34,
+    "name": "The Hanging Church",
+    "nameAr": "الكنيسة المعلقة",
+    "meta": "Old Cairo · Cairo",
+    "description": "Coptic church built atop a Roman gatehouse in Old Cairo, dating back to the 3rd–7th century.",
+    "rating": 8.8,
+    "votes": 6812,
+    "tags": [
+      "Church",
+      "Coptic"
+    ]
+  },
+  {
+    "rank": 35,
+    "name": "Mosque-Madrasa of Sultan Hassan",
+    "nameAr": "مسجد ومدرسة السلطان حسن",
+    "meta": "Cairo · Cairo",
+    "description": "Monumental 14th-century Mamluk mosque considered a masterpiece of Islamic architecture.",
+    "rating": 8.8,
+    "votes": 6781,
+    "tags": [
+      "Mosque",
+      "Mamluk"
+    ]
+  },
+  {
+    "rank": 36,
+    "name": "Mosque of Ibn Tulun",
+    "nameAr": "جامع أحمد بن طولون",
+    "meta": "Cairo · Cairo",
+    "description": "Cairo's oldest intact mosque, famous for its spiral minaret and vast courtyard.",
+    "rating": 8.7,
+    "votes": 6482,
+    "tags": [
+      "Mosque",
+      "Islamic"
+    ]
+  },
+  {
+    "rank": 37,
+    "name": "National Museum of Egyptian Civilization",
+    "nameAr": "المتحف القومي للحضارة المصرية",
+    "meta": "Fustat, Cairo · Cairo",
+    "description": "Museum in Fustat whose Royal Mummies Hall holds 22 pharaohs moved in the 2021 parade.",
+    "rating": 8.7,
+    "votes": 4712,
+    "tags": [
+      "Museum",
+      "Mummies"
+    ]
+  },
+  {
+    "rank": 38,
+    "name": "Cairo Tower",
+    "nameAr": "برج القاهرة",
+    "meta": "Zamalek, Cairo · Cairo",
+    "description": "187-metre lattice tower on Gezira Island offering panoramic views of Cairo.",
+    "rating": 8.7,
+    "votes": 5364,
+    "tags": [
+      "Landmark",
+      "Views"
+    ]
+  },
+  {
+    "rank": 39,
+    "name": "Montaza Palace Gardens",
+    "nameAr": "حدائق قصر المنتزه",
+    "meta": "Alexandria · Alexandria",
+    "description": "Royal palace grounds with seaside gardens and beaches on Alexandria's eastern edge.",
+    "rating": 8.7,
+    "votes": 4836,
+    "tags": [
+      "Gardens",
+      "Royal"
+    ]
+  },
+  {
+    "rank": 40,
+    "name": "Roman Amphitheatre (Kom el-Dikka)",
+    "nameAr": "المسرح الروماني بكوم الدكة",
+    "meta": "Alexandria · Alexandria",
+    "description": "The only Roman-era amphitheatre found in Egypt, in central Alexandria.",
+    "rating": 8.6,
+    "votes": 5981,
+    "tags": [
+      "Roman",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 41,
+    "name": "Catacombs of Kom el-Shoqafa",
+    "nameAr": "مقابر كوم الشقافة",
+    "meta": "Alexandria · Alexandria",
+    "description": "Multi-level underground tombs blending Egyptian, Greek and Roman styles.",
+    "rating": 8.6,
+    "votes": 5244,
+    "tags": [
+      "Roman",
+      "Tombs"
+    ]
+  },
+  {
+    "rank": 42,
+    "name": "Dendera Temple Complex",
+    "nameAr": "معبد دندرة",
+    "meta": "Dendera · Qena",
+    "description": "Remarkably preserved Temple of Hathor with a famous astronomical ceiling.",
+    "rating": 8.6,
+    "votes": 4969,
+    "tags": [
+      "Pharaonic",
+      "Temple"
+    ]
+  },
+  {
+    "rank": 43,
+    "name": "Temple of Seti I at Abydos",
+    "nameAr": "معبد سيتي الأول بأبيدوس",
+    "meta": "Abydos · Sohag",
+    "description": "Temple with some of Egypt's finest reliefs and the Abydos King List.",
+    "rating": 8.6,
+    "votes": 6071,
+    "tags": [
+      "Pharaonic",
+      "Temple"
+    ]
+  },
+  {
+    "rank": 44,
+    "name": "Dahshur Pyramids",
+    "nameAr": "أهرامات دهشور",
+    "meta": "Dahshur · Giza",
+    "description": "Site of Sneferu's Bent Pyramid and Red Pyramid, key steps in pyramid design.",
+    "rating": 8.5,
+    "votes": 4851,
+    "tags": [
+      "Pharaonic",
+      "Pyramids"
+    ]
+  },
+  {
+    "rank": 45,
+    "name": "Memphis Open-Air Museum",
+    "nameAr": "متحف ميت رهينة",
+    "meta": "Mit Rahina · Giza",
+    "description": "Ruins of Egypt's first capital with a colossal statue of Ramesses II.",
+    "rating": 8.5,
+    "votes": 6124,
+    "tags": [
+      "Pharaonic",
+      "Museum"
+    ]
+  },
+  {
+    "rank": 46,
+    "name": "Giftun Islands",
+    "nameAr": "جزر الجفتون",
+    "meta": "Hurghada · Red Sea",
+    "description": "Protected islands off Hurghada with white beaches and rich snorkelling reefs.",
+    "rating": 8.5,
+    "votes": 5289,
+    "tags": [
+      "Beach",
+      "Snorkelling"
+    ]
+  },
+  {
+    "rank": 47,
+    "name": "Naama Bay",
+    "nameAr": "خليج نعمة",
+    "meta": "Sharm El Sheikh · South Sinai",
+    "description": "Sharm's lively central bay with a beachfront promenade, restaurants and dive centres.",
+    "rating": 8.4,
+    "votes": 4356,
+    "tags": [
+      "Beach",
+      "Nightlife"
+    ]
+  },
+  {
+    "rank": 48,
+    "name": "El Gouna",
+    "nameAr": "الجونة",
+    "meta": "El Gouna · Red Sea",
+    "description": "Lagoon resort town north of Hurghada known for kitesurfing and its film festival.",
+    "rating": 8.4,
+    "votes": 4909,
+    "tags": [
+      "Resort",
+      "Beach"
+    ]
+  },
+  {
+    "rank": 49,
+    "name": "Abu Dabbab Bay",
+    "nameAr": "خليج أبو دباب",
+    "meta": "Marsa Alam · Red Sea",
+    "description": "Sheltered bay famous for snorkelling with green turtles and, occasionally, dugongs.",
+    "rating": 8.4,
+    "votes": 5103,
+    "tags": [
+      "Beach",
+      "Marine Life"
+    ]
+  },
+  {
+    "rank": 50,
+    "name": "Colored Canyon",
+    "nameAr": "الوادي الملون",
+    "meta": "Nuweiba · South Sinai",
+    "description": "Narrow sandstone canyon with striking layered rock colours near Nuweiba.",
+    "rating": 8.4,
+    "votes": 4646,
+    "tags": [
+      "Hiking",
+      "Nature"
+    ]
+  },
+  {
+    "rank": 51,
+    "name": "Black Desert",
+    "nameAr": "الصحراء السوداء",
+    "meta": "Bahariya · Giza",
+    "description": "Desert of volcanic-capped hills on the road between Bahariya and Farafra.",
+    "rating": 8.3,
+    "votes": 4291,
+    "tags": [
+      "Desert",
+      "Nature"
+    ]
+  },
+  {
+    "rank": 52,
+    "name": "Bahariya Oasis",
+    "nameAr": "الواحات البحرية",
+    "meta": "Bawiti · Giza",
+    "description": "Western Desert oasis with hot springs and the Valley of the Golden Mummies.",
+    "rating": 8.3,
+    "votes": 5517,
+    "tags": [
+      "Oasis",
+      "Desert"
+    ]
+  },
+  {
+    "rank": 53,
+    "name": "Dakhla Oasis",
+    "nameAr": "واحة الداخلة",
+    "meta": "Mut · New Valley",
+    "description": "Fertile oasis with the medieval mudbrick town of Al-Qasr.",
+    "rating": 8.3,
+    "votes": 4867,
+    "tags": [
+      "Oasis",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 54,
+    "name": "Kharga Oasis",
+    "nameAr": "واحة الخارجة",
+    "meta": "Kharga · New Valley",
+    "description": "Largest Western Desert oasis, home to the Temple of Hibis and Bagawat necropolis.",
+    "rating": 8.3,
+    "votes": 4198,
+    "tags": [
+      "Oasis",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 55,
+    "name": "Lake Nasser",
+    "nameAr": "بحيرة ناصر",
+    "meta": "Aswan · Aswan",
+    "description": "One of the world's largest man-made lakes, cruised for its remote Nubian temples.",
+    "rating": 8.2,
+    "votes": 4997,
+    "tags": [
+      "Lake",
+      "Cruise"
+    ]
+  },
+  {
+    "rank": 56,
+    "name": "Unfinished Obelisk",
+    "nameAr": "المسلة الناقصة",
+    "meta": "Aswan · Aswan",
+    "description": "Giant obelisk abandoned in its granite quarry, revealing ancient stone-working methods.",
+    "rating": 8.2,
+    "votes": 4608,
+    "tags": [
+      "Pharaonic",
+      "Monument"
+    ]
+  },
+  {
+    "rank": 57,
+    "name": "Aswan High Dam",
+    "nameAr": "السد العالي",
+    "meta": "Aswan · Aswan",
+    "description": "Landmark 1960s dam that created Lake Nasser and controls the Nile's flooding.",
+    "rating": 8.2,
+    "votes": 4084,
+    "tags": [
+      "Landmark",
+      "Engineering"
+    ]
+  },
+  {
+    "rank": 58,
+    "name": "Elephantine Island",
+    "nameAr": "جزيرة الفنتين",
+    "meta": "Aswan · Aswan",
+    "description": "Nile island with Nubian villages, ruins of ancient Yebu and a Nilometer.",
+    "rating": 8.1,
+    "votes": 4427,
+    "tags": [
+      "Island",
+      "Nile"
+    ]
+  },
+  {
+    "rank": 59,
+    "name": "Aswan Botanical Garden",
+    "nameAr": "حديقة النباتات بأسوان",
+    "meta": "Aswan · Aswan",
+    "description": "Lush garden on Kitchener's Island filled with exotic plants from around the world.",
+    "rating": 8.1,
+    "votes": 3545,
+    "tags": [
+      "Gardens",
+      "Nile"
+    ]
+  },
+  {
+    "rank": 60,
+    "name": "Kalabsha Temple",
+    "nameAr": "معبد كلابشة",
+    "meta": "Aswan · Aswan",
+    "description": "Roman-era Nubian temple relocated beside the High Dam to save it from flooding.",
+    "rating": 8.1,
+    "votes": 3107,
+    "tags": [
+      "Pharaonic",
+      "Nubian"
+    ]
+  },
+  {
+    "rank": 61,
+    "name": "Luxor Museum",
+    "nameAr": "متحف الأقصر",
+    "meta": "Luxor · Luxor",
+    "description": "Elegant Corniche museum showcasing finely displayed Theban sculpture and artefacts.",
+    "rating": 8.1,
+    "votes": 4244,
+    "tags": [
+      "Museum",
+      "Pharaonic"
+    ]
+  },
+  {
+    "rank": 62,
+    "name": "Ramesseum",
+    "nameAr": "معبد الرامسيوم",
+    "meta": "Luxor · Luxor",
+    "description": "Mortuary temple of Ramesses II with the remains of a fallen colossus.",
+    "rating": 8,
+    "votes": 4010,
+    "tags": [
+      "Pharaonic",
+      "Temple"
+    ]
+  },
+  {
+    "rank": 63,
+    "name": "Deir el-Medina",
+    "nameAr": "دير المدينة",
+    "meta": "Luxor · Luxor",
+    "description": "Village of the royal tomb builders with small, richly painted private tombs.",
+    "rating": 8,
+    "votes": 3766,
+    "tags": [
+      "Pharaonic",
+      "Tombs"
+    ]
+  },
+  {
+    "rank": 64,
+    "name": "Coptic Museum",
+    "nameAr": "المتحف القبطي",
+    "meta": "Old Cairo · Cairo",
+    "description": "Museum holding the world's largest collection of Coptic Christian art.",
+    "rating": 8,
+    "votes": 3308,
+    "tags": [
+      "Museum",
+      "Coptic"
+    ]
+  },
+  {
+    "rank": 65,
+    "name": "Ben Ezra Synagogue",
+    "nameAr": "معبد بن عزرا",
+    "meta": "Old Cairo · Cairo",
+    "description": "Historic synagogue where the famous Cairo Geniza manuscripts were discovered.",
+    "rating": 8,
+    "votes": 3610,
+    "tags": [
+      "Synagogue",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 66,
+    "name": "Church of Abu Serga",
+    "nameAr": "كنيسة أبو سرجة",
+    "meta": "Old Cairo · Cairo",
+    "description": "Ancient church believed to stand where the Holy Family rested in Egypt.",
+    "rating": 7.9,
+    "votes": 2641,
+    "tags": [
+      "Church",
+      "Coptic"
+    ]
+  },
+  {
+    "rank": 67,
+    "name": "Cave Church of Saint Simon",
+    "nameAr": "دير القديس سمعان الخراز",
+    "meta": "Mokattam, Cairo · Cairo",
+    "description": "Huge amphitheatre-style church carved into the Mokattam cliffs.",
+    "rating": 7.9,
+    "votes": 4226,
+    "tags": [
+      "Church",
+      "Coptic"
+    ]
+  },
+  {
+    "rank": 68,
+    "name": "Baron Empain Palace",
+    "nameAr": "قصر البارون",
+    "meta": "Heliopolis, Cairo · Cairo",
+    "description": "Hindu-inspired palace built by Belgian industrialist Baron Empain, restored in 2020.",
+    "rating": 7.9,
+    "votes": 2786,
+    "tags": [
+      "Palace",
+      "Architecture"
+    ]
+  },
+  {
+    "rank": 69,
+    "name": "Manial Palace",
+    "nameAr": "قصر المنيل",
+    "meta": "Manial, Cairo · Cairo",
+    "description": "Prince Mohamed Ali's palace mixing Ottoman, Moorish and Persian styles amid gardens.",
+    "rating": 7.8,
+    "votes": 2515,
+    "tags": [
+      "Palace",
+      "Museum"
+    ]
+  },
+  {
+    "rank": 70,
+    "name": "Abdeen Palace",
+    "nameAr": "قصر عابدين",
+    "meta": "Downtown, Cairo · Cairo",
+    "description": "19th-century royal palace, now home to several museums of arms and gifts.",
+    "rating": 7.8,
+    "votes": 4190,
+    "tags": [
+      "Palace",
+      "Museum"
+    ]
+  },
+  {
+    "rank": 71,
+    "name": "Museum of Islamic Art",
+    "nameAr": "متحف الفن الإسلامي",
+    "meta": "Bab El Khalq, Cairo · Cairo",
+    "description": "One of the world's finest collections of Islamic art, spanning over a thousand years.",
+    "rating": 7.8,
+    "votes": 3524,
+    "tags": [
+      "Museum",
+      "Islamic"
+    ]
+  },
+  {
+    "rank": 72,
+    "name": "Gayer-Anderson Museum",
+    "nameAr": "متحف جاير أندرسون",
+    "meta": "Sayeda Zeinab, Cairo · Cairo",
+    "description": "Two restored Ottoman-era houses beside Ibn Tulun Mosque, filled with antiques.",
+    "rating": 7.8,
+    "votes": 3482,
+    "tags": [
+      "Museum",
+      "Ottoman"
+    ]
+  },
+  {
+    "rank": 73,
+    "name": "Bab Zuweila",
+    "nameAr": "باب زويلة",
+    "meta": "Cairo · Cairo",
+    "description": "Fatimid city gate whose twin minarets give one of the best views of old Cairo.",
+    "rating": 7.7,
+    "votes": 4162,
+    "tags": [
+      "Islamic Cairo",
+      "Gate"
+    ]
+  },
+  {
+    "rank": 74,
+    "name": "Al-Hussein Mosque",
+    "nameAr": "مسجد الحسين",
+    "meta": "Cairo · Cairo",
+    "description": "Revered mosque by Khan el-Khalili, a focal point of Ramadan nights in Cairo.",
+    "rating": 7.7,
+    "votes": 2447,
+    "tags": [
+      "Mosque",
+      "Religious"
+    ]
+  },
+  {
+    "rank": 75,
+    "name": "El Alamein War Cemetery",
+    "nameAr": "مقابر العلمين",
+    "meta": "El Alamein · Matrouh",
+    "description": "Commonwealth cemetery and memorials from the decisive 1942 WWII battles.",
+    "rating": 7.7,
+    "votes": 2928,
+    "tags": [
+      "WWII",
+      "Memorial"
+    ]
+  },
+  {
+    "rank": 76,
+    "name": "Cleopatra Beach",
+    "nameAr": "شاطئ كليوباترا",
+    "meta": "Marsa Matrouh · Matrouh",
+    "description": "Turquoise Mediterranean bay with rock formations and the legendary Cleopatra's Bath.",
+    "rating": 7.7,
+    "votes": 2644,
+    "tags": [
+      "Beach",
+      "Mediterranean"
+    ]
+  },
+  {
+    "rank": 77,
+    "name": "Agiba Beach",
+    "nameAr": "شاطئ عجيبة",
+    "meta": "Marsa Matrouh · Matrouh",
+    "description": "Small cove beneath limestone cliffs, known for its crystal-clear water.",
+    "rating": 7.6,
+    "votes": 3141,
+    "tags": [
+      "Beach",
+      "Mediterranean"
+    ]
+  },
+  {
+    "rank": 78,
+    "name": "Shali Fortress",
+    "nameAr": "قلعة شالي",
+    "meta": "Siwa · Matrouh",
+    "description": "Crumbling mudbrick citadel made of kershef salt rock at the heart of Siwa town.",
+    "rating": 7.6,
+    "votes": 3183,
+    "tags": [
+      "Historic",
+      "Oasis"
+    ]
+  },
+  {
+    "rank": 79,
+    "name": "Lake Qarun",
+    "nameAr": "بحيرة قارون",
+    "meta": "Fayoum · Fayoum",
+    "description": "Ancient saltwater lake in Fayoum, a haven for migratory birds.",
+    "rating": 7.6,
+    "votes": 2031,
+    "tags": [
+      "Lake",
+      "Birdwatching"
+    ]
+  },
+  {
+    "rank": 80,
+    "name": "Tunis Village",
+    "nameAr": "قرية تونس",
+    "meta": "Fayoum · Fayoum",
+    "description": "Pottery village overlooking Lake Qarun, famous for its craft school and festival.",
+    "rating": 7.5,
+    "votes": 1861,
+    "tags": [
+      "Village",
+      "Crafts"
+    ]
+  },
+  {
+    "rank": 81,
+    "name": "Ras Abu Galum",
+    "nameAr": "محمية رأس أبو جالوم",
+    "meta": "Dahab · South Sinai",
+    "description": "Protected coastline between Dahab and Nuweiba reachable by foot, camel or boat.",
+    "rating": 7.5,
+    "votes": 2807,
+    "tags": [
+      "Nature",
+      "Snorkelling"
+    ]
+  },
+  {
+    "rank": 82,
+    "name": "Pharaoh's Island",
+    "nameAr": "جزيرة فرعون",
+    "meta": "Taba · South Sinai",
+    "description": "Island in the Gulf of Aqaba crowned by Saladin's restored crusader-era castle.",
+    "rating": 7.5,
+    "votes": 1251,
+    "tags": [
+      "Island",
+      "Fortress"
+    ]
+  },
+  {
+    "rank": 83,
+    "name": "Wadi Degla Protectorate",
+    "nameAr": "محمية وادي دجلة",
+    "meta": "Maadi, Cairo · Cairo",
+    "description": "Limestone desert valley on Cairo's edge used for hiking, biking and climbing.",
+    "rating": 7.5,
+    "votes": 1855,
+    "tags": [
+      "Nature",
+      "Hiking"
+    ]
+  },
+  {
+    "rank": 84,
+    "name": "Zamalek",
+    "nameAr": "الزمالك",
+    "meta": "Zamalek, Cairo · Cairo",
+    "description": "Leafy Nile island district of embassies, galleries, cafés and art-deco buildings.",
+    "rating": 7.4,
+    "votes": 2965,
+    "tags": [
+      "Neighbourhood",
+      "Culture"
+    ]
+  },
+  {
+    "rank": 85,
+    "name": "Downtown Cairo (Khedivial Cairo)",
+    "nameAr": "وسط البلد",
+    "meta": "Downtown, Cairo · Cairo",
+    "description": "Belle-époque district around Talaat Harb and Tahrir with historic cafés and cinemas.",
+    "rating": 7.4,
+    "votes": 2864,
+    "tags": [
+      "Neighbourhood",
+      "Architecture"
+    ]
+  },
+  {
+    "rank": 86,
+    "name": "Alexandria Corniche",
+    "nameAr": "كورنيش الإسكندرية",
+    "meta": "Alexandria · Alexandria",
+    "description": "Seafront promenade curving along the Eastern Harbour and Mediterranean coast.",
+    "rating": 7.4,
+    "votes": 1987,
+    "tags": [
+      "Seaside",
+      "Promenade"
+    ]
+  },
+  {
+    "rank": 87,
+    "name": "Stanley Bridge",
+    "nameAr": "كوبري ستانلي",
+    "meta": "Alexandria · Alexandria",
+    "description": "Iconic bridge with towers over Stanley Bay, one of Alexandria's best-known landmarks.",
+    "rating": 7.4,
+    "votes": 1756,
+    "tags": [
+      "Landmark",
+      "Seaside"
+    ]
+  },
+  {
+    "rank": 88,
+    "name": "Alexandria National Museum",
+    "nameAr": "متحف الإسكندرية القومي",
+    "meta": "Alexandria · Alexandria",
+    "description": "Italianate palace museum tracing Alexandria's history from pharaohs to the modern era.",
+    "rating": 7.3,
+    "votes": 2022,
+    "tags": [
+      "Museum",
+      "History"
+    ]
+  },
+  {
+    "rank": 89,
+    "name": "Pompey's Pillar",
+    "nameAr": "عمود السواري",
+    "meta": "Alexandria · Alexandria",
+    "description": "Roman triumphal column of red granite rising above the ruins of the Serapeum.",
+    "rating": 7.3,
+    "votes": 1334,
+    "tags": [
+      "Roman",
+      "Monument"
+    ]
+  },
+  {
+    "rank": 90,
+    "name": "Monastery of Saint Anthony",
+    "nameAr": "دير الأنبا أنطونيوس",
+    "meta": "Zafarana · Red Sea",
+    "description": "Among the world's oldest monasteries, set in the Red Sea mountains.",
+    "rating": 7.3,
+    "votes": 1352,
+    "tags": [
+      "Monastery",
+      "Coptic"
+    ]
+  },
+  {
+    "rank": 91,
+    "name": "Wadi El Natrun Monasteries",
+    "nameAr": "أديرة وادي النطرون",
+    "meta": "Wadi El Natrun · Beheira",
+    "description": "Cluster of ancient Coptic monasteries in the desert between Cairo and Alexandria.",
+    "rating": 7.2,
+    "votes": 2599,
+    "tags": [
+      "Monastery",
+      "Coptic"
+    ]
+  },
+  {
+    "rank": 92,
+    "name": "Mosque of Amr ibn al-As",
+    "nameAr": "جامع عمرو بن العاص",
+    "meta": "Old Cairo · Cairo",
+    "description": "The first mosque built in Egypt, founded in 641 AD in Fustat.",
+    "rating": 7.2,
+    "votes": 1179,
+    "tags": [
+      "Mosque",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 93,
+    "name": "Sharm Old Market",
+    "nameAr": "السوق القديم بشرم الشيخ",
+    "meta": "Sharm El Sheikh · South Sinai",
+    "description": "Bustling bazaar of spice stalls, souvenir shops and cafés near Sharm's Al Sahaba Mosque.",
+    "rating": 7.2,
+    "votes": 1852,
+    "tags": [
+      "Market",
+      "Shopping"
+    ]
+  },
+  {
+    "rank": 94,
+    "name": "Hurghada Marina",
+    "nameAr": "مارينا الغردقة",
+    "meta": "Hurghada · Red Sea",
+    "description": "Waterfront promenade lined with yachts, restaurants and cafés.",
+    "rating": 7.2,
+    "votes": 491,
+    "tags": [
+      "Marina",
+      "Nightlife"
+    ]
+  },
+  {
+    "rank": 95,
+    "name": "Wadi El Gemal National Park",
+    "nameAr": "محمية وادي الجمال",
+    "meta": "Marsa Alam · Red Sea",
+    "description": "Protected area of mangroves, desert wildlife and pristine reefs south of Marsa Alam.",
+    "rating": 7.1,
+    "votes": 2377,
+    "tags": [
+      "Nature",
+      "Wildlife"
+    ]
+  },
+  {
+    "rank": 96,
+    "name": "Rosetta (Rashid) Historic Houses",
+    "nameAr": "بيوت رشيد الأثرية",
+    "meta": "Rashid · Beheira",
+    "description": "Ottoman-era brick houses in the town where the Rosetta Stone was found.",
+    "rating": 7.1,
+    "votes": 1849,
+    "tags": [
+      "Historic",
+      "Ottoman"
+    ]
+  },
+  {
+    "rank": 97,
+    "name": "Tell el-Amarna",
+    "nameAr": "تل العمارنة",
+    "meta": "Mallawi · Minya",
+    "description": "Ruins of Akhenaten's short-lived capital Akhetaten on the Nile's east bank.",
+    "rating": 7.1,
+    "votes": 1201,
+    "tags": [
+      "Pharaonic",
+      "Archaeology"
+    ]
+  },
+  {
+    "rank": 98,
+    "name": "Beni Hasan Tombs",
+    "nameAr": "مقابر بني حسن",
+    "meta": "Minya · Minya",
+    "description": "Middle Kingdom rock-cut tombs with lively wall paintings of daily life.",
+    "rating": 7.1,
+    "votes": 468,
+    "tags": [
+      "Pharaonic",
+      "Tombs"
+    ]
+  },
+  {
+    "rank": 99,
+    "name": "Al-Rifa'i Mosque",
+    "nameAr": "مسجد الرفاعي",
+    "meta": "Cairo · Cairo",
+    "description": "Grand royal mosque beside Sultan Hassan holding the tombs of Egypt's royal family and the last Shah of Iran.",
+    "rating": 7,
+    "votes": 1961,
+    "tags": [
+      "Mosque",
+      "Royal"
+    ]
+  },
+  {
+    "rank": 100,
+    "name": "Pharaonic Village",
+    "nameAr": "القرية الفرعونية",
+    "meta": "Giza · Giza",
+    "description": "Living-history park on a Nile island recreating daily life in ancient Egypt.",
+    "rating": 7,
+    "votes": 592,
+    "tags": [
+      "Family",
+      "Pharaonic"
+    ]
+  }
+]

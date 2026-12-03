@@ -1,0 +1,1303 @@
+[
+  {
+    "rank": 1,
+    "name": "Samsung Galaxy S25 Ultra",
+    "nameAr": "سامسونج جالاكسي S25 ألترا",
+    "meta": "Samsung · 2025",
+    "description": "Titanium flagship with a 200MP camera, built-in S Pen and Galaxy AI features.",
+    "rating": 9.7,
+    "votes": 8748,
+    "tags": [
+      "Flagship",
+      "Camera",
+      "S Pen"
+    ]
+  },
+  {
+    "rank": 2,
+    "name": "iPhone 16 Pro Max",
+    "nameAr": "آيفون 16 برو ماكس",
+    "meta": "Apple · 2024",
+    "description": "Largest Pro iPhone with A18 Pro chip, 5x telephoto and a dedicated Camera Control button.",
+    "rating": 9.7,
+    "votes": 8561,
+    "tags": [
+      "Flagship",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 3,
+    "name": "Samsung Galaxy A55",
+    "nameAr": "سامسونج جالاكسي A55",
+    "meta": "Samsung · 2024",
+    "description": "Metal-framed mid-ranger with a 120Hz AMOLED screen and four years of OS updates.",
+    "rating": 9.6,
+    "votes": 9000,
+    "tags": [
+      "Mid-range",
+      "Display"
+    ]
+  },
+  {
+    "rank": 4,
+    "name": "Redmi Note 13 Pro",
+    "nameAr": "ريدمي نوت 13 برو",
+    "meta": "Xiaomi · 2024",
+    "description": "200MP main camera and a 120Hz AMOLED display at a mid-range level.",
+    "rating": 9.6,
+    "votes": 8733,
+    "tags": [
+      "Mid-range",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 5,
+    "name": "iPhone 16 Pro",
+    "nameAr": "آيفون 16 برو",
+    "meta": "Apple · 2024",
+    "description": "Compact Pro iPhone with A18 Pro chip and 5x tetraprism telephoto camera.",
+    "rating": 9.6,
+    "votes": 8756,
+    "tags": [
+      "Flagship",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 6,
+    "name": "Samsung Galaxy A35",
+    "nameAr": "سامسونج جالاكسي A35",
+    "meta": "Samsung · 2024",
+    "description": "Glass-backed mid-ranger with IP67 rating and a bright Super AMOLED screen.",
+    "rating": 9.6,
+    "votes": 8566,
+    "tags": [
+      "Mid-range",
+      "Value"
+    ]
+  },
+  {
+    "rank": 7,
+    "name": "Redmi Note 14 Pro+ 5G",
+    "nameAr": "ريدمي نوت 14 برو بلس",
+    "meta": "Xiaomi · 2025",
+    "description": "Curved AMOLED display, 200MP camera and fast 120W HyperCharge.",
+    "rating": 9.5,
+    "votes": 8188,
+    "tags": [
+      "Mid-range",
+      "Fast Charging"
+    ]
+  },
+  {
+    "rank": 8,
+    "name": "Samsung Galaxy S24 Ultra",
+    "nameAr": "سامسونج جالاكسي S24 ألترا",
+    "meta": "Samsung · 2024",
+    "description": "First Galaxy with Galaxy AI, titanium frame and a 200MP quad camera.",
+    "rating": 9.5,
+    "votes": 7448,
+    "tags": [
+      "Flagship",
+      "S Pen"
+    ]
+  },
+  {
+    "rank": 9,
+    "name": "iPhone 15 Pro Max",
+    "nameAr": "آيفون 15 برو ماكس",
+    "meta": "Apple · 2023",
+    "description": "Titanium design with A17 Pro chip, USB-C and 5x optical zoom.",
+    "rating": 9.5,
+    "votes": 7188,
+    "tags": [
+      "Flagship",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 10,
+    "name": "Samsung Galaxy A15",
+    "nameAr": "سامسونج جالاكسي A15",
+    "meta": "Samsung · 2023",
+    "description": "Budget Samsung with a Super AMOLED display and 5000mAh battery.",
+    "rating": 9.5,
+    "votes": 7432,
+    "tags": [
+      "Budget",
+      "Battery"
+    ]
+  },
+  {
+    "rank": 11,
+    "name": "Redmi 13",
+    "nameAr": "ريدمي 13",
+    "meta": "Xiaomi · 2024",
+    "description": "Entry-level phone with a 108MP camera and 5030mAh battery.",
+    "rating": 9.4,
+    "votes": 7467,
+    "tags": [
+      "Budget",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 12,
+    "name": "Oppo Reno12",
+    "nameAr": "أوبو رينو 12",
+    "meta": "Oppo · 2024",
+    "description": "Slim AI-focused mid-ranger with portrait-tuned cameras and 80W charging.",
+    "rating": 9.4,
+    "votes": 8670,
+    "tags": [
+      "Mid-range",
+      "Design"
+    ]
+  },
+  {
+    "rank": 13,
+    "name": "Honor X9c",
+    "nameAr": "هونر X9c",
+    "meta": "Honor · 2024",
+    "description": "Drop-resistant curved-display phone with a 6600mAh silicon-carbon battery.",
+    "rating": 9.4,
+    "votes": 8079,
+    "tags": [
+      "Durable",
+      "Battery"
+    ]
+  },
+  {
+    "rank": 14,
+    "name": "Realme 12 Pro+",
+    "nameAr": "ريلمي 12 برو بلس",
+    "meta": "Realme · 2024",
+    "description": "Periscope telephoto camera rare for its class, with luxury watch-inspired design.",
+    "rating": 9.3,
+    "votes": 7933,
+    "tags": [
+      "Mid-range",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 15,
+    "name": "Infinix Note 40 Pro",
+    "nameAr": "إنفينكس نوت 40 برو",
+    "meta": "Infinix · 2024",
+    "description": "Curved AMOLED display with fast wired and magnetic wireless charging.",
+    "rating": 9.3,
+    "votes": 7301,
+    "tags": [
+      "Value",
+      "Fast Charging"
+    ]
+  },
+  {
+    "rank": 16,
+    "name": "Tecno Camon 30",
+    "nameAr": "تكنو كامون 30",
+    "meta": "Tecno · 2024",
+    "description": "Camera-centric mid-ranger with a 50MP selfie camera and AMOLED screen.",
+    "rating": 9.3,
+    "votes": 7036,
+    "tags": [
+      "Camera",
+      "Value"
+    ]
+  },
+  {
+    "rank": 17,
+    "name": "iPhone 16",
+    "nameAr": "آيفون 16",
+    "meta": "Apple · 2024",
+    "description": "A18 chip, Action button and Camera Control in the standard iPhone.",
+    "rating": 9.3,
+    "votes": 6688,
+    "tags": [
+      "Flagship",
+      "Performance"
+    ]
+  },
+  {
+    "rank": 18,
+    "name": "Samsung Galaxy A25",
+    "nameAr": "سامسونج جالاكسي A25",
+    "meta": "Samsung · 2023",
+    "description": "Affordable 5G Samsung with 120Hz Super AMOLED and OIS camera.",
+    "rating": 9.2,
+    "votes": 8044,
+    "tags": [
+      "Budget",
+      "5G"
+    ]
+  },
+  {
+    "rank": 19,
+    "name": "Samsung Galaxy S24",
+    "nameAr": "سامسونج جالاكسي S24",
+    "meta": "Samsung · 2024",
+    "description": "Compact flagship with Galaxy AI and seven years of software updates.",
+    "rating": 9.2,
+    "votes": 7880,
+    "tags": [
+      "Flagship",
+      "Compact"
+    ]
+  },
+  {
+    "rank": 20,
+    "name": "Xiaomi 14T Pro",
+    "nameAr": "شاومي 14T برو",
+    "meta": "Xiaomi · 2024",
+    "description": "Leica-tuned cameras and Dimensity 9300+ chip with 120W charging.",
+    "rating": 9.2,
+    "votes": 7787,
+    "tags": [
+      "Flagship",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 21,
+    "name": "Poco X6 Pro",
+    "nameAr": "بوكو X6 برو",
+    "meta": "Xiaomi · 2024",
+    "description": "Performance-first mid-ranger powered by the Dimensity 8300-Ultra.",
+    "rating": 9.2,
+    "votes": 7012,
+    "tags": [
+      "Gaming",
+      "Performance"
+    ]
+  },
+  {
+    "rank": 22,
+    "name": "Samsung Galaxy Z Fold6",
+    "nameAr": "سامسونج جالاكسي زد فولد 6",
+    "meta": "Samsung · 2024",
+    "description": "Lighter book-style foldable with Galaxy AI multitasking tools.",
+    "rating": 9.1,
+    "votes": 6631,
+    "tags": [
+      "Foldable",
+      "Flagship"
+    ]
+  },
+  {
+    "rank": 23,
+    "name": "Samsung Galaxy Z Flip6",
+    "nameAr": "سامسونج جالاكسي زد فليب 6",
+    "meta": "Samsung · 2024",
+    "description": "Pocketable flip foldable with a 50MP camera and larger battery.",
+    "rating": 9.1,
+    "votes": 7565,
+    "tags": [
+      "Foldable",
+      "Design"
+    ]
+  },
+  {
+    "rank": 24,
+    "name": "Redmi Note 13",
+    "nameAr": "ريدمي نوت 13",
+    "meta": "Xiaomi · 2024",
+    "description": "Best-selling budget phone with a 120Hz AMOLED and 108MP camera.",
+    "rating": 9.1,
+    "votes": 6057,
+    "tags": [
+      "Budget",
+      "Display"
+    ]
+  },
+  {
+    "rank": 25,
+    "name": "Oppo Reno11 F",
+    "nameAr": "أوبو رينو 11 F",
+    "meta": "Oppo · 2024",
+    "description": "Slim design with a 120Hz AMOLED display and 67W SuperVOOC charging.",
+    "rating": 9,
+    "votes": 7279,
+    "tags": [
+      "Mid-range",
+      "Design"
+    ]
+  },
+  {
+    "rank": 26,
+    "name": "Vivo V30",
+    "nameAr": "فيفو V30",
+    "meta": "Vivo · 2024",
+    "description": "Aura Light portrait system and 50MP selfie camera in a slim body.",
+    "rating": 9,
+    "votes": 7559,
+    "tags": [
+      "Camera",
+      "Design"
+    ]
+  },
+  {
+    "rank": 27,
+    "name": "Honor 200 Pro",
+    "nameAr": "هونر 200 برو",
+    "meta": "Honor · 2024",
+    "description": "Studio Harcourt-inspired portrait camera and Snapdragon 8s Gen 3.",
+    "rating": 9,
+    "votes": 7199,
+    "tags": [
+      "Camera",
+      "Portrait"
+    ]
+  },
+  {
+    "rank": 28,
+    "name": "Huawei Pura 70 Ultra",
+    "nameAr": "هواوي بورا 70 ألترا",
+    "meta": "Huawei · 2024",
+    "description": "Retractable 1-inch main camera for class-leading low-light photos.",
+    "rating": 9,
+    "votes": 5882,
+    "tags": [
+      "Flagship",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 29,
+    "name": "Infinix Hot 40 Pro",
+    "nameAr": "إنفينكس هوت 40 برو",
+    "meta": "Infinix · 2023",
+    "description": "Budget gamer with Helio G99, 120Hz screen and Magic Ring notifications.",
+    "rating": 8.9,
+    "votes": 6207,
+    "tags": [
+      "Budget",
+      "Gaming"
+    ]
+  },
+  {
+    "rank": 30,
+    "name": "Tecno Spark 20 Pro+",
+    "nameAr": "تكنو سبارك 20 برو بلس",
+    "meta": "Tecno · 2024",
+    "description": "Curved AMOLED display and 108MP camera at an entry-level price tier.",
+    "rating": 8.9,
+    "votes": 6694,
+    "tags": [
+      "Budget",
+      "Display"
+    ]
+  },
+  {
+    "rank": 31,
+    "name": "Realme C67",
+    "nameAr": "ريلمي C67",
+    "meta": "Realme · 2023",
+    "description": "108MP camera and 33W charging in an affordable package.",
+    "rating": 8.9,
+    "votes": 5551,
+    "tags": [
+      "Budget",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 32,
+    "name": "Samsung Galaxy A16",
+    "nameAr": "سامسونج جالاكسي A16",
+    "meta": "Samsung · 2024",
+    "description": "Budget Samsung promising six years of Android updates.",
+    "rating": 8.9,
+    "votes": 5859,
+    "tags": [
+      "Budget",
+      "Updates"
+    ]
+  },
+  {
+    "rank": 33,
+    "name": "iPhone 15",
+    "nameAr": "آيفون 15",
+    "meta": "Apple · 2023",
+    "description": "Dynamic Island, 48MP camera and USB-C arrive on the base iPhone.",
+    "rating": 8.8,
+    "votes": 6209,
+    "tags": [
+      "Flagship",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 34,
+    "name": "Samsung Galaxy S24 FE",
+    "nameAr": "سامسونج جالاكسي S24 FE",
+    "meta": "Samsung · 2024",
+    "description": "Flagship features and Galaxy AI at a more accessible tier.",
+    "rating": 8.8,
+    "votes": 6608,
+    "tags": [
+      "Flagship",
+      "Value"
+    ]
+  },
+  {
+    "rank": 35,
+    "name": "Xiaomi 14 Ultra",
+    "nameAr": "شاومي 14 ألترا",
+    "meta": "Xiaomi · 2024",
+    "description": "Leica quad camera with a variable-aperture 1-inch sensor.",
+    "rating": 8.8,
+    "votes": 5638,
+    "tags": [
+      "Flagship",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 36,
+    "name": "Redmi 13C",
+    "nameAr": "ريدمي 13C",
+    "meta": "Xiaomi · 2023",
+    "description": "Ultra-affordable phone with a large 90Hz display and 5000mAh battery.",
+    "rating": 8.7,
+    "votes": 6005,
+    "tags": [
+      "Budget",
+      "Battery"
+    ]
+  },
+  {
+    "rank": 37,
+    "name": "Oppo A79 5G",
+    "nameAr": "أوبو A79",
+    "meta": "Oppo · 2023",
+    "description": "Affordable 5G phone with a 90Hz display and 33W fast charging.",
+    "rating": 8.7,
+    "votes": 5005,
+    "tags": [
+      "Budget",
+      "5G"
+    ]
+  },
+  {
+    "rank": 38,
+    "name": "Honor X8b",
+    "nameAr": "هونر X8b",
+    "meta": "Honor · 2023",
+    "description": "Thin AMOLED phone with a 108MP camera and 50MP selfie shooter.",
+    "rating": 8.7,
+    "votes": 5964,
+    "tags": [
+      "Mid-range",
+      "Design"
+    ]
+  },
+  {
+    "rank": 39,
+    "name": "Huawei Nova 12i",
+    "nameAr": "هواوي نوفا 12i",
+    "meta": "Huawei · 2024",
+    "description": "108MP camera and 40W charging in a budget-friendly Huawei.",
+    "rating": 8.7,
+    "votes": 5849,
+    "tags": [
+      "Budget",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 40,
+    "name": "Vivo Y36",
+    "nameAr": "فيفو Y36",
+    "meta": "Vivo · 2023",
+    "description": "Glittering glass design with 44W FlashCharge and 50MP camera.",
+    "rating": 8.6,
+    "votes": 5948,
+    "tags": [
+      "Budget",
+      "Design"
+    ]
+  },
+  {
+    "rank": 41,
+    "name": "Infinix Zero 40",
+    "nameAr": "إنفينكس زيرو 40",
+    "meta": "Infinix · 2024",
+    "description": "4K vlogging front camera and AI features in a premium Infinix.",
+    "rating": 8.6,
+    "votes": 5964,
+    "tags": [
+      "Camera",
+      "Vlogging"
+    ]
+  },
+  {
+    "rank": 42,
+    "name": "Tecno Pova 6 Pro",
+    "nameAr": "تكنو بوفا 6 برو",
+    "meta": "Tecno · 2024",
+    "description": "Gaming-styled phone with a 6000mAh battery and 70W charging.",
+    "rating": 8.6,
+    "votes": 6162,
+    "tags": [
+      "Gaming",
+      "Battery"
+    ]
+  },
+  {
+    "rank": 43,
+    "name": "Realme 12",
+    "nameAr": "ريلمي 12",
+    "meta": "Realme · 2024",
+    "description": "Stylish budget phone with a 120Hz screen and 108MP zoom camera.",
+    "rating": 8.6,
+    "votes": 6013,
+    "tags": [
+      "Budget",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 44,
+    "name": "Google Pixel 9 Pro",
+    "nameAr": "جوجل بكسل 9 برو",
+    "meta": "Google · 2024",
+    "description": "Tensor G4 with Gemini AI and Google's computational photography.",
+    "rating": 8.5,
+    "votes": 4889,
+    "tags": [
+      "Flagship",
+      "AI"
+    ]
+  },
+  {
+    "rank": 45,
+    "name": "OnePlus 12",
+    "nameAr": "ون بلس 12",
+    "meta": "OnePlus · 2024",
+    "description": "Snapdragon 8 Gen 3, Hasselblad cameras and 80W fast charging.",
+    "rating": 8.5,
+    "votes": 5905,
+    "tags": [
+      "Flagship",
+      "Performance"
+    ]
+  },
+  {
+    "rank": 46,
+    "name": "Samsung Galaxy A05s",
+    "nameAr": "سامسونج جالاكسي A05s",
+    "meta": "Samsung · 2023",
+    "description": "Entry-level Samsung with a 90Hz FHD+ display and 25W charging.",
+    "rating": 8.5,
+    "votes": 5095,
+    "tags": [
+      "Budget",
+      "Value"
+    ]
+  },
+  {
+    "rank": 47,
+    "name": "Poco F6",
+    "nameAr": "بوكو F6",
+    "meta": "Xiaomi · 2024",
+    "description": "Snapdragon 8s Gen 3 delivers flagship performance at a lower tier.",
+    "rating": 8.4,
+    "votes": 5902,
+    "tags": [
+      "Gaming",
+      "Performance"
+    ]
+  },
+  {
+    "rank": 48,
+    "name": "Motorola Edge 50 Pro",
+    "nameAr": "موتورولا إيدج 50 برو",
+    "meta": "Motorola · 2024",
+    "description": "Pantone-validated display and camera with 125W TurboPower charging.",
+    "rating": 8.4,
+    "votes": 4426,
+    "tags": [
+      "Mid-range",
+      "Fast Charging"
+    ]
+  },
+  {
+    "rank": 49,
+    "name": "Nokia G42 5G",
+    "nameAr": "نوكيا G42",
+    "meta": "Nokia · 2023",
+    "description": "User-repairable design with a 50MP camera and 5G connectivity.",
+    "rating": 8.4,
+    "votes": 5624,
+    "tags": [
+      "Repairable",
+      "5G"
+    ]
+  },
+  {
+    "rank": 50,
+    "name": "iPhone 16 Plus",
+    "nameAr": "آيفون 16 بلس",
+    "meta": "Apple · 2024",
+    "description": "Large 6.7-inch iPhone with A18 chip and excellent battery life.",
+    "rating": 8.4,
+    "votes": 4547,
+    "tags": [
+      "Flagship",
+      "Battery"
+    ]
+  },
+  {
+    "rank": 51,
+    "name": "Samsung Galaxy S25",
+    "nameAr": "سامسونج جالاكسي S25",
+    "meta": "Samsung · 2025",
+    "description": "Compact flagship with Snapdragon 8 Elite for Galaxy and upgraded AI.",
+    "rating": 8.3,
+    "votes": 3982,
+    "tags": [
+      "Flagship",
+      "Compact"
+    ]
+  },
+  {
+    "rank": 52,
+    "name": "Samsung Galaxy S25+",
+    "nameAr": "سامسونج جالاكسي S25 بلس",
+    "meta": "Samsung · 2025",
+    "description": "Bigger QHD+ screen and battery with Snapdragon 8 Elite for Galaxy.",
+    "rating": 8.3,
+    "votes": 4755,
+    "tags": [
+      "Flagship",
+      "Display"
+    ]
+  },
+  {
+    "rank": 53,
+    "name": "Xiaomi 15",
+    "nameAr": "شاومي 15",
+    "meta": "Xiaomi · 2025",
+    "description": "Compact Leica-tuned flagship powered by Snapdragon 8 Elite.",
+    "rating": 8.3,
+    "votes": 3846,
+    "tags": [
+      "Flagship",
+      "Compact"
+    ]
+  },
+  {
+    "rank": 54,
+    "name": "Redmi Note 14",
+    "nameAr": "ريدمي نوت 14",
+    "meta": "Xiaomi · 2025",
+    "description": "Budget AMOLED phone with a 108MP camera and IP54 protection.",
+    "rating": 8.3,
+    "votes": 4002,
+    "tags": [
+      "Budget",
+      "Display"
+    ]
+  },
+  {
+    "rank": 55,
+    "name": "Oppo Reno13",
+    "nameAr": "أوبو رينو 13",
+    "meta": "Oppo · 2025",
+    "description": "IP69-rated mid-ranger with AI imaging and underwater photo mode.",
+    "rating": 8.2,
+    "votes": 5337,
+    "tags": [
+      "Mid-range",
+      "Durable"
+    ]
+  },
+  {
+    "rank": 56,
+    "name": "Honor Magic6 Pro",
+    "nameAr": "هونر ماجيك 6 برو",
+    "meta": "Honor · 2024",
+    "description": "180MP periscope zoom and silicon-carbon battery in a premium body.",
+    "rating": 8.2,
+    "votes": 4009,
+    "tags": [
+      "Flagship",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 57,
+    "name": "Honor X7b",
+    "nameAr": "هونر X7b",
+    "meta": "Honor · 2023",
+    "description": "108MP camera and 6000mAh battery for long-lasting budget use.",
+    "rating": 8.2,
+    "votes": 4086,
+    "tags": [
+      "Budget",
+      "Battery"
+    ]
+  },
+  {
+    "rank": 58,
+    "name": "Realme C55",
+    "nameAr": "ريلمي C55",
+    "meta": "Realme · 2023",
+    "description": "Mini Capsule notification area and 64MP camera on a budget.",
+    "rating": 8.1,
+    "votes": 4531,
+    "tags": [
+      "Budget",
+      "Design"
+    ]
+  },
+  {
+    "rank": 59,
+    "name": "Infinix Smart 8",
+    "nameAr": "إنفينكس سمارت 8",
+    "meta": "Infinix · 2023",
+    "description": "Ultra-affordable phone with a 90Hz display and Magic Ring.",
+    "rating": 8.1,
+    "votes": 4670,
+    "tags": [
+      "Budget",
+      "Value"
+    ]
+  },
+  {
+    "rank": 60,
+    "name": "Tecno Spark 20",
+    "nameAr": "تكنو سبارك 20",
+    "meta": "Tecno · 2023",
+    "description": "Budget phone with a 32MP selfie camera and dual stereo speakers.",
+    "rating": 8.1,
+    "votes": 4327,
+    "tags": [
+      "Budget",
+      "Audio"
+    ]
+  },
+  {
+    "rank": 61,
+    "name": "Vivo Y28",
+    "nameAr": "فيفو Y28",
+    "meta": "Vivo · 2024",
+    "description": "Durable budget phone with a large battery and 44W charging.",
+    "rating": 8.1,
+    "votes": 4652,
+    "tags": [
+      "Budget",
+      "Battery"
+    ]
+  },
+  {
+    "rank": 62,
+    "name": "Huawei Mate X6",
+    "nameAr": "هواوي ميت X6",
+    "meta": "Huawei · 2024",
+    "description": "Thin book-style foldable with a large inner display.",
+    "rating": 8,
+    "votes": 4219,
+    "tags": [
+      "Foldable",
+      "Flagship"
+    ]
+  },
+  {
+    "rank": 63,
+    "name": "Samsung Galaxy M35",
+    "nameAr": "سامسونج جالاكسي M35",
+    "meta": "Samsung · 2024",
+    "description": "6000mAh battery and Exynos 1380 for heavy all-day use.",
+    "rating": 8,
+    "votes": 4166,
+    "tags": [
+      "Battery",
+      "Value"
+    ]
+  },
+  {
+    "rank": 64,
+    "name": "Samsung Galaxy A06",
+    "nameAr": "سامسونج جالاكسي A06",
+    "meta": "Samsung · 2024",
+    "description": "Samsung's most affordable phone with a 50MP camera and 5000mAh battery.",
+    "rating": 8,
+    "votes": 3135,
+    "tags": [
+      "Budget",
+      "Value"
+    ]
+  },
+  {
+    "rank": 65,
+    "name": "Poco M6 Pro",
+    "nameAr": "بوكو M6 برو",
+    "meta": "Xiaomi · 2024",
+    "description": "120Hz AMOLED and Helio G99-Ultra at an entry-level price tier.",
+    "rating": 8,
+    "votes": 3385,
+    "tags": [
+      "Budget",
+      "Display"
+    ]
+  },
+  {
+    "rank": 66,
+    "name": "Redmi A3",
+    "nameAr": "ريدمي A3",
+    "meta": "Xiaomi · 2024",
+    "description": "Basic smartphone with a 90Hz display and glass-like back design.",
+    "rating": 7.9,
+    "votes": 2969,
+    "tags": [
+      "Budget",
+      "Entry-level"
+    ]
+  },
+  {
+    "rank": 67,
+    "name": "Oppo Find X8 Pro",
+    "nameAr": "أوبو فايند X8 برو",
+    "meta": "Oppo · 2024",
+    "description": "Dual periscope Hasselblad cameras with Dimensity 9400 chip.",
+    "rating": 7.9,
+    "votes": 4370,
+    "tags": [
+      "Flagship",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 68,
+    "name": "Vivo X200 Pro",
+    "nameAr": "فيفو X200 برو",
+    "meta": "Vivo · 2024",
+    "description": "200MP Zeiss periscope telephoto and Dimensity 9400 performance.",
+    "rating": 7.9,
+    "votes": 4432,
+    "tags": [
+      "Flagship",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 69,
+    "name": "Google Pixel 9",
+    "nameAr": "جوجل بكسل 9",
+    "meta": "Google · 2024",
+    "description": "Clean Android with Gemini AI and seven years of updates.",
+    "rating": 7.8,
+    "votes": 3030,
+    "tags": [
+      "Flagship",
+      "AI"
+    ]
+  },
+  {
+    "rank": 70,
+    "name": "Google Pixel 8a",
+    "nameAr": "جوجل بكسل 8a",
+    "meta": "Google · 2024",
+    "description": "Pixel camera smarts and Tensor G3 in an affordable Pixel.",
+    "rating": 7.8,
+    "votes": 3990,
+    "tags": [
+      "Mid-range",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 71,
+    "name": "OnePlus Nord 4",
+    "nameAr": "ون بلس نورد 4",
+    "meta": "OnePlus · 2024",
+    "description": "Rare metal unibody mid-ranger with Snapdragon 7+ Gen 3.",
+    "rating": 7.8,
+    "votes": 2849,
+    "tags": [
+      "Mid-range",
+      "Design"
+    ]
+  },
+  {
+    "rank": 72,
+    "name": "OnePlus 13",
+    "nameAr": "ون بلس 13",
+    "meta": "OnePlus · 2025",
+    "description": "Snapdragon 8 Elite, 6000mAh battery and Hasselblad cameras.",
+    "rating": 7.8,
+    "votes": 3135,
+    "tags": [
+      "Flagship",
+      "Battery"
+    ]
+  },
+  {
+    "rank": 73,
+    "name": "Motorola Razr 50 Ultra",
+    "nameAr": "موتورولا ريزر 50 ألترا",
+    "meta": "Motorola · 2024",
+    "description": "Flip foldable with a large 4-inch cover screen that runs full apps.",
+    "rating": 7.7,
+    "votes": 2429,
+    "tags": [
+      "Foldable",
+      "Design"
+    ]
+  },
+  {
+    "rank": 74,
+    "name": "Motorola Moto G84",
+    "nameAr": "موتو G84",
+    "meta": "Motorola · 2023",
+    "description": "Vegan leather finish, pOLED screen and clean Android.",
+    "rating": 7.7,
+    "votes": 2272,
+    "tags": [
+      "Mid-range",
+      "Design"
+    ]
+  },
+  {
+    "rank": 75,
+    "name": "Nokia G22",
+    "nameAr": "نوكيا G22",
+    "meta": "Nokia · 2023",
+    "description": "Repairable budget phone with replaceable battery and screen.",
+    "rating": 7.7,
+    "votes": 2415,
+    "tags": [
+      "Budget",
+      "Repairable"
+    ]
+  },
+  {
+    "rank": 76,
+    "name": "Nokia C32",
+    "nameAr": "نوكيا C32",
+    "meta": "Nokia · 2023",
+    "description": "Simple affordable Android with a 50MP camera and long battery life.",
+    "rating": 7.7,
+    "votes": 2715,
+    "tags": [
+      "Budget",
+      "Entry-level"
+    ]
+  },
+  {
+    "rank": 77,
+    "name": "Infinix GT 20 Pro",
+    "nameAr": "إنفينكس GT 20 برو",
+    "meta": "Infinix · 2024",
+    "description": "Gaming phone with Mecha LED lights and dedicated display chip.",
+    "rating": 7.6,
+    "votes": 2977,
+    "tags": [
+      "Gaming",
+      "Performance"
+    ]
+  },
+  {
+    "rank": 78,
+    "name": "Tecno Phantom V Flip",
+    "nameAr": "تكنو فانتوم V فليب",
+    "meta": "Tecno · 2023",
+    "description": "One of the most affordable flip foldables with a circular cover screen.",
+    "rating": 7.6,
+    "votes": 3715,
+    "tags": [
+      "Foldable",
+      "Value"
+    ]
+  },
+  {
+    "rank": 79,
+    "name": "Tecno Camon 30 Premier",
+    "nameAr": "تكنو كامون 30 بريمير",
+    "meta": "Tecno · 2024",
+    "description": "Periscope camera and LTPO AMOLED in Tecno's top Camon model.",
+    "rating": 7.6,
+    "votes": 2613,
+    "tags": [
+      "Camera",
+      "Premium"
+    ]
+  },
+  {
+    "rank": 80,
+    "name": "Realme GT 6",
+    "nameAr": "ريلمي GT 6",
+    "meta": "Realme · 2024",
+    "description": "Snapdragon 8s Gen 3 and an extremely bright 6000-nit display.",
+    "rating": 7.5,
+    "votes": 2458,
+    "tags": [
+      "Performance",
+      "Display"
+    ]
+  },
+  {
+    "rank": 81,
+    "name": "Realme 13 Pro+",
+    "nameAr": "ريلمي 13 برو بلس",
+    "meta": "Realme · 2024",
+    "description": "Sony periscope camera with AI imaging and 80W charging.",
+    "rating": 7.5,
+    "votes": 2339,
+    "tags": [
+      "Mid-range",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 82,
+    "name": "Honor 200",
+    "nameAr": "هونر 200",
+    "meta": "Honor · 2024",
+    "description": "Portrait-focused camera system with 100W fast charging.",
+    "rating": 7.5,
+    "votes": 2758,
+    "tags": [
+      "Mid-range",
+      "Portrait"
+    ]
+  },
+  {
+    "rank": 83,
+    "name": "Honor Magic V3",
+    "nameAr": "هونر ماجيك V3",
+    "meta": "Honor · 2024",
+    "description": "One of the thinnest book-style foldables when closed.",
+    "rating": 7.5,
+    "votes": 2298,
+    "tags": [
+      "Foldable",
+      "Flagship"
+    ]
+  },
+  {
+    "rank": 84,
+    "name": "Huawei Nova 12 SE",
+    "nameAr": "هواوي نوفا 12 SE",
+    "meta": "Huawei · 2024",
+    "description": "108MP camera and 66W charging in a slim mid-range Huawei.",
+    "rating": 7.4,
+    "votes": 1516,
+    "tags": [
+      "Mid-range",
+      "Design"
+    ]
+  },
+  {
+    "rank": 85,
+    "name": "Huawei Pura 70",
+    "nameAr": "هواوي بورا 70",
+    "meta": "Huawei · 2024",
+    "description": "Distinctive triangular camera design with XMAGE imaging.",
+    "rating": 7.4,
+    "votes": 2763,
+    "tags": [
+      "Flagship",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 86,
+    "name": "Xiaomi 14T",
+    "nameAr": "شاومي 14T",
+    "meta": "Xiaomi · 2024",
+    "description": "Leica-co-engineered cameras and Dimensity 8300-Ultra chip.",
+    "rating": 7.4,
+    "votes": 2103,
+    "tags": [
+      "Mid-range",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 87,
+    "name": "Redmi 14C",
+    "nameAr": "ريدمي 14C",
+    "meta": "Xiaomi · 2024",
+    "description": "Large 6.88-inch 120Hz display and 50MP camera on a budget.",
+    "rating": 7.4,
+    "votes": 2743,
+    "tags": [
+      "Budget",
+      "Display"
+    ]
+  },
+  {
+    "rank": 88,
+    "name": "Oppo A60",
+    "nameAr": "أوبو A60",
+    "meta": "Oppo · 2024",
+    "description": "Durable budget phone with damage-proof build and 45W charging.",
+    "rating": 7.3,
+    "votes": 1483,
+    "tags": [
+      "Budget",
+      "Durable"
+    ]
+  },
+  {
+    "rank": 89,
+    "name": "Oppo Reno12 Pro",
+    "nameAr": "أوبو رينو 12 برو",
+    "meta": "Oppo · 2024",
+    "description": "Dual 50MP portrait and selfie cameras with AI editing tools.",
+    "rating": 7.3,
+    "votes": 2328,
+    "tags": [
+      "Mid-range",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 90,
+    "name": "Vivo V40",
+    "nameAr": "فيفو V40",
+    "meta": "Vivo · 2024",
+    "description": "Zeiss-tuned cameras in a slim body with a 5500mAh battery.",
+    "rating": 7.3,
+    "votes": 1979,
+    "tags": [
+      "Camera",
+      "Design"
+    ]
+  },
+  {
+    "rank": 91,
+    "name": "Vivo Y03",
+    "nameAr": "فيفو Y03",
+    "meta": "Vivo · 2024",
+    "description": "Basic Vivo with a 5000mAh battery and IP54 protection.",
+    "rating": 7.2,
+    "votes": 2325,
+    "tags": [
+      "Budget",
+      "Entry-level"
+    ]
+  },
+  {
+    "rank": 92,
+    "name": "iPhone 15 Pro",
+    "nameAr": "آيفون 15 برو",
+    "meta": "Apple · 2023",
+    "description": "Titanium build, Action button and A17 Pro chip in a compact size.",
+    "rating": 7.2,
+    "votes": 2007,
+    "tags": [
+      "Flagship",
+      "Performance"
+    ]
+  },
+  {
+    "rank": 93,
+    "name": "Samsung Galaxy Z Flip5",
+    "nameAr": "سامسونج جالاكسي زد فليب 5",
+    "meta": "Samsung · 2023",
+    "description": "Introduced the large Flex Window cover screen to the Flip line.",
+    "rating": 7.2,
+    "votes": 1675,
+    "tags": [
+      "Foldable",
+      "Design"
+    ]
+  },
+  {
+    "rank": 94,
+    "name": "Samsung Galaxy A54",
+    "nameAr": "سامسونج جالاكسي A54",
+    "meta": "Samsung · 2023",
+    "description": "Popular glass mid-ranger with OIS camera and IP67 rating.",
+    "rating": 7.2,
+    "votes": 1477,
+    "tags": [
+      "Mid-range",
+      "Camera"
+    ]
+  },
+  {
+    "rank": 95,
+    "name": "Samsung Galaxy A34",
+    "nameAr": "سامسونج جالاكسي A34",
+    "meta": "Samsung · 2023",
+    "description": "Affordable 5G Samsung with 120Hz AMOLED and IP67 rating.",
+    "rating": 7.1,
+    "votes": 1072,
+    "tags": [
+      "Mid-range",
+      "5G"
+    ]
+  },
+  {
+    "rank": 96,
+    "name": "Redmi Note 12",
+    "nameAr": "ريدمي نوت 12",
+    "meta": "Xiaomi · 2023",
+    "description": "Budget favorite with 120Hz AMOLED and Snapdragon chip.",
+    "rating": 7.1,
+    "votes": 595,
+    "tags": [
+      "Budget",
+      "Display"
+    ]
+  },
+  {
+    "rank": 97,
+    "name": "Poco X7 Pro",
+    "nameAr": "بوكو X7 برو",
+    "meta": "Xiaomi · 2025",
+    "description": "Dimensity 8400-Ultra and a 6000mAh battery for mid-range gaming.",
+    "rating": 7.1,
+    "votes": 1093,
+    "tags": [
+      "Gaming",
+      "Battery"
+    ]
+  },
+  {
+    "rank": 98,
+    "name": "iPhone 16e",
+    "nameAr": "آيفون 16e",
+    "meta": "Apple · 2025",
+    "description": "Most affordable current iPhone with A18 chip and Apple's C1 modem.",
+    "rating": 7.1,
+    "votes": 1398,
+    "tags": [
+      "Value",
+      "Performance"
+    ]
+  },
+  {
+    "rank": 99,
+    "name": "Infinix Hot 50",
+    "nameAr": "إنفينكس هوت 50",
+    "meta": "Infinix · 2024",
+    "description": "Ultra-slim budget phone with a 120Hz display and IP54 rating.",
+    "rating": 7,
+    "votes": 871,
+    "tags": [
+      "Budget",
+      "Design"
+    ]
+  },
+  {
+    "rank": 100,
+    "name": "Motorola Edge 50 Fusion",
+    "nameAr": "موتورولا إيدج 50 فيوجن",
+    "meta": "Motorola · 2024",
+    "description": "Curved pOLED display and IP68 rating in a stylish mid-ranger.",
+    "rating": 7,
+    "votes": 2053,
+    "tags": [
+      "Mid-range",
+      "Durable"
+    ]
+  }
+]

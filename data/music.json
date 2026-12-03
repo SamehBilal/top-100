@@ -1,0 +1,1302 @@
+[
+  {
+    "rank": 1,
+    "name": "Enta Omri",
+    "nameAr": "إنت عمري",
+    "meta": "Umm Kulthum · 1964",
+    "description": "The legendary first collaboration between Umm Kulthum and Mohamed Abdel Wahab.",
+    "rating": 9.7,
+    "votes": 8356,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 2,
+    "name": "Al Atlal",
+    "nameAr": "الأطلال",
+    "meta": "Umm Kulthum · 1966",
+    "description": "Riad Al Sunbati's setting of Ibrahim Nagi's poem, often called the greatest Arabic song.",
+    "rating": 9.7,
+    "votes": 8493,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 3,
+    "name": "Alf Leila wa Leila",
+    "nameAr": "ألف ليلة وليلة",
+    "meta": "Umm Kulthum · 1969",
+    "description": "Baligh Hamdi's lush romantic epic and a staple of Egyptian evenings.",
+    "rating": 9.6,
+    "votes": 7102,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 4,
+    "name": "Ahwak",
+    "nameAr": "أهواك",
+    "meta": "Abdel Halim Hafez · 1957",
+    "description": "Tender love ballad that cemented Abdel Halim as the 'Dark Nightingale'.",
+    "rating": 9.6,
+    "votes": 7415,
+    "tags": [
+      "Romance",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 5,
+    "name": "Qariat al-Fingan",
+    "nameAr": "قارئة الفنجان",
+    "meta": "Abdel Halim Hafez · 1976",
+    "description": "Nizar Qabbani's poem in Abdel Halim's final masterpiece, composed by Mohamed El Mougy.",
+    "rating": 9.6,
+    "votes": 7928,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 6,
+    "name": "Tamally Maak",
+    "nameAr": "تملي معاك",
+    "meta": "Amr Diab · 2000",
+    "description": "Amr Diab's pan-Arab megahit, one of the best-known Arabic pop songs ever.",
+    "rating": 9.6,
+    "votes": 8038,
+    "tags": [
+      "Pop",
+      "2000s"
+    ]
+  },
+  {
+    "rank": 7,
+    "name": "Inta El Hob",
+    "nameAr": "إنت الحب",
+    "meta": "Umm Kulthum · 1965",
+    "description": "Ahmed Rami lyrics and Abdel Wahab melody in a celebrated romantic piece.",
+    "rating": 9.5,
+    "votes": 6744,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 8,
+    "name": "Shababeek",
+    "nameAr": "شبابيك",
+    "meta": "Mohamed Mounir · 1981",
+    "description": "Title track of Mounir's breakthrough album, a landmark of modern Egyptian song.",
+    "rating": 9.5,
+    "votes": 8944,
+    "tags": [
+      "Nubian Pop",
+      "1980s"
+    ]
+  },
+  {
+    "rank": 9,
+    "name": "Salma Ya Salama",
+    "nameAr": "سالمة يا سلامة",
+    "meta": "Sayed Darwish · 1919",
+    "description": "Sayed Darwish's timeless folk anthem of return and homecoming.",
+    "rating": 9.5,
+    "votes": 8050,
+    "tags": [
+      "Folk",
+      "Heritage"
+    ]
+  },
+  {
+    "rank": 10,
+    "name": "El Gondol",
+    "nameAr": "الجندول",
+    "meta": "Mohamed Abdel Wahab · 1941",
+    "description": "Abdel Wahab's famous poem-song about a Venetian gondola, by Ali Mahmoud Taha.",
+    "rating": 9.5,
+    "votes": 7480,
+    "tags": [
+      "Classic",
+      "Poetry"
+    ]
+  },
+  {
+    "rank": 11,
+    "name": "Nour El Ein",
+    "nameAr": "نور العين",
+    "meta": "Amr Diab · 1996",
+    "description": "Global breakthrough hit that defined 1990s Mediterranean Arabic pop.",
+    "rating": 9.4,
+    "votes": 7061,
+    "tags": [
+      "Pop",
+      "1990s"
+    ]
+  },
+  {
+    "rank": 12,
+    "name": "Sawah",
+    "nameAr": "سواح",
+    "meta": "Abdel Halim Hafez · 1969",
+    "description": "Baligh Hamdi's wandering-lover ballad, among Halim's most beloved songs.",
+    "rating": 9.4,
+    "votes": 8346,
+    "tags": [
+      "Romance",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 13,
+    "name": "Amal Hayati",
+    "nameAr": "أمل حياتي",
+    "meta": "Umm Kulthum · 1965",
+    "description": "Abdel Wahab-composed love song cherished across generations.",
+    "rating": 9.4,
+    "votes": 7932,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 14,
+    "name": "Bilady Bilady",
+    "nameAr": "بلادي بلادي",
+    "meta": "Sayed Darwish · 1923",
+    "description": "Melody by Sayed Darwish that became Egypt's national anthem.",
+    "rating": 9.3,
+    "votes": 6304,
+    "tags": [
+      "Anthem",
+      "Heritage"
+    ]
+  },
+  {
+    "rank": 15,
+    "name": "Gana El Hawa",
+    "nameAr": "جانا الهوى",
+    "meta": "Abdel Halim Hafez · 1969",
+    "description": "Upbeat Baligh Hamdi classic of youthful love.",
+    "rating": 9.3,
+    "votes": 7357,
+    "tags": [
+      "Romance",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 16,
+    "name": "Fakarouny",
+    "nameAr": "فكروني",
+    "meta": "Umm Kulthum · 1966",
+    "description": "Nostalgic Abdel Wahab composition about memories of a lost love.",
+    "rating": 9.3,
+    "votes": 6595,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 17,
+    "name": "Zay El Hawa",
+    "nameAr": "زي الهوى",
+    "meta": "Abdel Halim Hafez · 1970",
+    "description": "Long-form romantic song famed for its live concert performances.",
+    "rating": 9.3,
+    "votes": 7660,
+    "tags": [
+      "Romance",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 18,
+    "name": "Ya Msaharny",
+    "nameAr": "يا مسهرني",
+    "meta": "Umm Kulthum · 1972",
+    "description": "Late-career Umm Kulthum hit composed by Sayed Mekkawy.",
+    "rating": 9.2,
+    "votes": 6265,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 19,
+    "name": "Hadouta Masreya",
+    "nameAr": "حدوتة مصرية",
+    "meta": "Mohamed Mounir · 1982",
+    "description": "Title song of Youssef Chahine's film, an ode to Egyptian identity.",
+    "rating": 9.2,
+    "votes": 7222,
+    "tags": [
+      "Film",
+      "1980s"
+    ]
+  },
+  {
+    "rank": 20,
+    "name": "Ah Ya Leil",
+    "nameAr": "آه يا ليل",
+    "meta": "Sherine · 2002",
+    "description": "The breakout hit that launched Sherine's career.",
+    "rating": 9.2,
+    "votes": 6964,
+    "tags": [
+      "Pop",
+      "2000s"
+    ]
+  },
+  {
+    "rank": 21,
+    "name": "Mawood",
+    "nameAr": "موعود",
+    "meta": "Abdel Halim Hafez · 1971",
+    "description": "Heartbreak epic by Baligh Hamdi and Mohamed Hamza.",
+    "rating": 9.2,
+    "votes": 6118,
+    "tags": [
+      "Romance",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 22,
+    "name": "Seret El Hob",
+    "nameAr": "سيرة الحب",
+    "meta": "Umm Kulthum · 1964",
+    "description": "Baligh Hamdi's first big Umm Kulthum hit with a modern orchestral feel.",
+    "rating": 9.1,
+    "votes": 5743,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 23,
+    "name": "Ya Habibti Ya Masr",
+    "nameAr": "يا حبيبتي يا مصر",
+    "meta": "Shadia · 1970",
+    "description": "Shadia's iconic patriotic song, still sung at every national occasion.",
+    "rating": 9.1,
+    "votes": 7844,
+    "tags": [
+      "Patriotic",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 24,
+    "name": "Zuruni Kol Sana Marra",
+    "nameAr": "زوروني كل سنة مرة",
+    "meta": "Sayed Darwish · 1920",
+    "description": "Gentle Sayed Darwish melody later revived by Fairuz and others.",
+    "rating": 9.1,
+    "votes": 7834,
+    "tags": [
+      "Folk",
+      "Heritage"
+    ]
+  },
+  {
+    "rank": 25,
+    "name": "Baeed Anak",
+    "nameAr": "بعيد عنك",
+    "meta": "Umm Kulthum · 1965",
+    "description": "Baligh Hamdi's song of longing and separation.",
+    "rating": 9,
+    "votes": 5727,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 26,
+    "name": "Mn Gheir Leh",
+    "nameAr": "من غير ليه",
+    "meta": "Mohamed Abdel Wahab · 1989",
+    "description": "Abdel Wahab's last recorded song, a philosophical meditation on life.",
+    "rating": 9,
+    "votes": 6426,
+    "tags": [
+      "Classic",
+      "Late Era"
+    ]
+  },
+  {
+    "rank": 27,
+    "name": "Ramadan Gana",
+    "nameAr": "رمضان جانا",
+    "meta": "Mohamed Abdel Mottaleb · 1943",
+    "description": "The song that announces Ramadan in every Egyptian home each year.",
+    "rating": 9,
+    "votes": 7544,
+    "tags": [
+      "Ramadan",
+      "Heritage"
+    ]
+  },
+  {
+    "rank": 28,
+    "name": "Wala Ala Baloh",
+    "nameAr": "ولا على باله",
+    "meta": "Amr Diab · 2001",
+    "description": "Catchy Amr Diab hit from the early-2000s pop boom.",
+    "rating": 9,
+    "votes": 5695,
+    "tags": [
+      "Pop",
+      "2000s"
+    ]
+  },
+  {
+    "rank": 29,
+    "name": "Ali Sotak",
+    "nameAr": "علّي صوتك",
+    "meta": "Mohamed Mounir · 1997",
+    "description": "Rousing song from Chahine's film 'Destiny' calling to sing out loud.",
+    "rating": 8.9,
+    "votes": 6154,
+    "tags": [
+      "Film",
+      "1990s"
+    ]
+  },
+  {
+    "rank": 30,
+    "name": "Hayart Albi Maak",
+    "nameAr": "حيرت قلبي معاك",
+    "meta": "Umm Kulthum · 1961",
+    "description": "Riad Al Sunbati composition about a confused, devoted heart.",
+    "rating": 8.9,
+    "votes": 6378,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 31,
+    "name": "Fatet Ganbena",
+    "nameAr": "فاتت جنبنا",
+    "meta": "Abdel Halim Hafez · 1974",
+    "description": "Abdel Wahab-composed storytelling song about a passing glance.",
+    "rating": 8.9,
+    "votes": 6573,
+    "tags": [
+      "Romance",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 32,
+    "name": "Rubaiyat al-Khayyam",
+    "nameAr": "رباعيات الخيام",
+    "meta": "Umm Kulthum · 1950",
+    "description": "Ahmed Rami's translation of Omar Khayyam's quatrains set by Al Sunbati.",
+    "rating": 8.9,
+    "votes": 5637,
+    "tags": [
+      "Tarab",
+      "Poetry"
+    ]
+  },
+  {
+    "rank": 33,
+    "name": "Zahma Ya Donia Zahma",
+    "nameAr": "زحمة يا دنيا زحمة",
+    "meta": "Ahmed Adaweya · 1974",
+    "description": "Adaweya's street-pop anthem about Cairo's crowded life.",
+    "rating": 8.8,
+    "votes": 5330,
+    "tags": [
+      "Shaabi",
+      "1970s"
+    ]
+  },
+  {
+    "rank": 34,
+    "name": "Ya El Midan",
+    "nameAr": "يا الميدان",
+    "meta": "Cairokee ft. Aida El Ayouby · 2011",
+    "description": "Anthem of the 2011 revolution reflecting on Tahrir Square.",
+    "rating": 8.8,
+    "votes": 7013,
+    "tags": [
+      "Rock",
+      "Revolution"
+    ]
+  },
+  {
+    "rank": 35,
+    "name": "Walla Zaman Ya Selahy",
+    "nameAr": "والله زمان يا سلاحي",
+    "meta": "Umm Kulthum · 1956",
+    "description": "Patriotic song from the Suez crisis that once served as Egypt's anthem.",
+    "rating": 8.8,
+    "votes": 5784,
+    "tags": [
+      "Patriotic",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 36,
+    "name": "Leily Nahary",
+    "nameAr": "ليلي نهاري",
+    "meta": "Amr Diab · 2004",
+    "description": "Title track of one of Amr Diab's best-selling albums.",
+    "rating": 8.7,
+    "votes": 5266,
+    "tags": [
+      "Pop",
+      "2000s"
+    ]
+  },
+  {
+    "rank": 37,
+    "name": "Ana Albi Dalili",
+    "nameAr": "أنا قلبي دليلي",
+    "meta": "Laila Mourad · 1947",
+    "description": "Mohamed El Qasabgi melody from the golden age of Egyptian musical films.",
+    "rating": 8.7,
+    "votes": 5850,
+    "tags": [
+      "Film",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 38,
+    "name": "Al Qalb Ya'shaq Kol Gamil",
+    "nameAr": "القلب يعشق كل جميل",
+    "meta": "Umm Kulthum · 1971",
+    "description": "Spiritual Bayram al-Tunisi poem set by Riad Al Sunbati.",
+    "rating": 8.7,
+    "votes": 5334,
+    "tags": [
+      "Spiritual",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 39,
+    "name": "Ezay",
+    "nameAr": "إزاي",
+    "meta": "Mohamed Mounir · 2011",
+    "description": "Mounir's song of love and reproach to Egypt, adopted during 2011.",
+    "rating": 8.7,
+    "votes": 4909,
+    "tags": [
+      "Patriotic",
+      "2010s"
+    ]
+  },
+  {
+    "rank": 40,
+    "name": "Ahu Da Elli Sar",
+    "nameAr": "أهو ده اللي صار",
+    "meta": "Sayed Darwish · 1919",
+    "description": "Sayed Darwish's protest song from the 1919 revolution era.",
+    "rating": 8.6,
+    "votes": 6075,
+    "tags": [
+      "Folk",
+      "Heritage"
+    ]
+  },
+  {
+    "rank": 41,
+    "name": "Ala Hesb Wedad",
+    "nameAr": "على حسب وداد",
+    "meta": "Abdel Halim Hafez · 1958",
+    "description": "Baligh Hamdi's folk-flavored hit for Abdel Halim.",
+    "rating": 8.6,
+    "votes": 5169,
+    "tags": [
+      "Romance",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 42,
+    "name": "Mashaer",
+    "nameAr": "مشاعر",
+    "meta": "Sherine · 2015",
+    "description": "Emotional theme of the series 'Tareeqi' and a modern Sherine classic.",
+    "rating": 8.6,
+    "votes": 5097,
+    "tags": [
+      "Drama OST",
+      "2010s"
+    ]
+  },
+  {
+    "rank": 43,
+    "name": "Lessa Faker",
+    "nameAr": "لسه فاكر",
+    "meta": "Umm Kulthum · 1960",
+    "description": "Riad Al Sunbati composition about lingering memories.",
+    "rating": 8.6,
+    "votes": 4512,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 44,
+    "name": "Adawiya",
+    "nameAr": "عدوية",
+    "meta": "Mohamed Rushdi · 1960s",
+    "description": "Mohamed Rushdi's signature folk song with Baligh Hamdi's melody.",
+    "rating": 8.5,
+    "votes": 6043,
+    "tags": [
+      "Folk",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 45,
+    "name": "Sura",
+    "nameAr": "صورة",
+    "meta": "Abdel Halim Hafez · 1966",
+    "description": "Patriotic group-photo anthem by Salah Jahin and Kamal El Tawil.",
+    "rating": 8.5,
+    "votes": 4683,
+    "tags": [
+      "Patriotic",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 46,
+    "name": "Dorak Gai",
+    "nameAr": "دورك جاي",
+    "meta": "Wegz · 2020",
+    "description": "Wegz's breakout trap hit that put Egyptian rap in the mainstream.",
+    "rating": 8.5,
+    "votes": 5797,
+    "tags": [
+      "Rap",
+      "2020s"
+    ]
+  },
+  {
+    "rank": 47,
+    "name": "Amarain",
+    "nameAr": "قمرين",
+    "meta": "Amr Diab · 1999",
+    "description": "Title song of Amr Diab's 1999 album, a late-90s favorite.",
+    "rating": 8.4,
+    "votes": 4968,
+    "tags": [
+      "Pop",
+      "1990s"
+    ]
+  },
+  {
+    "rank": 48,
+    "name": "Masr Yamma Ya Bahiya",
+    "nameAr": "مصر يا امه يا بهية",
+    "meta": "Sheikh Imam · 1970s",
+    "description": "Sheikh Imam and Ahmed Fouad Negm's iconic song of Egypt.",
+    "rating": 8.4,
+    "votes": 4479,
+    "tags": [
+      "Protest",
+      "1970s"
+    ]
+  },
+  {
+    "rank": 49,
+    "name": "Leilet Hob",
+    "nameAr": "ليلة حب",
+    "meta": "Umm Kulthum · 1973",
+    "description": "One of Umm Kulthum's final songs, composed by Mohamed Abdel Wahab.",
+    "rating": 8.4,
+    "votes": 5055,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 50,
+    "name": "Hob Eih",
+    "nameAr": "حب إيه",
+    "meta": "Umm Kulthum · 1960",
+    "description": "Baligh Hamdi's first song for Umm Kulthum, a reproachful love song.",
+    "rating": 8.4,
+    "votes": 4632,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 51,
+    "name": "El Ard Btetkalem Araby",
+    "nameAr": "الأرض بتتكلم عربي",
+    "meta": "Sayed Mekkawy · 1970s",
+    "description": "Sayed Mekkawy's patriotic song on Fouad Haddad's lyrics.",
+    "rating": 8.3,
+    "votes": 5168,
+    "tags": [
+      "Patriotic",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 52,
+    "name": "Ya Rayhin El Ghouriya",
+    "nameAr": "يا رايحين الغورية",
+    "meta": "Mohamed Qandil · 1950s",
+    "description": "Mohamed Qandil's cheerful folk song about old Cairo's Ghouriya.",
+    "rating": 8.3,
+    "votes": 4911,
+    "tags": [
+      "Folk",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 53,
+    "name": "Wayah",
+    "nameAr": "وياه",
+    "meta": "Amr Diab · 2009",
+    "description": "Popular title track of Amr Diab's 2009 album.",
+    "rating": 8.3,
+    "votes": 3984,
+    "tags": [
+      "Pop",
+      "2000s"
+    ]
+  },
+  {
+    "rank": 54,
+    "name": "Ana Fi Entezarak",
+    "nameAr": "أنا في انتظارك",
+    "meta": "Umm Kulthum · 1943",
+    "description": "Zakaria Ahmed composition on Bayram al-Tunisi's lyrics of waiting.",
+    "rating": 8.3,
+    "votes": 4062,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 55,
+    "name": "Ay Dam'et Hozn La",
+    "nameAr": "أي دمعة حزن لا",
+    "meta": "Abdel Halim Hafez · 1974",
+    "description": "Baligh Hamdi song rejecting sorrow, from Halim's later years.",
+    "rating": 8.2,
+    "votes": 4357,
+    "tags": [
+      "Romance",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 56,
+    "name": "Cleopatra",
+    "nameAr": "كليوباترا",
+    "meta": "Mohamed Abdel Wahab · 1940s",
+    "description": "Abdel Wahab's romantic poem-song by Ali Mahmoud Taha.",
+    "rating": 8.2,
+    "votes": 3721,
+    "tags": [
+      "Classic",
+      "Poetry"
+    ]
+  },
+  {
+    "rank": 57,
+    "name": "Ahla Haga Fiki",
+    "nameAr": "أحلى حاجة فيكي",
+    "meta": "Mohamed Hamaki · 2006",
+    "description": "Hamaki's early hit that made him a pop star.",
+    "rating": 8.2,
+    "votes": 3593,
+    "tags": [
+      "Pop",
+      "2000s"
+    ]
+  },
+  {
+    "rank": 58,
+    "name": "Leh Bydary Keda",
+    "nameAr": "ليه بيداري كده",
+    "meta": "Ruby · 2003",
+    "description": "Ruby's provocative hit that dominated early-2000s video clips.",
+    "rating": 8.1,
+    "votes": 4084,
+    "tags": [
+      "Pop",
+      "2000s"
+    ]
+  },
+  {
+    "rank": 59,
+    "name": "Mashrabtesh Men Nelha",
+    "nameAr": "ماشربتش من نيلها",
+    "meta": "Sherine · 2006",
+    "description": "Sherine's beloved patriotic song about drinking from the Nile.",
+    "rating": 8.1,
+    "votes": 4413,
+    "tags": [
+      "Patriotic",
+      "2000s"
+    ]
+  },
+  {
+    "rank": 60,
+    "name": "Bahlam Beek",
+    "nameAr": "بحلم بيك",
+    "meta": "Abdel Halim Hafez · 1957",
+    "description": "Dreamy love song from the film 'Banat El Yom'.",
+    "rating": 8.1,
+    "votes": 4285,
+    "tags": [
+      "Film",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 61,
+    "name": "Bent El Geran",
+    "nameAr": "بنت الجيران",
+    "meta": "Hassan Shakosh & Omar Kamal · 2019",
+    "description": "Mahraganat hit that became one of YouTube's most viewed Arabic songs.",
+    "rating": 8.1,
+    "votes": 4651,
+    "tags": [
+      "Mahraganat",
+      "2010s"
+    ]
+  },
+  {
+    "rank": 62,
+    "name": "El Rabie",
+    "nameAr": "الربيع",
+    "meta": "Farid al-Atrash · 1949",
+    "description": "Farid al-Atrash's famous springtime operetta-style song.",
+    "rating": 8,
+    "votes": 3678,
+    "tags": [
+      "Classic",
+      "Film"
+    ]
+  },
+  {
+    "rank": 63,
+    "name": "Ghanili Shwaya",
+    "nameAr": "غني لي شوي شوي",
+    "meta": "Umm Kulthum · 1945",
+    "description": "Light, playful Zakaria Ahmed song from the film 'Sallama'.",
+    "rating": 8,
+    "votes": 3766,
+    "tags": [
+      "Film",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 64,
+    "name": "Telk Qadeya",
+    "nameAr": "تلك قضية",
+    "meta": "Cairokee · 2015",
+    "description": "Cairokee's reflective rock anthem on identity and causes.",
+    "rating": 8,
+    "votes": 3772,
+    "tags": [
+      "Rock",
+      "2010s"
+    ]
+  },
+  {
+    "rank": 65,
+    "name": "Mayal",
+    "nameAr": "ميال",
+    "meta": "Amr Diab · 1988",
+    "description": "Early Amr Diab hit that launched his decades-long stardom.",
+    "rating": 8,
+    "votes": 3624,
+    "tags": [
+      "Pop",
+      "1980s"
+    ]
+  },
+  {
+    "rank": 66,
+    "name": "Kamanana",
+    "nameAr": "كمننا",
+    "meta": "Mohamed Fouad · 1997",
+    "description": "Hit song from the film 'Ismailia Rayeh Gay'.",
+    "rating": 7.9,
+    "votes": 4073,
+    "tags": [
+      "Pop",
+      "Film"
+    ]
+  },
+  {
+    "rank": 67,
+    "name": "Ya Msafer Wahdak",
+    "nameAr": "يا مسافر وحدك",
+    "meta": "Mohamed Abdel Wahab · 1940s",
+    "description": "Abdel Wahab's wistful farewell to a lone traveler.",
+    "rating": 7.9,
+    "votes": 3496,
+    "tags": [
+      "Classic",
+      "Romance"
+    ]
+  },
+  {
+    "rank": 68,
+    "name": "Allah Alek Ya Sidi",
+    "nameAr": "الله عليك يا سيدي",
+    "meta": "Ehab Tawfik · 1990s",
+    "description": "Ehab Tawfik's energetic hit of the 1990s.",
+    "rating": 7.9,
+    "votes": 3410,
+    "tags": [
+      "Pop",
+      "1990s"
+    ]
+  },
+  {
+    "rank": 69,
+    "name": "Hagartak",
+    "nameAr": "هجرتك",
+    "meta": "Umm Kulthum · 1959",
+    "description": "Riad Al Sunbati song of separation and pride.",
+    "rating": 7.8,
+    "votes": 3123,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 70,
+    "name": "Daret El Ayam",
+    "nameAr": "دارت الأيام",
+    "meta": "Umm Kulthum · 1970",
+    "description": "Abdel Wahab melody about time turning and lovers parting.",
+    "rating": 7.8,
+    "votes": 3024,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 71,
+    "name": "El Leila",
+    "nameAr": "الليلة",
+    "meta": "Amr Diab · 2013",
+    "description": "Upbeat Amr Diab summer hit of the 2010s.",
+    "rating": 7.8,
+    "votes": 3551,
+    "tags": [
+      "Pop",
+      "2010s"
+    ]
+  },
+  {
+    "rank": 72,
+    "name": "Ahlef Besamaha",
+    "nameAr": "أحلف بسماها",
+    "meta": "Abdel Halim Hafez · 1967",
+    "description": "Abdel Halim's defiant patriotic oath after the 1967 war.",
+    "rating": 7.8,
+    "votes": 2771,
+    "tags": [
+      "Patriotic",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 73,
+    "name": "El Helwa Di Amet",
+    "nameAr": "الحلوة دي قامت",
+    "meta": "Sayed Darwish · 1919",
+    "description": "Sayed Darwish's morning song celebrating working people.",
+    "rating": 7.7,
+    "votes": 2863,
+    "tags": [
+      "Folk",
+      "Heritage"
+    ]
+  },
+  {
+    "rank": 74,
+    "name": "Number One",
+    "nameAr": "نمبر وان",
+    "meta": "Mohamed Ramadan · 2018",
+    "description": "Mohamed Ramadan's swaggering hit with hundreds of millions of views.",
+    "rating": 7.7,
+    "votes": 3339,
+    "tags": [
+      "Shaabi Pop",
+      "2010s"
+    ]
+  },
+  {
+    "rank": 75,
+    "name": "Al Sah Al Dah Ambo",
+    "nameAr": "السح الدح امبو",
+    "meta": "Ahmed Adaweya · 1970s",
+    "description": "Adaweya's playful shaabi classic, a symbol of 1970s street music.",
+    "rating": 7.7,
+    "votes": 3356,
+    "tags": [
+      "Shaabi",
+      "1970s"
+    ]
+  },
+  {
+    "rank": 76,
+    "name": "3 Daqat",
+    "nameAr": "تلات دقات",
+    "meta": "Abu ft. Yousra · 2017",
+    "description": "Massive viral hit pairing Abu with screen icon Yousra.",
+    "rating": 7.7,
+    "votes": 3388,
+    "tags": [
+      "Pop",
+      "2010s"
+    ]
+  },
+  {
+    "rank": 77,
+    "name": "Ghaba",
+    "nameAr": "غابة",
+    "meta": "Marwan Pablo · 2019",
+    "description": "Gritty track from Alexandria's leading rap voice.",
+    "rating": 7.6,
+    "votes": 3261,
+    "tags": [
+      "Rap",
+      "2010s"
+    ]
+  },
+  {
+    "rank": 78,
+    "name": "El Bakht",
+    "nameAr": "البخت",
+    "meta": "Wegz · 2022",
+    "description": "Wegz's romantic rap hit and one of 2022's most-streamed Egyptian songs.",
+    "rating": 7.6,
+    "votes": 3111,
+    "tags": [
+      "Rap",
+      "2020s"
+    ]
+  },
+  {
+    "rank": 79,
+    "name": "Sidi Wesalak",
+    "nameAr": "سيدي وصالك",
+    "meta": "Angham · 1990s",
+    "description": "Classic-styled Angham song showcasing her vocal range.",
+    "rating": 7.6,
+    "votes": 2919,
+    "tags": [
+      "Pop",
+      "1990s"
+    ]
+  },
+  {
+    "rank": 80,
+    "name": "Wahawy Ya Wahawy",
+    "nameAr": "وحوي يا وحوي",
+    "meta": "Ahmed Abdel Kader · 1930s",
+    "description": "Traditional Ramadan lantern song heard every year in Egypt.",
+    "rating": 7.5,
+    "votes": 2739,
+    "tags": [
+      "Ramadan",
+      "Heritage"
+    ]
+  },
+  {
+    "rank": 81,
+    "name": "Howa Saheh El Hawa Ghallab",
+    "nameAr": "هو صحيح الهوى غلاب",
+    "meta": "Umm Kulthum · 1960",
+    "description": "Bayram al-Tunisi lyrics and Zakaria Ahmed's last melody for Umm Kulthum.",
+    "rating": 7.5,
+    "votes": 2585,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 82,
+    "name": "El Nahr El Khaled",
+    "nameAr": "النهر الخالد",
+    "meta": "Mohamed Abdel Wahab · 1954",
+    "description": "Abdel Wahab's ode to the eternal Nile by Mahmoud Hassan Ismail.",
+    "rating": 7.5,
+    "votes": 2041,
+    "tags": [
+      "Classic",
+      "Poetry"
+    ]
+  },
+  {
+    "rank": 83,
+    "name": "Kitab Hayati Ya Ein",
+    "nameAr": "كتاب حياتي يا عين",
+    "meta": "Hassan El Asmar · 1980s",
+    "description": "Hassan El Asmar's mournful shaabi signature song.",
+    "rating": 7.5,
+    "votes": 2238,
+    "tags": [
+      "Shaabi",
+      "1980s"
+    ]
+  },
+  {
+    "rank": 84,
+    "name": "James Dean",
+    "nameAr": "جيمس دين",
+    "meta": "Cairokee · 2019",
+    "description": "Title track of Cairokee's 2019 album.",
+    "rating": 7.4,
+    "votes": 2197,
+    "tags": [
+      "Rock",
+      "2010s"
+    ]
+  },
+  {
+    "rank": 85,
+    "name": "Nari Narin",
+    "nameAr": "ناري نارين",
+    "meta": "Hisham Abbas · 1998",
+    "description": "Hisham Abbas's late-90s hit blending Arabic and Indian flavors.",
+    "rating": 7.4,
+    "votes": 2013,
+    "tags": [
+      "Pop",
+      "1990s"
+    ]
+  },
+  {
+    "rank": 86,
+    "name": "Ya Wabour Oolly",
+    "nameAr": "يا وابور قولي",
+    "meta": "Mohamed Abdel Wahab · 1930s",
+    "description": "Early Abdel Wahab film song about a train journey.",
+    "rating": 7.4,
+    "votes": 2086,
+    "tags": [
+      "Film",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 87,
+    "name": "Raq El Habib",
+    "nameAr": "رق الحبيب",
+    "meta": "Umm Kulthum · 1944",
+    "description": "Mohamed El Qasabgi's virtuosic composition for Umm Kulthum.",
+    "rating": 7.4,
+    "votes": 2236,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 88,
+    "name": "Al Hob Kollo",
+    "nameAr": "الحب كله",
+    "meta": "Umm Kulthum · 1971",
+    "description": "Baligh Hamdi love song on Ahmed Shafik Kamel's lyrics.",
+    "rating": 7.3,
+    "votes": 2195,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 89,
+    "name": "Eish Besho'ak",
+    "nameAr": "عيش بشوقك",
+    "meta": "Tamer Hosny · 2010s",
+    "description": "Tamer Hosny's uplifting song about living with passion.",
+    "rating": 7.3,
+    "votes": 1787,
+    "tags": [
+      "Pop",
+      "2010s"
+    ]
+  },
+  {
+    "rank": 90,
+    "name": "Aqbal Al Layl",
+    "nameAr": "أقبل الليل",
+    "meta": "Umm Kulthum · 1969",
+    "description": "Riad Al Sunbati setting of Ahmed Rami's nocturnal poem.",
+    "rating": 7.3,
+    "votes": 2184,
+    "tags": [
+      "Tarab",
+      "Poetry"
+    ]
+  },
+  {
+    "rank": 91,
+    "name": "Kol Da Kan Leh",
+    "nameAr": "كل ده كان ليه",
+    "meta": "Mohamed Abdel Wahab · 1950s",
+    "description": "Abdel Wahab's melancholic question to a departed love.",
+    "rating": 7.2,
+    "votes": 1485,
+    "tags": [
+      "Classic",
+      "Romance"
+    ]
+  },
+  {
+    "rank": 92,
+    "name": "Bent El Sultan",
+    "nameAr": "بنت السلطان",
+    "meta": "Ahmed Adaweya · 1970s",
+    "description": "Adaweya's celebrated shaabi love song.",
+    "rating": 7.2,
+    "votes": 1644,
+    "tags": [
+      "Shaabi",
+      "1970s"
+    ]
+  },
+  {
+    "rank": 93,
+    "name": "Ya Zalemni",
+    "nameAr": "يا ظالمني",
+    "meta": "Umm Kulthum · 1954",
+    "description": "Riad Al Sunbati song famous for its long live improvisations.",
+    "rating": 7.2,
+    "votes": 1709,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 94,
+    "name": "Ansak",
+    "nameAr": "أنساك",
+    "meta": "Umm Kulthum · 1961",
+    "description": "Baligh Hamdi song vowing never to forget.",
+    "rating": 7.2,
+    "votes": 1551,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 95,
+    "name": "Taht El Shagar Ya Wahiba",
+    "nameAr": "تحت الشجر يا وهيبة",
+    "meta": "Mohamed Rushdi · 1960s",
+    "description": "Rural folk classic by Abdel Rahman El Abnoudi and Mohamed Rushdi.",
+    "rating": 7.1,
+    "votes": 1289,
+    "tags": [
+      "Folk",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 96,
+    "name": "Ana Hawet We Ent Haweit",
+    "nameAr": "أنا هويت وانتهيت",
+    "meta": "Sayed Darwish · 1920s",
+    "description": "Sayed Darwish's refined dawr of love and surrender.",
+    "rating": 7.1,
+    "votes": 1691,
+    "tags": [
+      "Tarab",
+      "Heritage"
+    ]
+  },
+  {
+    "rank": 97,
+    "name": "Allem Alby",
+    "nameAr": "علم قلبي",
+    "meta": "Amr Diab · 2003",
+    "description": "Title song of Amr Diab's 2003 album.",
+    "rating": 7.1,
+    "votes": 1344,
+    "tags": [
+      "Pop",
+      "2000s"
+    ]
+  },
+  {
+    "rank": 98,
+    "name": "Fat El Mead",
+    "nameAr": "فات الميعاد",
+    "meta": "Umm Kulthum · 1967",
+    "description": "Baligh Hamdi song of a love whose time has passed.",
+    "rating": 7.1,
+    "votes": 1465,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 99,
+    "name": "Hasibak Lel Zaman",
+    "nameAr": "حسيبك للزمن",
+    "meta": "Umm Kulthum · 1962",
+    "description": "Baligh Hamdi song leaving a faithless lover to time.",
+    "rating": 7,
+    "votes": 1350,
+    "tags": [
+      "Tarab",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 100,
+    "name": "Aghadan Alqak",
+    "nameAr": "أغدا ألقاك",
+    "meta": "Umm Kulthum · 1971",
+    "description": "Sudanese poet Al-Hadi Adam's poem set by Abdel Wahab.",
+    "rating": 7,
+    "votes": 1257,
+    "tags": [
+      "Tarab",
+      "Poetry"
+    ]
+  }
+]

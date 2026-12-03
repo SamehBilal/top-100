@@ -1,0 +1,62 @@
+# Top 100 Egypt
+
+The best 100 in Egypt across 10 categories: movies, series, music, books, places, restaurants, cafés, drinks, mobiles and apps.
+
+This version replaces the original 2017 Laravel app with a static site built from plain HTML, CSS and JavaScript. It has no build step and no backend. It works as an installable, offline-capable Progressive Web App.
+
+## Features
+
+- **10 categories × 100 picks**. Each category shows the top 3, then #4–10, then #11–100.
+- **Search everything** across all 1,000 picks and the category names, in English and Arabic. Press `/` or `Ctrl+K`. The empty search shows your recently viewed picks.
+- **Filter, sort and tag chips** on every category.
+- **Rate 1–10 and save to My list.** Both are stored in `localStorage`, so no account is needed. Your rating counts toward the community score you see.
+- **Find it** links on every pick: Google Maps for places, restaurants and cafés; YouTube, Spotify and Anghami for songs; trailers and IMDb for films and series; Goodreads for books; specs for phones; store links for apps.
+- **Back up / restore** My list as a JSON file to move it to another device.
+- **Item sheet** with prev/next navigation (the ← → keys also work) and sharing through the Web Share API or the clipboard.
+- **PWA**: a richer install dialog with screenshots (`assets/screenshots/`), works offline, shows an "update available" toast, and has home-screen shortcuts.
+- **Responsive**: a top nav on desktop and a bottom tab bar plus bottom-sheet dialogs on phones.
+- **Light and dark themes**: follows the system setting, with a manual toggle.
+
+## Run locally
+
+Service workers need `http://`, not `file://`. The repo includes a tiny server with no dependencies:
+
+```bash
+node scripts/serve.mjs 8080
+```
+
+Then open http://localhost:8080.
+
+## Deploy
+
+Upload the folder to any static host, such as GitHub Pages, Netlify or Cloudflare Pages. All paths are relative and routing uses the URL hash (`#/c/movies/12`), so it also works from a sub-path like `username.github.io/top-100/`.
+
+## Project structure
+
+```
+index.html              App shell
+css/styles.css          All styles (design tokens at the top)
+js/app.js               Router, views, search, ratings, PWA glue
+js/categories.js        The 10 categories (name, colour, tagline)
+js/icons.js             Inline SVG icons
+data/<category>.json    100 items per category
+assets/art/             Category illustrations (from the original artwork)
+assets/icons/           Logo + PWA icons
+assets/video/           "How it works" video
+sw.js                   Service worker (offline cache)
+manifest.webmanifest    PWA manifest
+scripts/serve.mjs       Local dev server
+```
+
+## Editing the lists
+
+Each `data/<category>.json` file is an array of objects:
+
+```json
+{ "rank": 1, "name": "Cairo Station", "nameAr": "باب الحديد", "meta": "1958 · Youssef Chahine",
+  "description": "One-line summary.", "rating": 9.6, "votes": 4821, "tags": ["Drama", "Classic"] }
+```
+
+Keep `rank` running from 1 to 100 in order. Saved items and ratings are keyed by category + name, so they survive re-ranking.
+
+**After changing any file, bump `VERSION` in `sw.js`.** Returning visitors then get the new precache and see the "new version available" prompt.

@@ -1,0 +1,1302 @@
+[
+  {
+    "rank": 1,
+    "name": "Egyptian Tea (Shai)",
+    "nameAr": "شاي",
+    "meta": "Traditional · Hot",
+    "description": "Strong black tea with plenty of sugar, Egypt's national drink served everywhere from homes to ahwas.",
+    "rating": 9.7,
+    "votes": 8895,
+    "tags": [
+      "Traditional",
+      "Hot"
+    ]
+  },
+  {
+    "rank": 2,
+    "name": "Turkish Coffee",
+    "nameAr": "قهوة تركي",
+    "meta": "Traditional · Hot",
+    "description": "Finely ground coffee boiled in a kanaka, ordered sada, mazbout or ziyada depending on sugar.",
+    "rating": 9.7,
+    "votes": 9000,
+    "tags": [
+      "Traditional",
+      "Coffee"
+    ]
+  },
+  {
+    "rank": 3,
+    "name": "Sugarcane Juice (Asab)",
+    "nameAr": "عصير قصب",
+    "meta": "Juice · Cold",
+    "description": "Freshly pressed sugarcane juice sold at street juice shops for a few pounds a glass.",
+    "rating": 9.6,
+    "votes": 9000,
+    "tags": [
+      "Traditional",
+      "Juice"
+    ]
+  },
+  {
+    "rank": 4,
+    "name": "Karkadeh (Hibiscus)",
+    "nameAr": "كركديه",
+    "meta": "Traditional · Hot/Cold",
+    "description": "Deep-red hibiscus infusion drunk iced in summer and hot in winter, especially popular from Aswan.",
+    "rating": 9.6,
+    "votes": 8813,
+    "tags": [
+      "Traditional",
+      "Herbal"
+    ]
+  },
+  {
+    "rank": 5,
+    "name": "Shai Koshary",
+    "nameAr": "شاي كشري",
+    "meta": "Traditional · Hot",
+    "description": "Loose-leaf tea steeped by pouring boiling water over the leaves, a beloved Egyptian way to brew.",
+    "rating": 9.6,
+    "votes": 8923,
+    "tags": [
+      "Traditional",
+      "Tea"
+    ]
+  },
+  {
+    "rank": 6,
+    "name": "Mango Juice",
+    "nameAr": "عصير مانجو",
+    "meta": "Juice · Cold",
+    "description": "Thick fresh mango juice, a summer favorite made from Egyptian mangoes like Ewais and Zebdia.",
+    "rating": 9.6,
+    "votes": 8330,
+    "tags": [
+      "Juice",
+      "Summer"
+    ]
+  },
+  {
+    "rank": 7,
+    "name": "Tea with Milk (Shai bel Laban)",
+    "nameAr": "شاي بلبن",
+    "meta": "Traditional · Hot",
+    "description": "Tea brewed with hot milk, a classic Egyptian breakfast drink.",
+    "rating": 9.5,
+    "votes": 8604,
+    "tags": [
+      "Traditional",
+      "Breakfast"
+    ]
+  },
+  {
+    "rank": 8,
+    "name": "Pepsi",
+    "nameAr": "بيبسي",
+    "meta": "Soda · Cold",
+    "description": "The best-selling cola in Egypt, a fixture at every kiosk, koshary shop and family table.",
+    "rating": 9.5,
+    "votes": 7669,
+    "tags": [
+      "Soda",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 9,
+    "name": "Sahlab",
+    "nameAr": "سحلب",
+    "meta": "Traditional · Hot",
+    "description": "Creamy hot milk drink thickened with orchid-root flour and topped with nuts, raisins and coconut.",
+    "rating": 9.5,
+    "votes": 8147,
+    "tags": [
+      "Traditional",
+      "Winter"
+    ]
+  },
+  {
+    "rank": 10,
+    "name": "Tamr Hindi",
+    "nameAr": "تمر هندي",
+    "meta": "Traditional · Cold",
+    "description": "Sweet-sour tamarind drink sold by street vendors and served at every Ramadan iftar.",
+    "rating": 9.5,
+    "votes": 8166,
+    "tags": [
+      "Traditional",
+      "Ramadan"
+    ]
+  },
+  {
+    "rank": 11,
+    "name": "Coca-Cola",
+    "nameAr": "كوكاكولا",
+    "meta": "Soda · Cold",
+    "description": "Global cola produced locally and sold across Egypt alongside its rival Pepsi.",
+    "rating": 9.4,
+    "votes": 8627,
+    "tags": [
+      "Soda",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 12,
+    "name": "Sobia",
+    "nameAr": "سوبيا",
+    "meta": "Traditional · Cold",
+    "description": "Milky coconut-and-rice drink, a sweet Ramadan staple sold in bags by juice shops.",
+    "rating": 9.4,
+    "votes": 7844,
+    "tags": [
+      "Traditional",
+      "Ramadan"
+    ]
+  },
+  {
+    "rank": 13,
+    "name": "Lemon Mint Juice",
+    "nameAr": "ليمون نعناع",
+    "meta": "Juice · Cold",
+    "description": "Fresh lemon blended with mint and ice, the most refreshing order at any café or juice bar.",
+    "rating": 9.4,
+    "votes": 8225,
+    "tags": [
+      "Juice",
+      "Refreshing"
+    ]
+  },
+  {
+    "rank": 14,
+    "name": "Kharoub (Carob)",
+    "nameAr": "خروب",
+    "meta": "Traditional · Cold",
+    "description": "Dark, sweet carob drink with a malty taste, a Ramadan iftar favorite.",
+    "rating": 9.3,
+    "votes": 7917,
+    "tags": [
+      "Traditional",
+      "Ramadan"
+    ]
+  },
+  {
+    "rank": 15,
+    "name": "Guava Juice",
+    "nameAr": "عصير جوافة",
+    "meta": "Juice · Cold",
+    "description": "Fragrant guava juice, often blended with milk, made from Egypt's abundant guava harvest.",
+    "rating": 9.3,
+    "votes": 7839,
+    "tags": [
+      "Juice",
+      "Fruit"
+    ]
+  },
+  {
+    "rank": 16,
+    "name": "Strawberry Juice",
+    "nameAr": "عصير فراولة",
+    "meta": "Juice · Cold",
+    "description": "Fresh strawberry juice, frequently blended with milk, made from Egypt's large strawberry crop.",
+    "rating": 9.3,
+    "votes": 7266,
+    "tags": [
+      "Juice",
+      "Fruit"
+    ]
+  },
+  {
+    "rank": 17,
+    "name": "Fruit Cocktail with Cream",
+    "nameAr": "كوكتيل بالقشطة",
+    "meta": "Juice · Cold",
+    "description": "Layered fruit-juice cocktail topped with ashta cream and fruit, a juice-shop signature.",
+    "rating": 9.3,
+    "votes": 7465,
+    "tags": [
+      "Juice",
+      "Dessert"
+    ]
+  },
+  {
+    "rank": 18,
+    "name": "Qamar El Din",
+    "nameAr": "قمر الدين",
+    "meta": "Traditional · Cold",
+    "description": "Thick apricot-paste drink synonymous with Ramadan in Egypt.",
+    "rating": 9.2,
+    "votes": 6953,
+    "tags": [
+      "Traditional",
+      "Ramadan"
+    ]
+  },
+  {
+    "rank": 19,
+    "name": "Orange Juice",
+    "nameAr": "عصير برتقال",
+    "meta": "Juice · Cold",
+    "description": "Freshly squeezed orange juice from Egyptian citrus, a winter juice-shop favorite.",
+    "rating": 9.2,
+    "votes": 7217,
+    "tags": [
+      "Juice",
+      "Fruit"
+    ]
+  },
+  {
+    "rank": 20,
+    "name": "Mint Tea (Shai bel Ne'na')",
+    "nameAr": "شاي بالنعناع",
+    "meta": "Traditional · Hot",
+    "description": "Black tea brewed with fresh mint leaves, served after meals across Egypt.",
+    "rating": 9.2,
+    "votes": 6974,
+    "tags": [
+      "Traditional",
+      "Tea"
+    ]
+  },
+  {
+    "rank": 21,
+    "name": "Nescafé (Instant Coffee)",
+    "nameAr": "نسكافيه",
+    "meta": "Coffee · Hot",
+    "description": "Instant coffee so popular in Egypt that \"Nescafé\" is used as a generic word for coffee with milk.",
+    "rating": 9.2,
+    "votes": 7133,
+    "tags": [
+      "Coffee",
+      "Instant"
+    ]
+  },
+  {
+    "rank": 22,
+    "name": "Yansoon (Anise)",
+    "nameAr": "ينسون",
+    "meta": "Herbal · Hot",
+    "description": "Soothing aniseed infusion served at ahwas and given at home for colds and digestion.",
+    "rating": 9.1,
+    "votes": 7312,
+    "tags": [
+      "Herbal",
+      "Traditional"
+    ]
+  },
+  {
+    "rank": 23,
+    "name": "Cappuccino",
+    "nameAr": "كابتشينو",
+    "meta": "Coffee · Hot",
+    "description": "Espresso with steamed milk and foam, a café staple across Egyptian coffee chains.",
+    "rating": 9.1,
+    "votes": 7382,
+    "tags": [
+      "Coffee",
+      "Café"
+    ]
+  },
+  {
+    "rank": 24,
+    "name": "Watermelon Juice",
+    "nameAr": "عصير بطيخ",
+    "meta": "Juice · Cold",
+    "description": "Light, chilled watermelon juice made in peak Egyptian summer.",
+    "rating": 9.1,
+    "votes": 7261,
+    "tags": [
+      "Juice",
+      "Summer"
+    ]
+  },
+  {
+    "rank": 25,
+    "name": "Fayrouz",
+    "nameAr": "فيروز",
+    "meta": "Soda · Cold",
+    "description": "Egyptian malt-based fruit soda brand from Al Ahram Beverages, sold in pineapple, apple and peach.",
+    "rating": 9,
+    "votes": 6789,
+    "tags": [
+      "Soda",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 26,
+    "name": "Erk Sous (Licorice)",
+    "nameAr": "عرقسوس",
+    "meta": "Traditional · Cold",
+    "description": "Bittersweet licorice-root drink poured by street vendors carrying brass jugs, popular in Ramadan.",
+    "rating": 9,
+    "votes": 6152,
+    "tags": [
+      "Traditional",
+      "Street"
+    ]
+  },
+  {
+    "rank": 27,
+    "name": "Hot Chocolate",
+    "nameAr": "هوت شوكليت",
+    "meta": "Café Drink · Hot",
+    "description": "Rich hot chocolate, a winter favorite at cafés across Egypt.",
+    "rating": 9,
+    "votes": 7166,
+    "tags": [
+      "Café",
+      "Winter"
+    ]
+  },
+  {
+    "rank": 28,
+    "name": "Iced Coffee",
+    "nameAr": "آيس كوفي",
+    "meta": "Coffee · Cold",
+    "description": "Chilled coffee with milk and ice, a summer bestseller in Egyptian cafés.",
+    "rating": 9,
+    "votes": 6041,
+    "tags": [
+      "Coffee",
+      "Summer"
+    ]
+  },
+  {
+    "rank": 29,
+    "name": "Helba (Fenugreek)",
+    "nameAr": "حلبة",
+    "meta": "Herbal · Hot",
+    "description": "Warm fenugreek drink, sometimes with milk, a traditional Egyptian winter remedy.",
+    "rating": 8.9,
+    "votes": 6715,
+    "tags": [
+      "Herbal",
+      "Traditional"
+    ]
+  },
+  {
+    "rank": 30,
+    "name": "Banana with Milk",
+    "nameAr": "موز باللبن",
+    "meta": "Juice · Cold",
+    "description": "Banana blended with cold milk, a filling juice-shop classic.",
+    "rating": 8.9,
+    "votes": 6212,
+    "tags": [
+      "Juice",
+      "Milk"
+    ]
+  },
+  {
+    "rank": 31,
+    "name": "Juhayna Juice",
+    "nameAr": "عصير جهينة",
+    "meta": "Packaged Juice · Cold",
+    "description": "Packaged juices from Juhayna, one of Egypt's biggest dairy and juice companies.",
+    "rating": 8.9,
+    "votes": 6799,
+    "tags": [
+      "Brand",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 32,
+    "name": "Spiro Spathis",
+    "nameAr": "سبيرو سباتس",
+    "meta": "Soda · Cold",
+    "description": "Historic Egyptian soda brand founded in 1920, revived and loved for its nostalgic flavors.",
+    "rating": 8.9,
+    "votes": 6730,
+    "tags": [
+      "Soda",
+      "Heritage"
+    ]
+  },
+  {
+    "rank": 33,
+    "name": "Espresso",
+    "nameAr": "إسبريسو",
+    "meta": "Coffee · Hot",
+    "description": "Concentrated shot of coffee at the heart of Egypt's growing specialty coffee scene.",
+    "rating": 8.8,
+    "votes": 6416,
+    "tags": [
+      "Coffee",
+      "Café"
+    ]
+  },
+  {
+    "rank": 34,
+    "name": "Latte",
+    "nameAr": "لاتيه",
+    "meta": "Coffee · Hot",
+    "description": "Espresso with plenty of steamed milk, one of the most ordered café drinks in Egypt.",
+    "rating": 8.8,
+    "votes": 5529,
+    "tags": [
+      "Coffee",
+      "Café"
+    ]
+  },
+  {
+    "rank": 35,
+    "name": "Ginger Drink (Ganzabil)",
+    "nameAr": "جنزبيل",
+    "meta": "Herbal · Hot",
+    "description": "Hot ginger infusion, often with lemon or honey, served at ahwas in winter.",
+    "rating": 8.8,
+    "votes": 6557,
+    "tags": [
+      "Herbal",
+      "Winter"
+    ]
+  },
+  {
+    "rank": 36,
+    "name": "Cinnamon Drink (Irfa)",
+    "nameAr": "قرفة",
+    "meta": "Herbal · Hot",
+    "description": "Warm cinnamon infusion, sometimes with milk, a cozy ahwa and home favorite.",
+    "rating": 8.7,
+    "votes": 5355,
+    "tags": [
+      "Herbal",
+      "Winter"
+    ]
+  },
+  {
+    "rank": 37,
+    "name": "Pomegranate Juice",
+    "nameAr": "عصير رمان",
+    "meta": "Juice · Cold",
+    "description": "Tart fresh pomegranate juice, popular in autumn when Egyptian pomegranates are in season.",
+    "rating": 8.7,
+    "votes": 5426,
+    "tags": [
+      "Juice",
+      "Fruit"
+    ]
+  },
+  {
+    "rank": 38,
+    "name": "Cantaloupe Juice",
+    "nameAr": "عصير كانتالوب",
+    "meta": "Juice · Cold",
+    "description": "Sweet cantaloupe juice, a refreshing summer order at juice shops.",
+    "rating": 8.7,
+    "votes": 5712,
+    "tags": [
+      "Juice",
+      "Summer"
+    ]
+  },
+  {
+    "rank": 39,
+    "name": "Beyti",
+    "nameAr": "بيتي",
+    "meta": "Packaged Juice · Cold",
+    "description": "Egyptian juice and dairy brand known for its packaged juices and flavored milk.",
+    "rating": 8.7,
+    "votes": 5159,
+    "tags": [
+      "Brand",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 40,
+    "name": "Birell",
+    "nameAr": "بيريل",
+    "meta": "Malt Beverage · Cold",
+    "description": "Non-alcoholic malt beer brewed in Egypt by Al Ahram Beverages.",
+    "rating": 8.6,
+    "votes": 5143,
+    "tags": [
+      "Malt",
+      "Non-Alcoholic"
+    ]
+  },
+  {
+    "rank": 41,
+    "name": "Sting",
+    "nameAr": "ستينج",
+    "meta": "Energy Drink · Cold",
+    "description": "Affordable energy drink hugely popular with Egyptian youth.",
+    "rating": 8.6,
+    "votes": 5944,
+    "tags": [
+      "Energy",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 42,
+    "name": "Shai Saidi",
+    "nameAr": "شاي صعيدي",
+    "meta": "Traditional · Hot",
+    "description": "Very strong, heavily sweetened tea brewed long, the signature drink of Upper Egypt.",
+    "rating": 8.6,
+    "votes": 5961,
+    "tags": [
+      "Traditional",
+      "Upper Egypt"
+    ]
+  },
+  {
+    "rank": 43,
+    "name": "Lamar",
+    "nameAr": "لمار",
+    "meta": "Packaged Juice · Cold",
+    "description": "Egyptian dairy and juice brand from Lamar farms, known for juices and milk.",
+    "rating": 8.6,
+    "votes": 5449,
+    "tags": [
+      "Brand",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 44,
+    "name": "7Up",
+    "nameAr": "سفن أب",
+    "meta": "Soda · Cold",
+    "description": "Lemon-lime soda widely sold across Egypt.",
+    "rating": 8.5,
+    "votes": 4762,
+    "tags": [
+      "Soda",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 45,
+    "name": "Spanish Latte",
+    "nameAr": "سبانش لاتيه",
+    "meta": "Coffee · Cold",
+    "description": "Sweet latte made with condensed milk, a trending order in Egyptian cafés.",
+    "rating": 8.5,
+    "votes": 4952,
+    "tags": [
+      "Coffee",
+      "Trending"
+    ]
+  },
+  {
+    "rank": 46,
+    "name": "Mirinda",
+    "nameAr": "ميرندا",
+    "meta": "Soda · Cold",
+    "description": "Orange soda from PepsiCo, a long-time favorite at Egyptian kiosks.",
+    "rating": 8.5,
+    "votes": 5720,
+    "tags": [
+      "Soda",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 47,
+    "name": "Frappuccino",
+    "nameAr": "فرابتشينو",
+    "meta": "Coffee · Cold",
+    "description": "Blended iced coffee drink popular at Starbucks branches across Egypt.",
+    "rating": 8.4,
+    "votes": 5236,
+    "tags": [
+      "Coffee",
+      "Blended"
+    ]
+  },
+  {
+    "rank": 48,
+    "name": "Hummus El Sham",
+    "nameAr": "حمص الشام",
+    "meta": "Traditional · Hot",
+    "description": "Hot, spicy chickpea broth with lemon and cumin, sold from street carts in winter.",
+    "rating": 8.4,
+    "votes": 4942,
+    "tags": [
+      "Traditional",
+      "Street"
+    ]
+  },
+  {
+    "rank": 49,
+    "name": "V7",
+    "nameAr": "في سفن",
+    "meta": "Soda · Cold",
+    "description": "Egyptian lemon-flavored soft drink brand, a nostalgic local alternative to imported sodas.",
+    "rating": 8.4,
+    "votes": 4428,
+    "tags": [
+      "Soda",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 50,
+    "name": "Big Cola",
+    "nameAr": "بيج كولا",
+    "meta": "Soda · Cold",
+    "description": "Budget cola sold in large bottles, popular across Egypt for its value.",
+    "rating": 8.4,
+    "votes": 4957,
+    "tags": [
+      "Soda",
+      "Value"
+    ]
+  },
+  {
+    "rank": 51,
+    "name": "Sprite",
+    "nameAr": "سبرايت",
+    "meta": "Soda · Cold",
+    "description": "Lemon-lime soda from Coca-Cola, widely available in Egypt.",
+    "rating": 8.3,
+    "votes": 4104,
+    "tags": [
+      "Soda",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 52,
+    "name": "Laban Rayeb",
+    "nameAr": "لبن رايب",
+    "meta": "Dairy · Cold",
+    "description": "Tangy cultured buttermilk, a traditional Egyptian drink with meals.",
+    "rating": 8.3,
+    "votes": 4324,
+    "tags": [
+      "Dairy",
+      "Traditional"
+    ]
+  },
+  {
+    "rank": 53,
+    "name": "Khoshaf",
+    "nameAr": "خشاف",
+    "meta": "Traditional · Cold",
+    "description": "Dried fruits and nuts soaked in sweet syrup, served at Ramadan iftar.",
+    "rating": 8.3,
+    "votes": 4273,
+    "tags": [
+      "Traditional",
+      "Ramadan"
+    ]
+  },
+  {
+    "rank": 54,
+    "name": "Chamomile (Babonag)",
+    "nameAr": "بابونج",
+    "meta": "Herbal · Hot",
+    "description": "Calming chamomile infusion drunk before bed and for upset stomachs.",
+    "rating": 8.3,
+    "votes": 4184,
+    "tags": [
+      "Herbal",
+      "Calming"
+    ]
+  },
+  {
+    "rank": 55,
+    "name": "Bedouin Tea",
+    "nameAr": "شاي بدوي",
+    "meta": "Traditional · Hot",
+    "description": "Tea brewed over fire with desert herbs like habak, a Sinai hospitality ritual.",
+    "rating": 8.2,
+    "votes": 4917,
+    "tags": [
+      "Traditional",
+      "Sinai"
+    ]
+  },
+  {
+    "rank": 56,
+    "name": "Fanta",
+    "nameAr": "فانتا",
+    "meta": "Soda · Cold",
+    "description": "Fruity Coca-Cola soda, especially orange, sold all over Egypt.",
+    "rating": 8.2,
+    "votes": 4669,
+    "tags": [
+      "Soda",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 57,
+    "name": "Schweppes",
+    "nameAr": "شويبس",
+    "meta": "Soda · Cold",
+    "description": "Sparkling mixers and flavored sodas like Gold and Pomegranate, popular in Egypt.",
+    "rating": 8.2,
+    "votes": 4913,
+    "tags": [
+      "Soda",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 58,
+    "name": "Lemon Juice",
+    "nameAr": "عصير ليمون",
+    "meta": "Juice · Cold",
+    "description": "Simple fresh lemon juice with sugar and ice, a summer essential.",
+    "rating": 8.1,
+    "votes": 4509,
+    "tags": [
+      "Juice",
+      "Refreshing"
+    ]
+  },
+  {
+    "rank": 59,
+    "name": "Iced Latte",
+    "nameAr": "آيس لاتيه",
+    "meta": "Coffee · Cold",
+    "description": "Espresso over cold milk and ice, a favorite summer café order.",
+    "rating": 8.1,
+    "votes": 4452,
+    "tags": [
+      "Coffee",
+      "Summer"
+    ]
+  },
+  {
+    "rank": 60,
+    "name": "Green Tea",
+    "nameAr": "شاي أخضر",
+    "meta": "Tea · Hot",
+    "description": "Light green tea increasingly popular in Egypt as a healthier choice.",
+    "rating": 8.1,
+    "votes": 4216,
+    "tags": [
+      "Tea",
+      "Healthy"
+    ]
+  },
+  {
+    "rank": 61,
+    "name": "Sage Tea (Maramiya)",
+    "nameAr": "شاي بالمرمية",
+    "meta": "Herbal · Hot",
+    "description": "Black tea brewed with sage, a popular Sinai and home remedy for stomach aches.",
+    "rating": 8.1,
+    "votes": 4243,
+    "tags": [
+      "Herbal",
+      "Sinai"
+    ]
+  },
+  {
+    "rank": 62,
+    "name": "Strawberry Milkshake",
+    "nameAr": "ميلك شيك فراولة",
+    "meta": "Milkshake · Cold",
+    "description": "Thick strawberry milkshake served at juice shops and diners.",
+    "rating": 8,
+    "votes": 4143,
+    "tags": [
+      "Milkshake",
+      "Dessert"
+    ]
+  },
+  {
+    "rank": 63,
+    "name": "Mocha",
+    "nameAr": "موكا",
+    "meta": "Coffee · Hot",
+    "description": "Espresso with chocolate and steamed milk, a staple café order in Egypt.",
+    "rating": 8,
+    "votes": 4248,
+    "tags": [
+      "Coffee",
+      "Chocolate"
+    ]
+  },
+  {
+    "rank": 64,
+    "name": "Red Bull",
+    "nameAr": "ريد بول",
+    "meta": "Energy Drink · Cold",
+    "description": "Austrian energy drink widely sold in Egyptian supermarkets and kiosks.",
+    "rating": 8,
+    "votes": 3882,
+    "tags": [
+      "Energy",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 65,
+    "name": "Virgin Mojito",
+    "nameAr": "موهيتو",
+    "meta": "Mocktail · Cold",
+    "description": "Lime, mint and soda mocktail, one of the most ordered drinks in Egyptian cafés.",
+    "rating": 8,
+    "votes": 3870,
+    "tags": [
+      "Mocktail",
+      "Café"
+    ]
+  },
+  {
+    "rank": 66,
+    "name": "Stella Beer",
+    "nameAr": "بيرة ستيلا",
+    "meta": "Beer · Cold",
+    "description": "Egypt's classic local lager brewed since the 1890s and sold in its iconic green bottle.",
+    "rating": 7.9,
+    "votes": 4121,
+    "tags": [
+      "Beer",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 67,
+    "name": "Baraka Water",
+    "nameAr": "مياه بركة",
+    "meta": "Bottled Water · Cold",
+    "description": "Egyptian mineral water brand found in shops and homes nationwide.",
+    "rating": 7.9,
+    "votes": 3030,
+    "tags": [
+      "Water",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 68,
+    "name": "Americano",
+    "nameAr": "أمريكانو",
+    "meta": "Coffee · Hot",
+    "description": "Espresso diluted with hot water, a go-to black coffee in Egyptian cafés.",
+    "rating": 7.9,
+    "votes": 3079,
+    "tags": [
+      "Coffee",
+      "Café"
+    ]
+  },
+  {
+    "rank": 69,
+    "name": "Mountain Dew",
+    "nameAr": "ماونتن ديو",
+    "meta": "Soda · Cold",
+    "description": "Citrus soda from PepsiCo, popular with young Egyptians.",
+    "rating": 7.8,
+    "votes": 3954,
+    "tags": [
+      "Soda",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 70,
+    "name": "Tang",
+    "nameAr": "تانج",
+    "meta": "Powdered Drink · Cold",
+    "description": "Powdered fruit drink mixed at home, especially popular on Ramadan iftar tables.",
+    "rating": 7.8,
+    "votes": 3202,
+    "tags": [
+      "Ramadan",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 71,
+    "name": "Moghat",
+    "nameAr": "مغات",
+    "meta": "Traditional · Hot",
+    "description": "Thick, nutty drink of moghat root with ghee and nuts, traditionally served to new mothers.",
+    "rating": 7.8,
+    "votes": 2661,
+    "tags": [
+      "Traditional",
+      "Hot"
+    ]
+  },
+  {
+    "rank": 72,
+    "name": "Caraway Drink (Karawya)",
+    "nameAr": "كراوية",
+    "meta": "Herbal · Hot",
+    "description": "Caraway infusion served to guests celebrating a newborn and for digestion.",
+    "rating": 7.8,
+    "votes": 3564,
+    "tags": [
+      "Herbal",
+      "Traditional"
+    ]
+  },
+  {
+    "rank": 73,
+    "name": "Sakara Beer",
+    "nameAr": "بيرة سقارة",
+    "meta": "Beer · Cold",
+    "description": "Egyptian lager brand from Al Ahram Beverages named after the Saqqara necropolis.",
+    "rating": 7.7,
+    "votes": 2998,
+    "tags": [
+      "Beer",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 74,
+    "name": "Siwa Water",
+    "nameAr": "مياه سيوة",
+    "meta": "Bottled Water · Cold",
+    "description": "Natural mineral water bottled at the Siwa Oasis in the Western Desert.",
+    "rating": 7.7,
+    "votes": 3522,
+    "tags": [
+      "Water",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 75,
+    "name": "Lipton Iced Tea",
+    "nameAr": "ليبتون آيس تي",
+    "meta": "Iced Tea · Cold",
+    "description": "Ready-to-drink iced tea in lemon and peach flavors, sold across Egypt.",
+    "rating": 7.7,
+    "votes": 2413,
+    "tags": [
+      "Tea",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 76,
+    "name": "Doum Drink",
+    "nameAr": "مشروب الدوم",
+    "meta": "Traditional · Cold",
+    "description": "Drink made from doum palm fruit, a traditional favorite in Upper Egypt.",
+    "rating": 7.7,
+    "votes": 2715,
+    "tags": [
+      "Traditional",
+      "Upper Egypt"
+    ]
+  },
+  {
+    "rank": 77,
+    "name": "Fakhfakhina",
+    "nameAr": "فخفخينا",
+    "meta": "Juice Cup · Cold",
+    "description": "Mixed fruit salad with juice, cream and ice cream, an Alexandrian juice-shop specialty.",
+    "rating": 7.6,
+    "votes": 2266,
+    "tags": [
+      "Juice",
+      "Alexandria"
+    ]
+  },
+  {
+    "rank": 78,
+    "name": "Flat White",
+    "nameAr": "فلات وايت",
+    "meta": "Coffee · Hot",
+    "description": "Velvety espresso with microfoam, a favorite at Egyptian specialty cafés.",
+    "rating": 7.6,
+    "votes": 2895,
+    "tags": [
+      "Coffee",
+      "Specialty"
+    ]
+  },
+  {
+    "rank": 79,
+    "name": "Caramel Macchiato",
+    "nameAr": "كراميل ماكياتو",
+    "meta": "Coffee · Hot/Cold",
+    "description": "Vanilla milk marked with espresso and caramel drizzle, a chain-café bestseller.",
+    "rating": 7.6,
+    "votes": 2967,
+    "tags": [
+      "Coffee",
+      "Sweet"
+    ]
+  },
+  {
+    "rank": 80,
+    "name": "Cold Brew",
+    "nameAr": "كولد برو",
+    "meta": "Coffee · Cold",
+    "description": "Slow-steeped coffee served over ice, rising in Egypt's specialty scene.",
+    "rating": 7.5,
+    "votes": 3008,
+    "tags": [
+      "Coffee",
+      "Specialty"
+    ]
+  },
+  {
+    "rank": 81,
+    "name": "Aquafina",
+    "nameAr": "أكوافينا",
+    "meta": "Bottled Water · Cold",
+    "description": "PepsiCo bottled water widely sold across Egypt.",
+    "rating": 7.5,
+    "votes": 3001,
+    "tags": [
+      "Water",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 82,
+    "name": "Nestlé Pure Life",
+    "nameAr": "نستله بيور لايف",
+    "meta": "Bottled Water · Cold",
+    "description": "Bottled water from Nestlé, a staple in Egyptian homes and offices.",
+    "rating": 7.5,
+    "votes": 2534,
+    "tags": [
+      "Water",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 83,
+    "name": "Carrot Juice",
+    "nameAr": "عصير جزر",
+    "meta": "Juice · Cold",
+    "description": "Fresh carrot juice, often mixed with orange, served at juice shops.",
+    "rating": 7.5,
+    "votes": 1931,
+    "tags": [
+      "Juice",
+      "Healthy"
+    ]
+  },
+  {
+    "rank": 84,
+    "name": "Avocado Shake",
+    "nameAr": "عصير أفوكادو",
+    "meta": "Juice · Cold",
+    "description": "Creamy avocado blended with milk and honey, a popular rich juice-shop order.",
+    "rating": 7.4,
+    "votes": 2239,
+    "tags": [
+      "Juice",
+      "Milk"
+    ]
+  },
+  {
+    "rank": 85,
+    "name": "Hayat Water",
+    "nameAr": "مياه حياة",
+    "meta": "Bottled Water · Cold",
+    "description": "Egyptian bottled mineral water brand.",
+    "rating": 7.4,
+    "votes": 2669,
+    "tags": [
+      "Water",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 86,
+    "name": "Dasani",
+    "nameAr": "داساني",
+    "meta": "Bottled Water · Cold",
+    "description": "Coca-Cola bottled water sold across Egypt.",
+    "rating": 7.4,
+    "votes": 1428,
+    "tags": [
+      "Water",
+      "Brand"
+    ]
+  },
+  {
+    "rank": 87,
+    "name": "Faragello Juice",
+    "nameAr": "عصير فرجللو",
+    "meta": "Packaged Juice · Cold",
+    "description": "Packaged juices from Faragello, a long-established Egyptian food brand.",
+    "rating": 7.4,
+    "votes": 2408,
+    "tags": [
+      "Brand",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 88,
+    "name": "Rani Float",
+    "nameAr": "راني",
+    "meta": "Packaged Juice · Cold",
+    "description": "Canned juice drink with real fruit pieces, popular in Egypt.",
+    "rating": 7.3,
+    "votes": 2106,
+    "tags": [
+      "Brand",
+      "Fruit"
+    ]
+  },
+  {
+    "rank": 89,
+    "name": "Pineapple Juice",
+    "nameAr": "عصير أناناس",
+    "meta": "Juice · Cold",
+    "description": "Sweet-tart pineapple juice served fresh at juice bars.",
+    "rating": 7.3,
+    "votes": 1577,
+    "tags": [
+      "Juice",
+      "Fruit"
+    ]
+  },
+  {
+    "rank": 90,
+    "name": "Apple Juice",
+    "nameAr": "عصير تفاح",
+    "meta": "Juice · Cold",
+    "description": "Fresh apple juice, sometimes blended with milk, at juice shops.",
+    "rating": 7.3,
+    "votes": 1505,
+    "tags": [
+      "Juice",
+      "Fruit"
+    ]
+  },
+  {
+    "rank": 91,
+    "name": "Kiwi Juice",
+    "nameAr": "عصير كيوي",
+    "meta": "Juice · Cold",
+    "description": "Tangy green kiwi juice, a colorful modern juice-bar favorite.",
+    "rating": 7.2,
+    "votes": 934,
+    "tags": [
+      "Juice",
+      "Fruit"
+    ]
+  },
+  {
+    "rank": 92,
+    "name": "Grape Juice",
+    "nameAr": "عصير عنب",
+    "meta": "Juice · Cold",
+    "description": "Fresh grape juice from Egyptian summer grapes.",
+    "rating": 7.2,
+    "votes": 1421,
+    "tags": [
+      "Juice",
+      "Summer"
+    ]
+  },
+  {
+    "rank": 93,
+    "name": "Coca-Cola Zero",
+    "nameAr": "كوكاكولا زيرو",
+    "meta": "Soda · Cold",
+    "description": "Sugar-free version of Coca-Cola, growing in popularity in Egypt.",
+    "rating": 7.2,
+    "votes": 1231,
+    "tags": [
+      "Soda",
+      "Diet"
+    ]
+  },
+  {
+    "rank": 94,
+    "name": "Diet Pepsi",
+    "nameAr": "دايت بيبسي",
+    "meta": "Soda · Cold",
+    "description": "Low-calorie Pepsi, a common choice for health-conscious soda fans.",
+    "rating": 7.2,
+    "votes": 702,
+    "tags": [
+      "Soda",
+      "Diet"
+    ]
+  },
+  {
+    "rank": 95,
+    "name": "Chocolate Milkshake",
+    "nameAr": "ميلك شيك شوكولاتة",
+    "meta": "Milkshake · Cold",
+    "description": "Rich chocolate milkshake served at cafés, diners and juice shops.",
+    "rating": 7.1,
+    "votes": 1148,
+    "tags": [
+      "Milkshake",
+      "Dessert"
+    ]
+  },
+  {
+    "rank": 96,
+    "name": "Mango Smoothie",
+    "nameAr": "سموذي مانجو",
+    "meta": "Smoothie · Cold",
+    "description": "Frozen blended mango drink offered at most Egyptian cafés in summer.",
+    "rating": 7.1,
+    "votes": 1152,
+    "tags": [
+      "Smoothie",
+      "Summer"
+    ]
+  },
+  {
+    "rank": 97,
+    "name": "Chai Latte",
+    "nameAr": "تشاي لاتيه",
+    "meta": "Tea · Hot",
+    "description": "Spiced tea with steamed milk, a café alternative to coffee.",
+    "rating": 7.1,
+    "votes": 1695,
+    "tags": [
+      "Tea",
+      "Café"
+    ]
+  },
+  {
+    "rank": 98,
+    "name": "Matcha Latte",
+    "nameAr": "ماتشا لاتيه",
+    "meta": "Tea · Hot/Cold",
+    "description": "Japanese green-tea latte trending at Cairo specialty cafés.",
+    "rating": 7.1,
+    "votes": 1525,
+    "tags": [
+      "Tea",
+      "Trending"
+    ]
+  },
+  {
+    "rank": 99,
+    "name": "French Coffee (Ahwa Faransawi)",
+    "nameAr": "قهوة فرنساوي",
+    "meta": "Coffee · Hot",
+    "description": "Egyptian-style coffee with milk and hazelnut or vanilla flavor, sold ground at roasters across Egypt.",
+    "rating": 7,
+    "votes": 1590,
+    "tags": [
+      "Coffee",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 100,
+    "name": "Hibiscus Mocktail",
+    "nameAr": "موكتيل كركديه",
+    "meta": "Mocktail · Cold",
+    "description": "Modern café twist on karkadeh mixed with fruit and soda over ice.",
+    "rating": 7,
+    "votes": 1518,
+    "tags": [
+      "Mocktail",
+      "Café"
+    ]
+  }
+]

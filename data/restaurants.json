@@ -1,0 +1,1302 @@
+[
+  {
+    "rank": 1,
+    "name": "Abou El Sid",
+    "nameAr": "أبو السيد",
+    "meta": "Egyptian · Zamalek, Cairo",
+    "description": "Atmospheric restaurant serving classic Egyptian home cooking like molokhia and fattah.",
+    "rating": 9.7,
+    "votes": 8958,
+    "tags": [
+      "Egyptian",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 2,
+    "name": "Abou Tarek",
+    "nameAr": "أبو طارق",
+    "meta": "Koshari · Downtown, Cairo",
+    "description": "Cairo's most famous koshari house, serving the national dish since the 1950s.",
+    "rating": 9.7,
+    "votes": 8265,
+    "tags": [
+      "Koshari",
+      "Iconic"
+    ]
+  },
+  {
+    "rank": 3,
+    "name": "Felfela",
+    "nameAr": "فلفلة",
+    "meta": "Egyptian · Downtown, Cairo",
+    "description": "Downtown institution since 1959 known for foul, falafel and traditional mezze.",
+    "rating": 9.6,
+    "votes": 8324,
+    "tags": [
+      "Egyptian",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 4,
+    "name": "Zooba",
+    "nameAr": "زووبا",
+    "meta": "Egyptian Street Food · Zamalek, Cairo",
+    "description": "Modern take on Egyptian street food, from colourful taameya to hawawshi.",
+    "rating": 9.6,
+    "votes": 8990,
+    "tags": [
+      "Street Food",
+      "Modern"
+    ]
+  },
+  {
+    "rank": 5,
+    "name": "Mohamed Ahmed",
+    "nameAr": "محمد أحمد",
+    "meta": "Foul & Falafel · Raml Station, Alexandria",
+    "description": "Legendary Alexandria spot for foul and falafel breakfasts since the 1950s.",
+    "rating": 9.6,
+    "votes": 7617,
+    "tags": [
+      "Breakfast",
+      "Iconic"
+    ]
+  },
+  {
+    "rank": 6,
+    "name": "Andrea Mariouteya",
+    "nameAr": "أندريا المريوطية",
+    "meta": "Grills · Mariouteya, Giza",
+    "description": "Garden restaurant famous for grilled chicken and fresh-baked feteer near the pyramids.",
+    "rating": 9.6,
+    "votes": 8227,
+    "tags": [
+      "Grills",
+      "Garden"
+    ]
+  },
+  {
+    "rank": 7,
+    "name": "Sobhy Kaber",
+    "nameAr": "صبحي كابر",
+    "meta": "Egyptian Grills · Rod El Farag, Cairo",
+    "description": "Popular spot for hearty Egyptian grills, stuffed pigeon and mahshi.",
+    "rating": 9.5,
+    "votes": 8990,
+    "tags": [
+      "Grills",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 8,
+    "name": "Kazaz",
+    "nameAr": "كزاز",
+    "meta": "Egyptian · Downtown, Cairo",
+    "description": "Busy downtown diner known for liver, sausage and shawarma sandwiches.",
+    "rating": 9.5,
+    "votes": 7014,
+    "tags": [
+      "Sandwiches",
+      "Downtown"
+    ]
+  },
+  {
+    "rank": 9,
+    "name": "Fish Market",
+    "nameAr": "فيش ماركت",
+    "meta": "Seafood · Corniche, Alexandria",
+    "description": "Pick-your-own seafood restaurant with sea views over Alexandria's Eastern Harbour.",
+    "rating": 9.5,
+    "votes": 6981,
+    "tags": [
+      "Seafood",
+      "Views"
+    ]
+  },
+  {
+    "rank": 10,
+    "name": "Kebdet El Prince",
+    "nameAr": "كبدة البرنس",
+    "meta": "Liver & Offal · Imbaba, Giza",
+    "description": "Famous Imbaba eatery for Alexandrian liver, sausages and Egyptian comfort food.",
+    "rating": 9.5,
+    "votes": 8904,
+    "tags": [
+      "Offal",
+      "Popular"
+    ]
+  },
+  {
+    "rank": 11,
+    "name": "El Tabei El Domyati",
+    "nameAr": "الطابعي الدمياطي",
+    "meta": "Foul & Falafel · Downtown, Cairo",
+    "description": "Long-running chain renowned for foul, taameya and Egyptian salads.",
+    "rating": 9.4,
+    "votes": 7269,
+    "tags": [
+      "Breakfast",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 12,
+    "name": "Gad",
+    "nameAr": "جاد",
+    "meta": "Egyptian Fast Food · Cairo",
+    "description": "Ubiquitous Egyptian chain serving foul, falafel, feteer and sandwiches.",
+    "rating": 9.4,
+    "votes": 7246,
+    "tags": [
+      "Fast Food",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 13,
+    "name": "Sequoia",
+    "nameAr": "سيكويا",
+    "meta": "Mediterranean · Zamalek, Cairo",
+    "description": "Stylish Nile-tip lounge on Zamalek serving mezze and shisha by the water.",
+    "rating": 9.4,
+    "votes": 7949,
+    "tags": [
+      "Nile View",
+      "Lounge"
+    ]
+  },
+  {
+    "rank": 14,
+    "name": "Naguib Mahfouz Café",
+    "nameAr": "مقهى نجيب محفوظ",
+    "meta": "Egyptian · Khan el-Khalili, Cairo",
+    "description": "Elegant café-restaurant in the bazaar named after Egypt's Nobel laureate.",
+    "rating": 9.3,
+    "votes": 8107,
+    "tags": [
+      "Egyptian",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 15,
+    "name": "Taboula",
+    "nameAr": "تبولة",
+    "meta": "Lebanese · Garden City, Cairo",
+    "description": "Cosy Lebanese restaurant loved for its mezze, grills and warm bread.",
+    "rating": 9.3,
+    "votes": 6764,
+    "tags": [
+      "Lebanese",
+      "Mezze"
+    ]
+  },
+  {
+    "rank": 16,
+    "name": "Hosny",
+    "nameAr": "حسني",
+    "meta": "Kebab & Kofta · Manshiya, Alexandria",
+    "description": "Old Alexandria favourite for grilled kofta and kebab.",
+    "rating": 9.3,
+    "votes": 7451,
+    "tags": [
+      "Grills",
+      "Alexandria"
+    ]
+  },
+  {
+    "rank": 17,
+    "name": "Balbaa",
+    "nameAr": "بلبع",
+    "meta": "Grills · Sidi Bishr, Alexandria",
+    "description": "Well-known Alexandrian grill house serving kebab, kofta and mezze.",
+    "rating": 9.3,
+    "votes": 7055,
+    "tags": [
+      "Grills",
+      "Alexandria"
+    ]
+  },
+  {
+    "rank": 18,
+    "name": "Zitouni",
+    "nameAr": "زيتوني",
+    "meta": "Egyptian · Garden City, Cairo",
+    "description": "Upscale Egyptian cuisine at the Four Seasons Nile Plaza.",
+    "rating": 9.2,
+    "votes": 6644,
+    "tags": [
+      "Fine Dining",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 19,
+    "name": "Kababgy El Azhar",
+    "nameAr": "كبابجي الأزهر",
+    "meta": "Kebab · Al-Azhar, Cairo",
+    "description": "Traditional kebab and kofta grill near Al-Azhar and El Hussein.",
+    "rating": 9.2,
+    "votes": 7339,
+    "tags": [
+      "Grills",
+      "Islamic Cairo"
+    ]
+  },
+  {
+    "rank": 20,
+    "name": "Koshary El Tahrir",
+    "nameAr": "كشري التحرير",
+    "meta": "Koshari · Downtown, Cairo",
+    "description": "Popular koshari chain that began near Tahrir Square.",
+    "rating": 9.2,
+    "votes": 8174,
+    "tags": [
+      "Koshari",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 21,
+    "name": "Farahat",
+    "nameAr": "فرحات",
+    "meta": "Pigeon · Al-Azhar, Cairo",
+    "description": "Hole-in-the-wall eatery famous for grilled and stuffed pigeon.",
+    "rating": 9.2,
+    "votes": 7088,
+    "tags": [
+      "Pigeon",
+      "Local"
+    ]
+  },
+  {
+    "rank": 22,
+    "name": "El Fishawy Café",
+    "nameAr": "مقهى الفيشاوي",
+    "meta": "Café · Khan el-Khalili, Cairo",
+    "description": "Centuries-old café in the bazaar, famed for mint tea and shisha.",
+    "rating": 9.1,
+    "votes": 7150,
+    "tags": [
+      "Café",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 23,
+    "name": "Café Riche",
+    "nameAr": "مقهى ريش",
+    "meta": "Café & Restaurant · Downtown, Cairo",
+    "description": "Historic Talaat Harb café opened in 1908, a haunt of writers and intellectuals.",
+    "rating": 9.1,
+    "votes": 7794,
+    "tags": [
+      "Historic",
+      "Café"
+    ]
+  },
+  {
+    "rank": 24,
+    "name": "Abou Shakra",
+    "nameAr": "أبو شقرة",
+    "meta": "Kebab · Qasr El Aini, Cairo",
+    "description": "Decades-old grill restaurant celebrated for its kebab and kofta.",
+    "rating": 9.1,
+    "votes": 5692,
+    "tags": [
+      "Grills",
+      "Classic"
+    ]
+  },
+  {
+    "rank": 25,
+    "name": "El Refaay",
+    "nameAr": "الرفاعي",
+    "meta": "Kebab · Sayeda Zeinab, Cairo",
+    "description": "Late-night street grill in Sayeda Zeinab famous for kofta and kebab.",
+    "rating": 9,
+    "votes": 6354,
+    "tags": [
+      "Grills",
+      "Street Food"
+    ]
+  },
+  {
+    "rank": 26,
+    "name": "Zephyrion",
+    "nameAr": "زفيريون",
+    "meta": "Seafood · Abu Qir, Alexandria",
+    "description": "Seafront Greek-founded seafood restaurant in Abu Qir operating since 1929.",
+    "rating": 9,
+    "votes": 6494,
+    "tags": [
+      "Seafood",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 27,
+    "name": "Kadoura",
+    "nameAr": "قدورة",
+    "meta": "Seafood · Bahary, Alexandria",
+    "description": "Bustling Alexandria seafood spot where you choose fresh fish by weight.",
+    "rating": 9,
+    "votes": 6733,
+    "tags": [
+      "Seafood",
+      "Local"
+    ]
+  },
+  {
+    "rank": 28,
+    "name": "Sea Gull",
+    "nameAr": "سي جل",
+    "meta": "Seafood · El Max, Alexandria",
+    "description": "Large seafood restaurant on the water at El Max, popular with families.",
+    "rating": 9,
+    "votes": 7427,
+    "tags": [
+      "Seafood",
+      "Seaside"
+    ]
+  },
+  {
+    "rank": 29,
+    "name": "Buffalo Burger",
+    "nameAr": "بافلو برجر",
+    "meta": "Burgers · Cairo",
+    "description": "Egyptian burger chain famous for its bold, creatively named burgers.",
+    "rating": 8.9,
+    "votes": 5919,
+    "tags": [
+      "Burgers",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 30,
+    "name": "Mo'men",
+    "nameAr": "مؤمن",
+    "meta": "Sandwiches · Cairo",
+    "description": "Pioneering Egyptian sandwich chain founded in 1988.",
+    "rating": 8.9,
+    "votes": 5182,
+    "tags": [
+      "Fast Food",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 31,
+    "name": "Cook Door",
+    "nameAr": "كوك دور",
+    "meta": "Sandwiches · Cairo",
+    "description": "Long-standing Egyptian chain for sandwiches, crepes and burgers.",
+    "rating": 8.9,
+    "votes": 5801,
+    "tags": [
+      "Fast Food",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 32,
+    "name": "Arabiata",
+    "nameAr": "أرابياتا",
+    "meta": "Foul & Falafel · Cairo",
+    "description": "Budget-friendly chain serving foul, taameya and Egyptian breakfasts.",
+    "rating": 8.9,
+    "votes": 5573,
+    "tags": [
+      "Breakfast",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 33,
+    "name": "Wahmy",
+    "nameAr": "وهمي",
+    "meta": "Burgers & Sandwiches · Cairo",
+    "description": "Cult Egyptian chain known for its burger and liver sandwiches.",
+    "rating": 8.8,
+    "votes": 5481,
+    "tags": [
+      "Burgers",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 34,
+    "name": "El Shabrawy",
+    "nameAr": "الشبراوي",
+    "meta": "Foul & Falafel · Cairo",
+    "description": "Classic chain for cheap and filling foul and falafel sandwiches.",
+    "rating": 8.8,
+    "votes": 6928,
+    "tags": [
+      "Breakfast",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 35,
+    "name": "Maison Thomas",
+    "nameAr": "ميزون توماس",
+    "meta": "Pizza & Deli · Zamalek, Cairo",
+    "description": "Zamalek deli serving pizza since 1922.",
+    "rating": 8.8,
+    "votes": 5636,
+    "tags": [
+      "Pizza",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 36,
+    "name": "Le Pacha 1901",
+    "nameAr": "لو باشا 1901",
+    "meta": "Multi-cuisine · Zamalek, Cairo",
+    "description": "Moored Nile boat housing several restaurants and lounges.",
+    "rating": 8.7,
+    "votes": 6418,
+    "tags": [
+      "Nile View",
+      "Dining"
+    ]
+  },
+  {
+    "rank": 37,
+    "name": "Sabaya",
+    "nameAr": "صبايا",
+    "meta": "Lebanese · Garden City, Cairo",
+    "description": "Refined Lebanese restaurant inside the Semiramis InterContinental.",
+    "rating": 8.7,
+    "votes": 5183,
+    "tags": [
+      "Lebanese",
+      "Fine Dining"
+    ]
+  },
+  {
+    "rank": 38,
+    "name": "Studio Misr",
+    "nameAr": "ستوديو مصر",
+    "meta": "Egyptian Grills · Al-Azhar Park, Cairo",
+    "description": "Grill restaurant with terrace views across Al-Azhar Park and historic Cairo.",
+    "rating": 8.7,
+    "votes": 4589,
+    "tags": [
+      "Grills",
+      "Views"
+    ]
+  },
+  {
+    "rank": 39,
+    "name": "Abou Haidar",
+    "nameAr": "أبو حيدر",
+    "meta": "Shawarma · Downtown, Cairo",
+    "description": "Famous downtown shawarma counter beloved for its sandwiches.",
+    "rating": 8.7,
+    "votes": 5455,
+    "tags": [
+      "Shawarma",
+      "Downtown"
+    ]
+  },
+  {
+    "rank": 40,
+    "name": "El Dahan",
+    "nameAr": "الدهان",
+    "meta": "Kebab · El Hussein, Cairo",
+    "description": "Historic kebab and kofta house near El Hussein Mosque.",
+    "rating": 8.6,
+    "votes": 6786,
+    "tags": [
+      "Grills",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 41,
+    "name": "Christo",
+    "nameAr": "كريستو",
+    "meta": "Seafood · Pyramids Road, Giza",
+    "description": "Seafood restaurant with a rooftop view of the Giza pyramids.",
+    "rating": 8.6,
+    "votes": 4749,
+    "tags": [
+      "Seafood",
+      "Pyramid View"
+    ]
+  },
+  {
+    "rank": 42,
+    "name": "9 Pyramids Lounge",
+    "nameAr": "ناين بيراميدز لاونج",
+    "meta": "Egyptian · Giza Plateau, Giza",
+    "description": "Restaurant on the Giza plateau with direct views of all nine pyramids.",
+    "rating": 8.6,
+    "votes": 5114,
+    "tags": [
+      "Pyramid View",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 43,
+    "name": "Khufu's",
+    "nameAr": "خوفو",
+    "meta": "Egyptian · Giza Plateau, Giza",
+    "description": "Contemporary Egyptian fine dining set right beside the Great Pyramid.",
+    "rating": 8.6,
+    "votes": 5273,
+    "tags": [
+      "Fine Dining",
+      "Pyramid View"
+    ]
+  },
+  {
+    "rank": 44,
+    "name": "Cairo Kitchen",
+    "nameAr": "كايرو كيتشن",
+    "meta": "Egyptian · Zamalek, Cairo",
+    "description": "Casual chain serving home-style Egyptian dishes and koshari.",
+    "rating": 8.5,
+    "votes": 5749,
+    "tags": [
+      "Egyptian",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 45,
+    "name": "Groppi",
+    "nameAr": "جروبي",
+    "meta": "Café & Patisserie · Downtown, Cairo",
+    "description": "Legendary Swiss-Egyptian tearoom on Talaat Harb Square since 1924.",
+    "rating": 8.5,
+    "votes": 4511,
+    "tags": [
+      "Café",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 46,
+    "name": "Athineos",
+    "nameAr": "أثينيوس",
+    "meta": "Café & Restaurant · Raml Station, Alexandria",
+    "description": "Greek-founded café and restaurant from 1900 overlooking the Corniche.",
+    "rating": 8.5,
+    "votes": 5521,
+    "tags": [
+      "Café",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 47,
+    "name": "Abou Ashraf",
+    "nameAr": "أبو أشرف",
+    "meta": "Seafood · Bahary, Alexandria",
+    "description": "Simple Bahary seafood joint famed for its grilled fish and shrimp.",
+    "rating": 8.4,
+    "votes": 5718,
+    "tags": [
+      "Seafood",
+      "Local"
+    ]
+  },
+  {
+    "rank": 48,
+    "name": "Trianon",
+    "nameAr": "تريانون",
+    "meta": "Café & Patisserie · Raml Station, Alexandria",
+    "description": "Art-deco café on Saad Zaghloul Square, a favourite of Cavafy's era.",
+    "rating": 8.4,
+    "votes": 5359,
+    "tags": [
+      "Café",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 49,
+    "name": "Délices",
+    "nameAr": "ديليس",
+    "meta": "Patisserie · Saad Zaghloul, Alexandria",
+    "description": "Historic Greek patisserie founded in 1922 near Raml Station.",
+    "rating": 8.4,
+    "votes": 5302,
+    "tags": [
+      "Desserts",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 50,
+    "name": "Elite",
+    "nameAr": "إيليت",
+    "meta": "Café & Restaurant · Raml Station, Alexandria",
+    "description": "Greek-run Alexandria café-restaurant open since the 1950s, popular with artists.",
+    "rating": 8.4,
+    "votes": 4954,
+    "tags": [
+      "Café",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 51,
+    "name": "Fasahet Somaya",
+    "nameAr": "فسحة سمية",
+    "meta": "Egyptian · Downtown, Cairo",
+    "description": "Tiny home-style eatery with a daily-changing Egyptian menu.",
+    "rating": 8.3,
+    "votes": 5210,
+    "tags": [
+      "Home Cooking",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 52,
+    "name": "Pier 88",
+    "nameAr": "بير 88",
+    "meta": "Italian · Zamalek, Cairo",
+    "description": "Upscale Italian restaurant on a Nile-side boat in Zamalek.",
+    "rating": 8.3,
+    "votes": 5732,
+    "tags": [
+      "Italian",
+      "Nile View"
+    ]
+  },
+  {
+    "rank": 53,
+    "name": "Left Bank",
+    "nameAr": "ليفت بانك",
+    "meta": "International · Zamalek, Cairo",
+    "description": "Riverside restaurant and lounge with a relaxed Nile terrace.",
+    "rating": 8.3,
+    "votes": 3803,
+    "tags": [
+      "Nile View",
+      "International"
+    ]
+  },
+  {
+    "rank": 54,
+    "name": "Revolving Restaurant",
+    "nameAr": "المطعم الدوار",
+    "meta": "International · Garden City, Cairo",
+    "description": "Rotating restaurant atop the Grand Nile Tower with 360-degree city views.",
+    "rating": 8.3,
+    "votes": 4064,
+    "tags": [
+      "Views",
+      "Fine Dining"
+    ]
+  },
+  {
+    "rank": 55,
+    "name": "Citadel View",
+    "nameAr": "سيتاديل فيو",
+    "meta": "Egyptian · Al-Azhar Park, Cairo",
+    "description": "Terrace restaurant in Al-Azhar Park facing the Citadel.",
+    "rating": 8.2,
+    "votes": 3744,
+    "tags": [
+      "Egyptian",
+      "Views"
+    ]
+  },
+  {
+    "rank": 56,
+    "name": "Abou Mazen El Soury",
+    "nameAr": "أبو مازن السوري",
+    "meta": "Syrian · Cairo",
+    "description": "Popular Syrian chain for shawarma, grills and mezze.",
+    "rating": 8.2,
+    "votes": 4030,
+    "tags": [
+      "Syrian",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 57,
+    "name": "Tom & Basal",
+    "nameAr": "توم وبصل",
+    "meta": "Koshari · Cairo",
+    "description": "Modern koshari and Egyptian street-food chain.",
+    "rating": 8.2,
+    "votes": 3910,
+    "tags": [
+      "Koshari",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 58,
+    "name": "Desoky & Soda",
+    "nameAr": "دسوقي وصودا",
+    "meta": "Sandwiches · Cairo",
+    "description": "Quirky chain serving Egyptian sandwiches like liver and sausage.",
+    "rating": 8.1,
+    "votes": 3727,
+    "tags": [
+      "Sandwiches",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 59,
+    "name": "Shawerma El Reem",
+    "nameAr": "شاورما الريم",
+    "meta": "Shawarma · Cairo",
+    "description": "Well-known Egyptian shawarma chain across Cairo and Giza.",
+    "rating": 8.1,
+    "votes": 3657,
+    "tags": [
+      "Shawarma",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 60,
+    "name": "Mezzaluna",
+    "nameAr": "ميزالونا",
+    "meta": "Italian · Zamalek, Cairo",
+    "description": "Established Italian restaurant chain known for pasta and pizza.",
+    "rating": 8.1,
+    "votes": 3547,
+    "tags": [
+      "Italian",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 61,
+    "name": "Peking",
+    "nameAr": "بكين",
+    "meta": "Chinese · Cairo",
+    "description": "Egyptian Chinese-food chain serving Cairenes for decades.",
+    "rating": 8.1,
+    "votes": 3669,
+    "tags": [
+      "Chinese",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 62,
+    "name": "Osmanly",
+    "nameAr": "عثمانلي",
+    "meta": "Turkish · Garden City, Cairo",
+    "description": "Ottoman cuisine at the Kempinski Nile Hotel.",
+    "rating": 8,
+    "votes": 3664,
+    "tags": [
+      "Turkish",
+      "Fine Dining"
+    ]
+  },
+  {
+    "rank": 63,
+    "name": "Bird Cage",
+    "nameAr": "بيرد كيدج",
+    "meta": "Thai · Garden City, Cairo",
+    "description": "Long-running Thai restaurant at the Semiramis InterContinental.",
+    "rating": 8,
+    "votes": 4004,
+    "tags": [
+      "Thai",
+      "Fine Dining"
+    ]
+  },
+  {
+    "rank": 64,
+    "name": "Crave",
+    "nameAr": "كريف",
+    "meta": "International · Zamalek, Cairo",
+    "description": "Busy casual-dining spot known for comfort food and desserts.",
+    "rating": 8,
+    "votes": 3855,
+    "tags": [
+      "Casual",
+      "International"
+    ]
+  },
+  {
+    "rank": 65,
+    "name": "Lucille's",
+    "nameAr": "لوسيلز",
+    "meta": "American · Maadi, Cairo",
+    "description": "Maadi diner famous for burgers and American breakfasts.",
+    "rating": 8,
+    "votes": 4510,
+    "tags": [
+      "Burgers",
+      "Diner"
+    ]
+  },
+  {
+    "rank": 66,
+    "name": "Eish & Malh",
+    "nameAr": "عيش وملح",
+    "meta": "Italian · Downtown, Cairo",
+    "description": "Downtown Italian café in a restored belle-époque building.",
+    "rating": 7.9,
+    "votes": 3959,
+    "tags": [
+      "Italian",
+      "Downtown"
+    ]
+  },
+  {
+    "rank": 67,
+    "name": "Estoril",
+    "nameAr": "استوريل",
+    "meta": "Mediterranean · Downtown, Cairo",
+    "description": "Old-school downtown restaurant and bar tucked off Talaat Harb.",
+    "rating": 7.9,
+    "votes": 3533,
+    "tags": [
+      "Historic",
+      "Downtown"
+    ]
+  },
+  {
+    "rank": 68,
+    "name": "El Abd",
+    "nameAr": "العبد",
+    "meta": "Patisserie · Downtown, Cairo",
+    "description": "Beloved bakery famous for Eid cookies and oriental sweets.",
+    "rating": 7.9,
+    "votes": 4463,
+    "tags": [
+      "Desserts",
+      "Bakery"
+    ]
+  },
+  {
+    "rank": 69,
+    "name": "Mandarine Koueider",
+    "nameAr": "مندرين قويدر",
+    "meta": "Desserts · Zamalek, Cairo",
+    "description": "Ice cream and sweets house established in 1928.",
+    "rating": 7.8,
+    "votes": 3673,
+    "tags": [
+      "Desserts",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 70,
+    "name": "Tikka Grill",
+    "nameAr": "تكا جريل",
+    "meta": "Grills · Corniche, Alexandria",
+    "description": "Seafront grill restaurant on the Eastern Harbour.",
+    "rating": 7.8,
+    "votes": 2725,
+    "tags": [
+      "Grills",
+      "Seaside"
+    ]
+  },
+  {
+    "rank": 71,
+    "name": "Chez Gaby au Ritrovo",
+    "nameAr": "شيه جابي",
+    "meta": "Italian · Raml Station, Alexandria",
+    "description": "Old Alexandrian pizzeria near Raml Station.",
+    "rating": 7.8,
+    "votes": 4191,
+    "tags": [
+      "Pizza",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 72,
+    "name": "Sofra",
+    "nameAr": "سفرة",
+    "meta": "Egyptian · Luxor City, Luxor",
+    "description": "Restaurant in a 1930s house serving traditional Egyptian cuisine.",
+    "rating": 7.8,
+    "votes": 2595,
+    "tags": [
+      "Egyptian",
+      "Rooftop"
+    ]
+  },
+  {
+    "rank": 73,
+    "name": "El Masry",
+    "nameAr": "المصري",
+    "meta": "Kofta & Grills · Aswan City, Aswan",
+    "description": "Long-running Aswan favourite for kofta, kebab and pigeon.",
+    "rating": 7.7,
+    "votes": 3896,
+    "tags": [
+      "Grills",
+      "Local"
+    ]
+  },
+  {
+    "rank": 74,
+    "name": "1886 Restaurant",
+    "nameAr": "مطعم 1886",
+    "meta": "French · Luxor City, Luxor",
+    "description": "Formal dining room at the historic Winter Palace hotel.",
+    "rating": 7.7,
+    "votes": 1916,
+    "tags": [
+      "Fine Dining",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 75,
+    "name": "1902 Restaurant",
+    "nameAr": "مطعم 1902",
+    "meta": "Fine Dining · Aswan City, Aswan",
+    "description": "Grand Moorish dining hall at the Old Cataract hotel.",
+    "rating": 7.7,
+    "votes": 3131,
+    "tags": [
+      "Fine Dining",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 76,
+    "name": "139 Pavilion",
+    "nameAr": "139 بافيليون",
+    "meta": "International · Pyramids, Giza",
+    "description": "Mena House terrace restaurant overlooking the Great Pyramid.",
+    "rating": 7.7,
+    "votes": 4059,
+    "tags": [
+      "Pyramid View",
+      "Hotel"
+    ]
+  },
+  {
+    "rank": 77,
+    "name": "Farsha Café",
+    "nameAr": "فرشة",
+    "meta": "Café & Lounge · Hadaba, Sharm El Sheikh",
+    "description": "Cliffside Bedouin-style lounge overlooking the Red Sea.",
+    "rating": 7.6,
+    "votes": 2422,
+    "tags": [
+      "Lounge",
+      "Sea View"
+    ]
+  },
+  {
+    "rank": 78,
+    "name": "Star Fish",
+    "nameAr": "ستار فيش",
+    "meta": "Seafood · El Dahar, Hurghada",
+    "description": "Popular Hurghada seafood restaurant with good-value fish platters.",
+    "rating": 7.6,
+    "votes": 3178,
+    "tags": [
+      "Seafood",
+      "Red Sea"
+    ]
+  },
+  {
+    "rank": 79,
+    "name": "Barry's",
+    "nameAr": "باريز",
+    "meta": "Egyptian · Nazlet El Samman, Giza",
+    "description": "Rooftop restaurant with a close-up view of the pyramids.",
+    "rating": 7.6,
+    "votes": 2937,
+    "tags": [
+      "Pyramid View",
+      "Rooftop"
+    ]
+  },
+  {
+    "rank": 80,
+    "name": "Willy's Kitchen",
+    "nameAr": "ويليز كيتشن",
+    "meta": "International · Cairo",
+    "description": "Casual Egyptian chain known for burgers and comfort food.",
+    "rating": 7.5,
+    "votes": 2302,
+    "tags": [
+      "Casual",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 81,
+    "name": "Mori Sushi",
+    "nameAr": "موري سوشي",
+    "meta": "Japanese · Cairo",
+    "description": "Egyptian sushi chain with branches across Cairo.",
+    "rating": 7.5,
+    "votes": 2469,
+    "tags": [
+      "Sushi",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 82,
+    "name": "Cilantro",
+    "nameAr": "سيلانترو",
+    "meta": "Café · Cairo",
+    "description": "Egypt's homegrown coffee-shop chain serving sandwiches and drinks.",
+    "rating": 7.5,
+    "votes": 2891,
+    "tags": [
+      "Café",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 83,
+    "name": "El Gahsh",
+    "nameAr": "الجحش",
+    "meta": "Foul & Falafel · Sayeda Zeinab, Cairo",
+    "description": "Famous Sayeda Zeinab street-food stop for foul and falafel.",
+    "rating": 7.5,
+    "votes": 2221,
+    "tags": [
+      "Breakfast",
+      "Street Food"
+    ]
+  },
+  {
+    "rank": 84,
+    "name": "Sachi",
+    "nameAr": "ساتشي",
+    "meta": "Japanese · Heliopolis, Cairo",
+    "description": "Upscale Asian-fusion restaurant popular for sushi and sharing plates.",
+    "rating": 7.4,
+    "votes": 2565,
+    "tags": [
+      "Asian",
+      "Fine Dining"
+    ]
+  },
+  {
+    "rank": 85,
+    "name": "Nubian House",
+    "nameAr": "البيت النوبي",
+    "meta": "Nubian · Aswan City, Aswan",
+    "description": "Terrace restaurant above the First Cataract serving Nubian dishes.",
+    "rating": 7.4,
+    "votes": 1601,
+    "tags": [
+      "Nubian",
+      "Nile View"
+    ]
+  },
+  {
+    "rank": 86,
+    "name": "Ali Baba Cafeteria",
+    "nameAr": "كافيتريا علي بابا",
+    "meta": "Café · Tahrir Square, Cairo",
+    "description": "Small Tahrir café where Naguib Mahfouz famously took his morning coffee.",
+    "rating": 7.4,
+    "votes": 2453,
+    "tags": [
+      "Café",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 87,
+    "name": "Samakmak",
+    "nameAr": "سمكمك",
+    "meta": "Seafood · Bahary, Alexandria",
+    "description": "Bahary seafood restaurant famed for its crab and shrimp tagines.",
+    "rating": 7.4,
+    "votes": 3239,
+    "tags": [
+      "Seafood",
+      "Alexandria"
+    ]
+  },
+  {
+    "rank": 88,
+    "name": "Brazilian Coffee Stores",
+    "nameAr": "البرازيلي",
+    "meta": "Café · Raml Station, Alexandria",
+    "description": "Historic Alexandrian coffee house roasting beans since 1929.",
+    "rating": 7.3,
+    "votes": 1368,
+    "tags": [
+      "Café",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 89,
+    "name": "Fares Seafood",
+    "nameAr": "فارس للمأكولات البحرية",
+    "meta": "Seafood · Old Market, Sharm El Sheikh",
+    "description": "Well-known Old Market seafood house with fresh daily catch.",
+    "rating": 7.3,
+    "votes": 1870,
+    "tags": [
+      "Seafood",
+      "Red Sea"
+    ]
+  },
+  {
+    "rank": 90,
+    "name": "El Fanar",
+    "nameAr": "الفنار",
+    "meta": "Italian · Ras Um Sid, Sharm El Sheikh",
+    "description": "Seaside restaurant by the Ras Um Sid lighthouse.",
+    "rating": 7.3,
+    "votes": 1895,
+    "tags": [
+      "Italian",
+      "Sea View"
+    ]
+  },
+  {
+    "rank": 91,
+    "name": "King Chicken",
+    "nameAr": "كينج تشيكن",
+    "meta": "Grills · Masbat, Dahab",
+    "description": "No-frills Dahab favourite for budget grilled chicken.",
+    "rating": 7.2,
+    "votes": 1510,
+    "tags": [
+      "Grills",
+      "Budget"
+    ]
+  },
+  {
+    "rank": 92,
+    "name": "El Halaka",
+    "nameAr": "الحلقة",
+    "meta": "Seafood · El Dahar, Hurghada",
+    "description": "Local seafood spot by Hurghada's harbour.",
+    "rating": 7.2,
+    "votes": 1188,
+    "tags": [
+      "Seafood",
+      "Local"
+    ]
+  },
+  {
+    "rank": 93,
+    "name": "Abou Ammar El Soury",
+    "nameAr": "أبو عمار السوري",
+    "meta": "Syrian · Cairo",
+    "description": "Syrian chain popular for shawarma and fatteh.",
+    "rating": 7.2,
+    "votes": 1301,
+    "tags": [
+      "Syrian",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 94,
+    "name": "Abou Ramy",
+    "nameAr": "أبو رامي",
+    "meta": "Offal & Grills · Sayeda Zeinab, Cairo",
+    "description": "Late-night grill famous for offal and kofta.",
+    "rating": 7.2,
+    "votes": 1391,
+    "tags": [
+      "Offal",
+      "Street Food"
+    ]
+  },
+  {
+    "rank": 95,
+    "name": "Al-Sahaby Lane Rooftop",
+    "nameAr": "سطح الصحابي لين",
+    "meta": "Egyptian · Luxor City, Luxor",
+    "description": "Rooftop restaurant near Luxor Temple with views of the Nile.",
+    "rating": 7.1,
+    "votes": 1751,
+    "tags": [
+      "Rooftop",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 96,
+    "name": "Hadramout Hamza",
+    "nameAr": "حضرموت حمزة",
+    "meta": "Yemeni · Mohandessin, Giza",
+    "description": "Yemeni restaurant serving mandi and haneeth rice dishes.",
+    "rating": 7.1,
+    "votes": 507,
+    "tags": [
+      "Yemeni",
+      "Rice"
+    ]
+  },
+  {
+    "rank": 97,
+    "name": "The Tap",
+    "nameAr": "ذا تاب",
+    "meta": "Pub Food · Maadi, Cairo",
+    "description": "Sports bar and restaurant with branches in Maadi and Zamalek.",
+    "rating": 7.1,
+    "votes": 896,
+    "tags": [
+      "Pub",
+      "Casual"
+    ]
+  },
+  {
+    "rank": 98,
+    "name": "Egyptian Pancake House",
+    "nameAr": "بيت الفطير المصري",
+    "meta": "Feteer · Al-Azhar, Cairo",
+    "description": "Small spot opposite Al-Azhar serving sweet and savoury feteer.",
+    "rating": 7.1,
+    "votes": 2040,
+    "tags": [
+      "Feteer",
+      "Islamic Cairo"
+    ]
+  },
+  {
+    "rank": 99,
+    "name": "El Malky",
+    "nameAr": "المالكي",
+    "meta": "Desserts · Cairo",
+    "description": "Egyptian dessert chain known for rice pudding and om ali.",
+    "rating": 7,
+    "votes": 1352,
+    "tags": [
+      "Desserts",
+      "Chain"
+    ]
+  },
+  {
+    "rank": 100,
+    "name": "Zahret El Bustan",
+    "nameAr": "زهرة البستان",
+    "meta": "Café · Downtown, Cairo",
+    "description": "Downtown café near Talaat Harb, a classic meeting place for writers.",
+    "rating": 7,
+    "votes": 1659,
+    "tags": [
+      "Café",
+      "Downtown"
+    ]
+  }
+]

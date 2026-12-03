@@ -1,0 +1,1302 @@
+[
+  {
+    "rank": 1,
+    "name": "El Fishawy Café",
+    "nameAr": "قهوة الفيشاوي",
+    "meta": "Historic Coffeehouse · Khan el-Khalili, Cairo",
+    "description": "Mirrored coffeehouse in Khan el-Khalili said to have served tea, coffee and shisha for over 200 years.",
+    "rating": 9.7,
+    "votes": 8915,
+    "tags": [
+      "Historic",
+      "Ahwa"
+    ]
+  },
+  {
+    "rank": 2,
+    "name": "Café Riche",
+    "nameAr": "مقهى ريش",
+    "meta": "Historic Café · Downtown, Cairo",
+    "description": "Downtown café founded in 1908, a legendary gathering spot for writers, artists and activists.",
+    "rating": 9.7,
+    "votes": 8748,
+    "tags": [
+      "Historic",
+      "Literary"
+    ]
+  },
+  {
+    "rank": 3,
+    "name": "Cilantro",
+    "nameAr": "سيلانترو",
+    "meta": "Coffee Chain · Nationwide, Egypt",
+    "description": "Egypt's best-known homegrown coffee chain, loved for sandwiches, desserts and study-friendly branches.",
+    "rating": 9.6,
+    "votes": 9000,
+    "tags": [
+      "Chain",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 4,
+    "name": "Groppi",
+    "nameAr": "جروبي",
+    "meta": "Historic Tearoom · Talaat Harb Square, Cairo",
+    "description": "Swiss-founded patisserie and tearoom, a Downtown landmark on Talaat Harb Square since 1925.",
+    "rating": 9.6,
+    "votes": 8838,
+    "tags": [
+      "Historic",
+      "Patisserie"
+    ]
+  },
+  {
+    "rank": 5,
+    "name": "Costa Coffee",
+    "nameAr": "كوستا كافيه",
+    "meta": "Coffee Chain · Nationwide, Egypt",
+    "description": "British coffee chain with one of the largest café networks across Egypt's cities and malls.",
+    "rating": 9.6,
+    "votes": 8834,
+    "tags": [
+      "Chain",
+      "International"
+    ]
+  },
+  {
+    "rank": 6,
+    "name": "Starbucks",
+    "nameAr": "ستاربكس",
+    "meta": "Coffee Chain · Nationwide, Egypt",
+    "description": "Global coffee giant operating many Egyptian stores through franchise partner Alshaya.",
+    "rating": 9.6,
+    "votes": 8665,
+    "tags": [
+      "Chain",
+      "International"
+    ]
+  },
+  {
+    "rank": 7,
+    "name": "Zahret El Bustan",
+    "nameAr": "مقهى زهرة البستان",
+    "meta": "Historic Ahwa · Downtown, Cairo",
+    "description": "Classic Downtown ahwa behind Café Riche, long a haunt of poets, novelists and intellectuals.",
+    "rating": 9.5,
+    "votes": 8350,
+    "tags": [
+      "Historic",
+      "Ahwa"
+    ]
+  },
+  {
+    "rank": 8,
+    "name": "Trianon",
+    "nameAr": "تريانون",
+    "meta": "Historic Café · Raml Station, Alexandria",
+    "description": "Art Deco café and patisserie at Raml Station, an Alexandrian institution since the early 1900s.",
+    "rating": 9.5,
+    "votes": 7753,
+    "tags": [
+      "Historic",
+      "Alexandria"
+    ]
+  },
+  {
+    "rank": 9,
+    "name": "Brazilian Coffee Stores",
+    "nameAr": "البن البرازيلي",
+    "meta": "Historic Coffee Roaster · Downtown, Alexandria",
+    "description": "Alexandria coffee roaster and stand-up café founded in 1929, famed for fresh-ground beans.",
+    "rating": 9.5,
+    "votes": 7529,
+    "tags": [
+      "Historic",
+      "Roaster"
+    ]
+  },
+  {
+    "rank": 10,
+    "name": "Espresso Lab",
+    "nameAr": "إسبريسو لاب",
+    "meta": "Specialty Coffee · Cairo",
+    "description": "Egyptian specialty coffee roaster and café brand serving single-origin espresso and filter brews.",
+    "rating": 9.5,
+    "votes": 7697,
+    "tags": [
+      "Specialty",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 11,
+    "name": "Délices",
+    "nameAr": "ديليس",
+    "meta": "Historic Patisserie · Saad Zaghloul, Alexandria",
+    "description": "Greek-founded patisserie and tearoom near Raml Station, serving Alexandrians since 1922.",
+    "rating": 9.4,
+    "votes": 7702,
+    "tags": [
+      "Historic",
+      "Patisserie"
+    ]
+  },
+  {
+    "rank": 12,
+    "name": "Athineos",
+    "nameAr": "أثينيوس",
+    "meta": "Historic Café · Raml Station, Alexandria",
+    "description": "Greek-era café-restaurant facing Raml Station, a relic of cosmopolitan Alexandria.",
+    "rating": 9.4,
+    "votes": 8616,
+    "tags": [
+      "Historic",
+      "Alexandria"
+    ]
+  },
+  {
+    "rank": 13,
+    "name": "Beano's Café",
+    "nameAr": "بينوز كافيه",
+    "meta": "Coffee Chain · Nationwide, Egypt",
+    "description": "Egyptian café chain known for cozy branches, cakes, sandwiches and hot drinks.",
+    "rating": 9.4,
+    "votes": 8135,
+    "tags": [
+      "Chain",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 14,
+    "name": "Naguib Mahfouz Café",
+    "nameAr": "مقهى نجيب محفوظ",
+    "meta": "Café-Restaurant · Khan el-Khalili, Cairo",
+    "description": "Ornate Khan el-Khalili café-restaurant named after Egypt's Nobel-winning novelist.",
+    "rating": 9.3,
+    "votes": 8000,
+    "tags": [
+      "Historic",
+      "Restaurant"
+    ]
+  },
+  {
+    "rank": 15,
+    "name": "The Coffee Bean & Tea Leaf",
+    "nameAr": "كوفي بين آند تي ليف",
+    "meta": "Coffee Chain · Nationwide, Egypt",
+    "description": "California-born chain famed for its Ice Blended drinks, with branches across Cairo and beyond.",
+    "rating": 9.3,
+    "votes": 7487,
+    "tags": [
+      "Chain",
+      "International"
+    ]
+  },
+  {
+    "rank": 16,
+    "name": "Tim Hortons",
+    "nameAr": "تيم هورتنز",
+    "meta": "Coffee Chain · Nationwide, Egypt",
+    "description": "Canadian chain known for Timbits and Iced Capps, expanding fast across Egypt in recent years.",
+    "rating": 9.3,
+    "votes": 7259,
+    "tags": [
+      "Chain",
+      "International"
+    ]
+  },
+  {
+    "rank": 17,
+    "name": "Caribou Coffee",
+    "nameAr": "كاريبو كوفي",
+    "meta": "Coffee Chain · Cairo & Alexandria",
+    "description": "Minnesota-born coffee chain with lodge-style branches in Cairo and Alexandria.",
+    "rating": 9.3,
+    "votes": 6966,
+    "tags": [
+      "Chain",
+      "International"
+    ]
+  },
+  {
+    "rank": 18,
+    "name": "Abu Auf",
+    "nameAr": "أبو عوف",
+    "meta": "Coffee Roaster & Café · Nationwide, Egypt",
+    "description": "Egyptian nuts and coffee roaster whose cafés serve Turkish coffee, specialty drinks and snacks.",
+    "rating": 9.2,
+    "votes": 7999,
+    "tags": [
+      "Egyptian",
+      "Roaster"
+    ]
+  },
+  {
+    "rank": 19,
+    "name": "Dunkin'",
+    "nameAr": "دانكن",
+    "meta": "Coffee & Doughnut Chain · Nationwide, Egypt",
+    "description": "Doughnut and coffee chain with a long-running presence across Egyptian cities.",
+    "rating": 9.2,
+    "votes": 7850,
+    "tags": [
+      "Chain",
+      "Doughnuts"
+    ]
+  },
+  {
+    "rank": 20,
+    "name": "% Arabica",
+    "nameAr": "أرابيكا",
+    "meta": "Specialty Coffee · Cairo",
+    "description": "Kyoto-born specialty coffee brand with minimalist cafés in Cairo.",
+    "rating": 9.2,
+    "votes": 7756,
+    "tags": [
+      "Specialty",
+      "International"
+    ]
+  },
+  {
+    "rank": 21,
+    "name": "Bon Appétit Café",
+    "nameAr": "بون أبيتي",
+    "meta": "Bakery Café Chain · Cairo",
+    "description": "Egyptian bakery-café chain serving pastries, sandwiches and coffee.",
+    "rating": 9.2,
+    "votes": 7132,
+    "tags": [
+      "Chain",
+      "Bakery"
+    ]
+  },
+  {
+    "rank": 22,
+    "name": "Brew & Chew",
+    "nameAr": "برو آند تشو",
+    "meta": "Coffee Chain · Cairo",
+    "description": "Egyptian coffee chain known for affordable specialty drinks and quick bites.",
+    "rating": 9.1,
+    "votes": 6814,
+    "tags": [
+      "Chain",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 23,
+    "name": "Cafe Supreme",
+    "nameAr": "كافيه سوبريم",
+    "meta": "Coffee Chain · Cairo",
+    "description": "Egyptian café chain offering coffee, breakfasts and desserts in Cairo neighborhoods.",
+    "rating": 9.1,
+    "votes": 7518,
+    "tags": [
+      "Chain",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 24,
+    "name": "Simonds",
+    "nameAr": "سيموندس",
+    "meta": "Historic Café · Zamalek, Cairo",
+    "description": "Old Zamalek café on 26th of July Street, serving espresso and croissants for generations.",
+    "rating": 9.1,
+    "votes": 6324,
+    "tags": [
+      "Historic",
+      "Zamalek"
+    ]
+  },
+  {
+    "rank": 25,
+    "name": "El Horreya Café",
+    "nameAr": "مقهى الحرية",
+    "meta": "Historic Café-Bar · Bab El Louq, Cairo",
+    "description": "Old-school high-ceilinged café-bar in Bab El Louq, famous for chess players and cold Stella.",
+    "rating": 9,
+    "votes": 7253,
+    "tags": [
+      "Historic",
+      "Bar"
+    ]
+  },
+  {
+    "rank": 26,
+    "name": "Sofianopoulo Coffee Store",
+    "nameAr": "محمصة سوفيانوبولو",
+    "meta": "Historic Coffee Roaster · Downtown, Alexandria",
+    "description": "Vintage Alexandria coffee store known for its antique roasting machines and fresh-ground beans.",
+    "rating": 9,
+    "votes": 7448,
+    "tags": [
+      "Historic",
+      "Roaster"
+    ]
+  },
+  {
+    "rank": 27,
+    "name": "Elite",
+    "nameAr": "إيليت",
+    "meta": "Historic Café-Restaurant · Downtown, Alexandria",
+    "description": "Mid-century Alexandria café-restaurant, long a favorite of artists, writers and expatriates.",
+    "rating": 9,
+    "votes": 7147,
+    "tags": [
+      "Historic",
+      "Alexandria"
+    ]
+  },
+  {
+    "rank": 28,
+    "name": "Paul",
+    "nameAr": "بول",
+    "meta": "Bakery Café Chain · Cairo",
+    "description": "French bakery-café chain popular in Cairo for brunch, pastries and coffee.",
+    "rating": 9,
+    "votes": 6101,
+    "tags": [
+      "Bakery",
+      "Brunch"
+    ]
+  },
+  {
+    "rank": 29,
+    "name": "Old Cataract Terrace",
+    "nameAr": "تراس أولد كتراكت",
+    "meta": "Hotel Terrace Café · Aswan",
+    "description": "Famed terrace of the Old Cataract hotel, renowned for afternoon tea over the Nile at sunset.",
+    "rating": 8.9,
+    "votes": 6332,
+    "tags": [
+      "Historic",
+      "Nile View"
+    ]
+  },
+  {
+    "rank": 30,
+    "name": "Left Bank",
+    "nameAr": "ليفت بانك",
+    "meta": "Café-Restaurant · Zamalek, Cairo",
+    "description": "Nile-front Zamalek café-restaurant popular for breakfast and sunset drinks.",
+    "rating": 8.9,
+    "votes": 6689,
+    "tags": [
+      "Nile View",
+      "Brunch"
+    ]
+  },
+  {
+    "rank": 31,
+    "name": "Maison Kayser",
+    "nameAr": "ميزون كايزر",
+    "meta": "Bakery Café · Cairo",
+    "description": "Parisian artisan bakery-café serving breads, viennoiseries and coffee in Cairo.",
+    "rating": 8.9,
+    "votes": 5778,
+    "tags": [
+      "Bakery",
+      "French"
+    ]
+  },
+  {
+    "rank": 32,
+    "name": "Sequoia",
+    "nameAr": "سيكويا",
+    "meta": "Lounge Café · Zamalek, Cairo",
+    "description": "Open-air Nile-side lounge at Zamalek's northern tip, known for shisha and river views.",
+    "rating": 8.9,
+    "votes": 5997,
+    "tags": [
+      "Nile View",
+      "Shisha"
+    ]
+  },
+  {
+    "rank": 33,
+    "name": "Lucille's",
+    "nameAr": "لوسيلز",
+    "meta": "Diner Café · Maadi, Cairo",
+    "description": "American-style Maadi diner famed for burgers, big breakfasts and milkshakes.",
+    "rating": 8.8,
+    "votes": 6247,
+    "tags": [
+      "Brunch",
+      "Diner"
+    ]
+  },
+  {
+    "rank": 34,
+    "name": "La Poire",
+    "nameAr": "لابوار",
+    "meta": "Patisserie Café Chain · Cairo",
+    "description": "Egyptian patisserie chain famous for cakes and gateaux, with café corners in many branches.",
+    "rating": 8.8,
+    "votes": 6536,
+    "tags": [
+      "Patisserie",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 35,
+    "name": "Eish + Malh",
+    "nameAr": "عيش وملح",
+    "meta": "Café-Restaurant · Downtown, Cairo",
+    "description": "Italian-leaning café-restaurant in a restored Downtown Cairo building.",
+    "rating": 8.8,
+    "votes": 5760,
+    "tags": [
+      "Downtown",
+      "Italian"
+    ]
+  },
+  {
+    "rank": 36,
+    "name": "Mandarine Koueider",
+    "nameAr": "مندرين قويدر",
+    "meta": "Patisserie & Ice Cream · Zamalek, Cairo",
+    "description": "Zamalek patisserie and ice-cream parlor famed for gelato and Oriental sweets.",
+    "rating": 8.7,
+    "votes": 6023,
+    "tags": [
+      "Patisserie",
+      "Ice Cream"
+    ]
+  },
+  {
+    "rank": 37,
+    "name": "TBS – The Bakery Shop",
+    "nameAr": "تي بي إس",
+    "meta": "Bakery Café Chain · Cairo",
+    "description": "Egyptian bakery-café chain known for breads, pastries, sandwiches and coffee.",
+    "rating": 8.7,
+    "votes": 5224,
+    "tags": [
+      "Bakery",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 38,
+    "name": "Garden Promenade Café",
+    "nameAr": "جاردن بروميناد كافيه",
+    "meta": "Hotel Garden Café · Zamalek, Cairo",
+    "description": "Leafy garden café on the grounds of the Cairo Marriott's 19th-century palace.",
+    "rating": 8.7,
+    "votes": 5948,
+    "tags": [
+      "Garden",
+      "Historic"
+    ]
+  },
+  {
+    "rank": 39,
+    "name": "Cinnabon",
+    "nameAr": "سينابون",
+    "meta": "Bakery Café Chain · Nationwide, Egypt",
+    "description": "Cinnamon-roll specialist whose Egyptian branches double as popular coffee stops.",
+    "rating": 8.7,
+    "votes": 5837,
+    "tags": [
+      "Chain",
+      "Dessert"
+    ]
+  },
+  {
+    "rank": 40,
+    "name": "Diwan Bookstore Café",
+    "nameAr": "كافيه مكتبة ديوان",
+    "meta": "Bookstore Café · Zamalek, Cairo",
+    "description": "Café inside the well-loved Diwan bookstore on 26th of July Street.",
+    "rating": 8.6,
+    "votes": 5892,
+    "tags": [
+      "Books",
+      "Zamalek"
+    ]
+  },
+  {
+    "rank": 41,
+    "name": "Sale Sucré",
+    "nameAr": "سال سكريه",
+    "meta": "Crêperie Café · Zamalek, Cairo",
+    "description": "French-style crêperie and café in Zamalek, popular for sweet and savory crêpes.",
+    "rating": 8.6,
+    "votes": 5883,
+    "tags": [
+      "French",
+      "Zamalek"
+    ]
+  },
+  {
+    "rank": 42,
+    "name": "Farsha Café",
+    "nameAr": "فرشة كافيه",
+    "meta": "Lounge Café · Sharm El Sheikh",
+    "description": "Bohemian cliffside café-lounge in Sharm El Sheikh with cushions, lanterns and sea views.",
+    "rating": 8.6,
+    "votes": 6015,
+    "tags": [
+      "Sea View",
+      "Lounge"
+    ]
+  },
+  {
+    "rank": 43,
+    "name": "Sufi Bookstore & Café",
+    "nameAr": "مكتبة وكافيه صوفي",
+    "meta": "Bookstore Café · Zamalek, Cairo",
+    "description": "Zamalek bookstore café mixing second-hand books, coffee and cultural events.",
+    "rating": 8.6,
+    "votes": 5878,
+    "tags": [
+      "Books",
+      "Culture"
+    ]
+  },
+  {
+    "rank": 44,
+    "name": "Room Art Space & Café",
+    "nameAr": "روم آرت سبيس",
+    "meta": "Arts Café · Garden City, Cairo",
+    "description": "Garden City arts venue and café hosting concerts, exhibitions and workshops.",
+    "rating": 8.5,
+    "votes": 4982,
+    "tags": [
+      "Arts",
+      "Live Music"
+    ]
+  },
+  {
+    "rank": 45,
+    "name": "Ralph's German Bakery",
+    "nameAr": "رالفز جيرمان بيكري",
+    "meta": "Bakery Café · Dahab, South Sinai",
+    "description": "Dahab bakery-café loved for its coffee, croissants and Red Sea breakfasts.",
+    "rating": 8.5,
+    "votes": 5750,
+    "tags": [
+      "Bakery",
+      "Dahab"
+    ]
+  },
+  {
+    "rank": 46,
+    "name": "Vinous Patisserie",
+    "nameAr": "حلواني فينوس",
+    "meta": "Historic Patisserie · Downtown, Alexandria",
+    "description": "Old-world Alexandria patisserie and café known for its pastries and tea service.",
+    "rating": 8.5,
+    "votes": 5099,
+    "tags": [
+      "Historic",
+      "Patisserie"
+    ]
+  },
+  {
+    "rank": 47,
+    "name": "Al-Tugareya Café",
+    "nameAr": "القهوة التجارية",
+    "meta": "Historic Ahwa · Mansheya, Alexandria",
+    "description": "Century-old Mansheya coffeehouse, a meeting place for Alexandrian writers and intellectuals.",
+    "rating": 8.4,
+    "votes": 5705,
+    "tags": [
+      "Historic",
+      "Ahwa"
+    ]
+  },
+  {
+    "rank": 48,
+    "name": "Café Ali Baba",
+    "nameAr": "مقهى علي بابا",
+    "meta": "Historic Ahwa · Tahrir Square, Cairo",
+    "description": "Small Tahrir Square café where Naguib Mahfouz famously took his morning coffee.",
+    "rating": 8.4,
+    "votes": 4535,
+    "tags": [
+      "Historic",
+      "Literary"
+    ]
+  },
+  {
+    "rank": 49,
+    "name": "Lakeside Café",
+    "nameAr": "ليك سايد كافيه",
+    "meta": "Park Café · Al-Azhar Park, Cairo",
+    "description": "Lakeside café in Al-Azhar Park with views over the domes and minarets of Islamic Cairo.",
+    "rating": 8.4,
+    "votes": 5445,
+    "tags": [
+      "Park",
+      "Views"
+    ]
+  },
+  {
+    "rank": 50,
+    "name": "Citadel View",
+    "nameAr": "سيتاديل فيو",
+    "meta": "Café-Restaurant · Al-Azhar Park, Cairo",
+    "description": "Al-Azhar Park café-restaurant whose terraces overlook the Citadel of Saladin.",
+    "rating": 8.4,
+    "votes": 4586,
+    "tags": [
+      "Park",
+      "Views"
+    ]
+  },
+  {
+    "rank": 51,
+    "name": "Sofra",
+    "nameAr": "سفرة",
+    "meta": "Café-Restaurant · Luxor",
+    "description": "Luxor café-restaurant in a 1930s house serving Egyptian dishes, mint tea and fresh juices.",
+    "rating": 8.3,
+    "votes": 4125,
+    "tags": [
+      "Egyptian",
+      "Luxor"
+    ]
+  },
+  {
+    "rank": 52,
+    "name": "Coffeeshop Company",
+    "nameAr": "كوفي شوب كومباني",
+    "meta": "Coffee Chain · Cairo",
+    "description": "Austrian coffeehouse chain bringing Viennese-style cafés to Egypt.",
+    "rating": 8.3,
+    "votes": 4704,
+    "tags": [
+      "Chain",
+      "International"
+    ]
+  },
+  {
+    "rank": 53,
+    "name": "Tchibo",
+    "nameAr": "تشيبو",
+    "meta": "Coffee Brand Café · Cairo",
+    "description": "German coffee brand with cafés and retail coffee stores in Egypt.",
+    "rating": 8.3,
+    "votes": 3976,
+    "tags": [
+      "Chain",
+      "Roaster"
+    ]
+  },
+  {
+    "rank": 54,
+    "name": "Le Pain Quotidien",
+    "nameAr": "لو بان كوتيديان",
+    "meta": "Bakery Café · Cairo",
+    "description": "Belgian communal-table bakery-café serving organic breads, tartines and coffee.",
+    "rating": 8.3,
+    "votes": 4076,
+    "tags": [
+      "Bakery",
+      "Brunch"
+    ]
+  },
+  {
+    "rank": 55,
+    "name": "Nola Cupcakes",
+    "nameAr": "نولا كب كيكس",
+    "meta": "Bakery Café · Cairo",
+    "description": "Egyptian cupcake bakery-café with colorful branches across Cairo.",
+    "rating": 8.2,
+    "votes": 5092,
+    "tags": [
+      "Dessert",
+      "Egyptian"
+    ]
+  },
+  {
+    "rank": 56,
+    "name": "Crave",
+    "nameAr": "كريف",
+    "meta": "Café-Restaurant · Zamalek, Cairo",
+    "description": "Zamalek café-restaurant popular for brunch, pasta and indulgent desserts.",
+    "rating": 8.2,
+    "votes": 4037,
+    "tags": [
+      "Brunch",
+      "Zamalek"
+    ]
+  },
+  {
+    "rank": 57,
+    "name": "Pottery Café",
+    "nameAr": "بوتري كافيه",
+    "meta": "Café-Restaurant Chain · Cairo",
+    "description": "Egyptian café-restaurant chain popular for breakfast, comfort food and coffee.",
+    "rating": 8.2,
+    "votes": 4076,
+    "tags": [
+      "Chain",
+      "Brunch"
+    ]
+  },
+  {
+    "rank": 58,
+    "name": "Cilantro – Zamalek",
+    "nameAr": "سيلانترو – الزمالك",
+    "meta": "Coffee Chain Branch · Zamalek, Cairo",
+    "description": "Busy Zamalek branch of the homegrown chain, a long-time hangout for students and freelancers.",
+    "rating": 8.1,
+    "votes": 4400,
+    "tags": [
+      "Chain",
+      "Zamalek"
+    ]
+  },
+  {
+    "rank": 59,
+    "name": "Costa Coffee – City Stars",
+    "nameAr": "كوستا كافيه – سيتي ستارز",
+    "meta": "Coffee Chain Branch · Nasr City, Cairo",
+    "description": "Costa branch inside City Stars, one of Cairo's busiest shopping malls.",
+    "rating": 8.1,
+    "votes": 4486,
+    "tags": [
+      "Chain",
+      "Mall"
+    ]
+  },
+  {
+    "rank": 60,
+    "name": "Starbucks – Mall of Arabia",
+    "nameAr": "ستاربكس – مول العرب",
+    "meta": "Coffee Chain Branch · 6th of October, Giza",
+    "description": "Starbucks outlet in Mall of Arabia, a go-to stop for West Cairo shoppers.",
+    "rating": 8.1,
+    "votes": 4199,
+    "tags": [
+      "Chain",
+      "Mall"
+    ]
+  },
+  {
+    "rank": 61,
+    "name": "Cilantro – Mohandessin",
+    "nameAr": "سيلانترو – المهندسين",
+    "meta": "Coffee Chain Branch · Mohandessin, Giza",
+    "description": "Popular Mohandessin Cilantro branch packed with laptops and study groups.",
+    "rating": 8.1,
+    "votes": 4430,
+    "tags": [
+      "Chain",
+      "Study Spot"
+    ]
+  },
+  {
+    "rank": 62,
+    "name": "Costa Coffee – Cairo Festival City",
+    "nameAr": "كوستا كافيه – كايرو فستيفال سيتي",
+    "meta": "Coffee Chain Branch · New Cairo, Cairo",
+    "description": "Costa café in Cairo Festival City Mall, busy with families and shoppers.",
+    "rating": 8,
+    "votes": 4071,
+    "tags": [
+      "Chain",
+      "Mall"
+    ]
+  },
+  {
+    "rank": 63,
+    "name": "Starbucks – City Stars",
+    "nameAr": "ستاربكس – سيتي ستارز",
+    "meta": "Coffee Chain Branch · Nasr City, Cairo",
+    "description": "Starbucks branch inside City Stars mall in Nasr City.",
+    "rating": 8,
+    "votes": 4008,
+    "tags": [
+      "Chain",
+      "Mall"
+    ]
+  },
+  {
+    "rank": 64,
+    "name": "Beano's – Heliopolis",
+    "nameAr": "بينوز – مصر الجديدة",
+    "meta": "Coffee Chain Branch · Heliopolis, Cairo",
+    "description": "Heliopolis branch of Beano's, a neighborhood favorite for coffee and cake.",
+    "rating": 8,
+    "votes": 3184,
+    "tags": [
+      "Chain",
+      "Heliopolis"
+    ]
+  },
+  {
+    "rank": 65,
+    "name": "Cilantro – Heliopolis",
+    "nameAr": "سيلانترو – مصر الجديدة",
+    "meta": "Coffee Chain Branch · Heliopolis, Cairo",
+    "description": "Heliopolis Cilantro branch serving the district with coffee, sandwiches and desserts.",
+    "rating": 8,
+    "votes": 3357,
+    "tags": [
+      "Chain",
+      "Heliopolis"
+    ]
+  },
+  {
+    "rank": 66,
+    "name": "Costa Coffee – Mall of Egypt",
+    "nameAr": "كوستا كافيه – مول مصر",
+    "meta": "Coffee Chain Branch · 6th of October, Giza",
+    "description": "Costa outlet in Mall of Egypt, home of the Ski Egypt indoor slope.",
+    "rating": 7.9,
+    "votes": 3012,
+    "tags": [
+      "Chain",
+      "Mall"
+    ]
+  },
+  {
+    "rank": 67,
+    "name": "Starbucks – Cairo Festival City",
+    "nameAr": "ستاربكس – كايرو فستيفال سيتي",
+    "meta": "Coffee Chain Branch · New Cairo, Cairo",
+    "description": "Starbucks branch in Cairo Festival City Mall, a New Cairo meeting point.",
+    "rating": 7.9,
+    "votes": 4080,
+    "tags": [
+      "Chain",
+      "Mall"
+    ]
+  },
+  {
+    "rank": 68,
+    "name": "The Coffee Bean & Tea Leaf – Maadi",
+    "nameAr": "كوفي بين – المعادي",
+    "meta": "Coffee Chain Branch · Maadi, Cairo",
+    "description": "Leafy Maadi branch of the Ice Blended specialist, popular with residents and expats.",
+    "rating": 7.9,
+    "votes": 4106,
+    "tags": [
+      "Chain",
+      "Maadi"
+    ]
+  },
+  {
+    "rank": 69,
+    "name": "Tim Hortons – New Cairo",
+    "nameAr": "تيم هورتنز – القاهرة الجديدة",
+    "meta": "Coffee Chain Branch · New Cairo, Cairo",
+    "description": "New Cairo Tim Hortons branch serving Iced Capps, donuts and Timbits.",
+    "rating": 7.8,
+    "votes": 2995,
+    "tags": [
+      "Chain",
+      "New Cairo"
+    ]
+  },
+  {
+    "rank": 70,
+    "name": "Espresso Lab – New Cairo",
+    "nameAr": "إسبريسو لاب – القاهرة الجديدة",
+    "meta": "Specialty Coffee Branch · New Cairo, Cairo",
+    "description": "New Cairo outpost of the Egyptian specialty roaster, serving pour-overs and espresso.",
+    "rating": 7.8,
+    "votes": 3720,
+    "tags": [
+      "Specialty",
+      "New Cairo"
+    ]
+  },
+  {
+    "rank": 71,
+    "name": "Cilantro – Maadi",
+    "nameAr": "سيلانترو – المعادي",
+    "meta": "Coffee Chain Branch · Maadi, Cairo",
+    "description": "Maadi branch of Cilantro, a neighborhood staple for coffee and quick lunches.",
+    "rating": 7.8,
+    "votes": 2810,
+    "tags": [
+      "Chain",
+      "Maadi"
+    ]
+  },
+  {
+    "rank": 72,
+    "name": "Costa Coffee – Zamalek",
+    "nameAr": "كوستا كافيه – الزمالك",
+    "meta": "Coffee Chain Branch · Zamalek, Cairo",
+    "description": "Zamalek Costa branch popular with students and island residents.",
+    "rating": 7.8,
+    "votes": 3011,
+    "tags": [
+      "Chain",
+      "Zamalek"
+    ]
+  },
+  {
+    "rank": 73,
+    "name": "Starbucks – City Centre Almaza",
+    "nameAr": "ستاربكس – سيتي سنتر ألماظة",
+    "meta": "Coffee Chain Branch · Heliopolis, Cairo",
+    "description": "Starbucks store in City Centre Almaza mall in east Cairo.",
+    "rating": 7.7,
+    "votes": 2441,
+    "tags": [
+      "Chain",
+      "Mall"
+    ]
+  },
+  {
+    "rank": 74,
+    "name": "% Arabica – New Cairo",
+    "nameAr": "أرابيكا – القاهرة الجديدة",
+    "meta": "Specialty Coffee Branch · New Cairo, Cairo",
+    "description": "Minimalist New Cairo branch of the Kyoto-born specialty coffee brand.",
+    "rating": 7.7,
+    "votes": 2296,
+    "tags": [
+      "Specialty",
+      "New Cairo"
+    ]
+  },
+  {
+    "rank": 75,
+    "name": "Beano's – Zamalek",
+    "nameAr": "بينوز – الزمالك",
+    "meta": "Coffee Chain Branch · Zamalek, Cairo",
+    "description": "Zamalek branch of Beano's, a cozy stop for coffee and dessert.",
+    "rating": 7.7,
+    "votes": 2386,
+    "tags": [
+      "Chain",
+      "Zamalek"
+    ]
+  },
+  {
+    "rank": 76,
+    "name": "Caribou Coffee – Heliopolis",
+    "nameAr": "كاريبو كوفي – مصر الجديدة",
+    "meta": "Coffee Chain Branch · Heliopolis, Cairo",
+    "description": "Heliopolis branch of Caribou, known for its mochas and lodge-style décor.",
+    "rating": 7.7,
+    "votes": 2598,
+    "tags": [
+      "Chain",
+      "Heliopolis"
+    ]
+  },
+  {
+    "rank": 77,
+    "name": "Tim Hortons – Sheikh Zayed",
+    "nameAr": "تيم هورتنز – الشيخ زايد",
+    "meta": "Coffee Chain Branch · Sheikh Zayed, Giza",
+    "description": "Sheikh Zayed Tim Hortons branch serving West Cairo with coffee and donuts.",
+    "rating": 7.6,
+    "votes": 2780,
+    "tags": [
+      "Chain",
+      "West Cairo"
+    ]
+  },
+  {
+    "rank": 78,
+    "name": "Cilantro – Downtown",
+    "nameAr": "سيلانترو – وسط البلد",
+    "meta": "Coffee Chain Branch · Downtown, Cairo",
+    "description": "Downtown Cilantro branch near Tahrir, long frequented by AUC students.",
+    "rating": 7.6,
+    "votes": 3332,
+    "tags": [
+      "Chain",
+      "Downtown"
+    ]
+  },
+  {
+    "rank": 79,
+    "name": "Costa Coffee – San Stefano",
+    "nameAr": "كوستا كافيه – سان ستيفانو",
+    "meta": "Coffee Chain Branch · San Stefano, Alexandria",
+    "description": "Costa café in San Stefano Grand Plaza, near the Alexandria Corniche.",
+    "rating": 7.6,
+    "votes": 2453,
+    "tags": [
+      "Chain",
+      "Alexandria"
+    ]
+  },
+  {
+    "rank": 80,
+    "name": "Starbucks – El Gouna",
+    "nameAr": "ستاربكس – الجونة",
+    "meta": "Coffee Chain Branch · El Gouna, Red Sea",
+    "description": "Starbucks in the Red Sea resort town of El Gouna, popular with holidaymakers.",
+    "rating": 7.5,
+    "votes": 2312,
+    "tags": [
+      "Chain",
+      "Red Sea"
+    ]
+  },
+  {
+    "rank": 81,
+    "name": "Abu Auf – Heliopolis",
+    "nameAr": "أبو عوف – مصر الجديدة",
+    "meta": "Coffee Roaster Branch · Heliopolis, Cairo",
+    "description": "Heliopolis Abu Auf store and café for Turkish coffee, nuts and healthy snacks.",
+    "rating": 7.5,
+    "votes": 2197,
+    "tags": [
+      "Egyptian",
+      "Roaster"
+    ]
+  },
+  {
+    "rank": 82,
+    "name": "The Coffee Bean & Tea Leaf – Heliopolis",
+    "nameAr": "كوفي بين – مصر الجديدة",
+    "meta": "Coffee Chain Branch · Heliopolis, Cairo",
+    "description": "Heliopolis branch of The Coffee Bean & Tea Leaf, known for blended drinks.",
+    "rating": 7.5,
+    "votes": 2502,
+    "tags": [
+      "Chain",
+      "Heliopolis"
+    ]
+  },
+  {
+    "rank": 83,
+    "name": "Dunkin' – Heliopolis",
+    "nameAr": "دانكن – مصر الجديدة",
+    "meta": "Coffee & Doughnut Branch · Heliopolis, Cairo",
+    "description": "Heliopolis Dunkin' branch serving doughnuts and iced coffee.",
+    "rating": 7.5,
+    "votes": 2122,
+    "tags": [
+      "Chain",
+      "Doughnuts"
+    ]
+  },
+  {
+    "rank": 84,
+    "name": "Paul – Cairo Festival City",
+    "nameAr": "بول – كايرو فستيفال سيتي",
+    "meta": "Bakery Café Branch · New Cairo, Cairo",
+    "description": "Paul bakery-café in Cairo Festival City, popular for weekend brunch.",
+    "rating": 7.4,
+    "votes": 1492,
+    "tags": [
+      "Bakery",
+      "Mall"
+    ]
+  },
+  {
+    "rank": 85,
+    "name": "Costa Coffee – Naama Bay",
+    "nameAr": "كوستا كافيه – خليج نعمة",
+    "meta": "Coffee Chain Branch · Sharm El Sheikh",
+    "description": "Costa branch on Naama Bay's promenade, busy with tourists in Sharm El Sheikh.",
+    "rating": 7.4,
+    "votes": 2440,
+    "tags": [
+      "Chain",
+      "Red Sea"
+    ]
+  },
+  {
+    "rank": 86,
+    "name": "Cilantro – Smouha",
+    "nameAr": "سيلانترو – سموحة",
+    "meta": "Coffee Chain Branch · Smouha, Alexandria",
+    "description": "Alexandria branch of Cilantro in the Smouha district.",
+    "rating": 7.4,
+    "votes": 1905,
+    "tags": [
+      "Chain",
+      "Alexandria"
+    ]
+  },
+  {
+    "rank": 87,
+    "name": "Espresso Lab – Sheikh Zayed",
+    "nameAr": "إسبريسو لاب – الشيخ زايد",
+    "meta": "Specialty Coffee Branch · Sheikh Zayed, Giza",
+    "description": "Sheikh Zayed branch of the Egyptian specialty coffee roaster.",
+    "rating": 7.4,
+    "votes": 2381,
+    "tags": [
+      "Specialty",
+      "West Cairo"
+    ]
+  },
+  {
+    "rank": 88,
+    "name": "Starbucks – Arkan Plaza",
+    "nameAr": "ستاربكس – أركان بلازا",
+    "meta": "Coffee Chain Branch · Sheikh Zayed, Giza",
+    "description": "Starbucks at Arkan Plaza, an open-air dining hub in Sheikh Zayed.",
+    "rating": 7.3,
+    "votes": 1379,
+    "tags": [
+      "Chain",
+      "West Cairo"
+    ]
+  },
+  {
+    "rank": 89,
+    "name": "Beano's – Maadi",
+    "nameAr": "بينوز – المعادي",
+    "meta": "Coffee Chain Branch · Maadi, Cairo",
+    "description": "Maadi branch of Beano's for coffee, cakes and light meals.",
+    "rating": 7.3,
+    "votes": 2015,
+    "tags": [
+      "Chain",
+      "Maadi"
+    ]
+  },
+  {
+    "rank": 90,
+    "name": "Tim Hortons – Alexandria",
+    "nameAr": "تيم هورتنز – الإسكندرية",
+    "meta": "Coffee Chain Branch · Alexandria",
+    "description": "Alexandria outpost of the Canadian coffee and donut chain.",
+    "rating": 7.3,
+    "votes": 1722,
+    "tags": [
+      "Chain",
+      "Alexandria"
+    ]
+  },
+  {
+    "rank": 91,
+    "name": "Costa Coffee – Senzo Mall",
+    "nameAr": "كوستا كافيه – سنزو مول",
+    "meta": "Coffee Chain Branch · Hurghada, Red Sea",
+    "description": "Costa café inside Senzo Mall, Hurghada's main shopping center.",
+    "rating": 7.2,
+    "votes": 1970,
+    "tags": [
+      "Chain",
+      "Red Sea"
+    ]
+  },
+  {
+    "rank": 92,
+    "name": "Caribou Coffee – New Cairo",
+    "nameAr": "كاريبو كوفي – القاهرة الجديدة",
+    "meta": "Coffee Chain Branch · New Cairo, Cairo",
+    "description": "New Cairo Caribou branch serving coffee and seasonal drinks.",
+    "rating": 7.2,
+    "votes": 1700,
+    "tags": [
+      "Chain",
+      "New Cairo"
+    ]
+  },
+  {
+    "rank": 93,
+    "name": "% Arabica – Sheikh Zayed",
+    "nameAr": "أرابيكا – الشيخ زايد",
+    "meta": "Specialty Coffee Branch · Sheikh Zayed, Giza",
+    "description": "Sheikh Zayed branch of the minimalist Japanese specialty coffee brand.",
+    "rating": 7.2,
+    "votes": 1421,
+    "tags": [
+      "Specialty",
+      "West Cairo"
+    ]
+  },
+  {
+    "rank": 94,
+    "name": "Abu Auf – Sheikh Zayed",
+    "nameAr": "أبو عوف – الشيخ زايد",
+    "meta": "Coffee Roaster Branch · Sheikh Zayed, Giza",
+    "description": "West Cairo Abu Auf branch selling roasted coffee, nuts and café drinks.",
+    "rating": 7.2,
+    "votes": 1245,
+    "tags": [
+      "Egyptian",
+      "Roaster"
+    ]
+  },
+  {
+    "rank": 95,
+    "name": "The Coffee Bean & Tea Leaf – Sheikh Zayed",
+    "nameAr": "كوفي بين – الشيخ زايد",
+    "meta": "Coffee Chain Branch · Sheikh Zayed, Giza",
+    "description": "Sheikh Zayed branch of the California coffee and tea chain.",
+    "rating": 7.1,
+    "votes": 908,
+    "tags": [
+      "Chain",
+      "West Cairo"
+    ]
+  },
+  {
+    "rank": 96,
+    "name": "Brew & Chew – New Cairo",
+    "nameAr": "برو آند تشو – القاهرة الجديدة",
+    "meta": "Coffee Chain Branch · New Cairo, Cairo",
+    "description": "New Cairo branch of the budget-friendly Egyptian coffee chain.",
+    "rating": 7.1,
+    "votes": 516,
+    "tags": [
+      "Chain",
+      "New Cairo"
+    ]
+  },
+  {
+    "rank": 97,
+    "name": "Dunkin' – Mohandessin",
+    "nameAr": "دانكن – المهندسين",
+    "meta": "Coffee & Doughnut Branch · Mohandessin, Giza",
+    "description": "Mohandessin Dunkin' branch on one of Giza's busiest commercial streets.",
+    "rating": 7.1,
+    "votes": 881,
+    "tags": [
+      "Chain",
+      "Doughnuts"
+    ]
+  },
+  {
+    "rank": 98,
+    "name": "Bon Appétit – Heliopolis",
+    "nameAr": "بون أبيتي – مصر الجديدة",
+    "meta": "Bakery Café Branch · Heliopolis, Cairo",
+    "description": "Heliopolis branch of the Egyptian bakery-café chain.",
+    "rating": 7.1,
+    "votes": 1096,
+    "tags": [
+      "Bakery",
+      "Heliopolis"
+    ]
+  },
+  {
+    "rank": 99,
+    "name": "Paul – Mall of Egypt",
+    "nameAr": "بول – مول مصر",
+    "meta": "Bakery Café Branch · 6th of October, Giza",
+    "description": "Paul bakery-café in Mall of Egypt serving pastries and coffee.",
+    "rating": 7,
+    "votes": 665,
+    "tags": [
+      "Bakery",
+      "Mall"
+    ]
+  },
+  {
+    "rank": 100,
+    "name": "Cafe Supreme – Maadi",
+    "nameAr": "كافيه سوبريم – المعادي",
+    "meta": "Coffee Chain Branch · Maadi, Cairo",
+    "description": "Maadi branch of Cafe Supreme for coffee, breakfast and desserts.",
+    "rating": 7,
+    "votes": 1563,
+    "tags": [
+      "Chain",
+      "Maadi"
+    ]
+  }
+]
