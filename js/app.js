@@ -171,7 +171,7 @@ function setMeta(name, value, attr = 'name') {
   m.setAttribute('content', value);
 }
 function setTitle(x, desc, image) {
-  document.title = x ? `${x} · ${t('Top 100 Egypt')}` : `${t('Top 100 Egypt')} · ${t('The best 100 of everything in Egypt')}`;
+  document.title = x ? `${x} · ${t('Top 100 Egypt')}` : `${t('Top 100 Egypt')} · ${t('The top 100 of everything in Egypt')}`;
   const d = desc || DEFAULT_DESC();
   setMeta('description', d);
   setMeta('og:title', document.title, 'property');
@@ -191,7 +191,7 @@ async function viewHome() {
   <section class="intro" id="herostage">
     <div class="intro__text">
       <p class="eyebrow">${t('Egypt · 10 categories · 1,000 picks')}</p>
-      <h1>${t('The best 100 <span class="intro__of">of</span> <em>everything</em> in Egypt.')}</h1>
+      <h1>${t('The top 100 <span class="intro__of">of</span> <em>everything</em> in Egypt.')}</h1>
       <p class="lead">${t('Movies, songs, places, restaurants, phones and more. Ranked, rated and ready, so every choice gets easier.')}</p>
       <div class="intro__cta">
         <button class="btn btn--primary btn--lg" type="button" data-action="search">${icon('search')} ${t('Search the lists')}</button>
@@ -817,7 +817,7 @@ function viewHow() {
   <section class="pagehead">
     <p class="eyebrow">${t('How it works')}</p>
     <h1>${t('One list of 100 for every choice.')}</h1>
-    <p class="lead">${t('The Top 100 rank defines the best 100 items in each of our categories, so you can decide faster and discover more.')}</p>
+    <p class="lead">${t('The Top 100 rank defines the top 100 items in each of our categories, so you can decide faster and discover more.')}</p>
   </section>
   <section class="section video">
     <video controls preload="none" playsinline poster="assets/art/movies.webp">

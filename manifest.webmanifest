@@ -1,7 +1,7 @@
 {
   "name": "Top 100 Egypt",
   "short_name": "Top 100",
-  "description": "The best 100 of everything in Egypt: movies, series, music, books, places, restaurants, cafés, drinks, phones and apps. Rate picks, build your list, works offline, in English and Arabic.",
+  "description": "The top 100 of everything in Egypt: movies, series, music, books, places, restaurants, cafés, drinks, phones and apps. Rate picks, build your list, works offline, in English and Arabic.",
   "id": "./",
   "start_url": "./#/",
   "scope": "./",
@@ -48,7 +48,7 @@
       "sizes": "1440x900",
       "type": "image/webp",
       "form_factor": "wide",
-      "label": "Home: the best 100 of everything in Egypt"
+      "label": "Home: the top 100 of everything in Egypt"
     },
     {
       "src": "assets/screenshots/wide-category.webp",

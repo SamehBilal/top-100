@@ -1,6 +1,6 @@
 # Top 100 Egypt
 
-The best 100 in Egypt across 10 categories: movies, series, music, books, places, restaurants, cafés, drinks, mobiles and apps.
+The top 100 in Egypt across 10 categories: movies, series, music, books, places, restaurants, cafés, drinks, mobiles and apps.
 
 This version replaces the original 2017 Laravel app with a static site built from plain HTML, CSS and JavaScript. It has no build step and no backend. It works as an installable, offline-capable Progressive Web App.
 

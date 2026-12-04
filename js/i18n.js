@@ -45,11 +45,11 @@ const AR = {
   'Install app': 'ثبّت التطبيق',
   'Switch to light mode': 'الوضع الفاتح', 'Switch to dark mode': 'الوضع الداكن',
   'Switch language': 'تغيير اللغة',
-  'The best 100 in Egypt, in 10 categories. Rankings are editorial picks; your ratings and list stay on this device.': 'أفضل 100 في مصر في 10 فئات. الترتيب اختيار تحريري، وتقييماتك وقائمتك تبقى على جهازك.',
+  'The top 100 in Egypt, in 10 categories. Rankings are editorial picks; your ratings and list stay on this device.': 'أهم 100 في مصر في 10 فئات. الترتيب اختيار تحريري، وتقييماتك وقائمتك تبقى على جهازك.',
 
   // home
   'Egypt · 10 categories · 1,000 picks': 'مصر · 10 فئات · 1,000 اختيار',
-  'The best 100 <span class="intro__of">of</span> <em>everything</em> in Egypt.': 'أفضل 100 <span class="intro__of">في</span> <em>كل حاجة</em> في مصر.',
+  'The top 100 <span class="intro__of">of</span> <em>everything</em> in Egypt.': 'أهم 100 <span class="intro__of">في</span> <em>كل حاجة</em> في مصر.',
   'Movies, songs, places, restaurants, phones and more. Ranked, rated and ready, so every choice gets easier.': 'أفلام، أغاني، أماكن، مطاعم، موبايلات والمزيد. مرتّبة ومقيّمة وجاهزة، عشان كل اختيار يبقى أسهل.',
   'Search the lists': 'ابحث في القوائم', 'Browse categories': 'تصفّح الفئات',
   'Free': 'مجاني', 'Offline': 'بدون إنترنت', 'No account': 'بدون حساب', 'Highlights': 'المميزات',
@@ -57,7 +57,7 @@ const AR = {
   'Ten top 100s': 'عشر قوائم توب 100', 'Pick a category': 'اختر فئة', 'All categories': 'كل الفئات',
   'Why Top 100': 'ليه توب 100',
   'Too many options, too little time. We rank the <mark>best of Egypt</mark>, from Umm Kulthum to koshary, so you spend less time searching and more time <mark>enjoying</mark>.':
-    'اختيارات كتير ووقت قليل. إحنا بنرتّب <mark>أحسن ما في مصر</mark>، من أم كلثوم للكشري، عشان تقضي وقت أقل في البحث ووقت أكتر في <mark>الاستمتاع</mark>.',
+    'اختيارات كتير ووقت قليل. إحنا بنرتّب <mark>أهم ما في مصر</mark>، من أم كلثوم للكشري، عشان تقضي وقت أقل في البحث ووقت أكتر في <mark>الاستمتاع</mark>.',
   'Hall of fame': 'قاعة المشاهير', 'The number ones': 'المراكز الأولى',
   'This week': 'هذا الأسبوع', 'Trending now': 'الأكثر رواجاً', 'Trending this week': 'الأكثر رواجاً هذا الأسبوع',
   'Top 100 by the numbers': 'توب 100 بالأرقام',
@@ -83,7 +83,7 @@ const AR = {
   'Your ratings': 'تقييماتك', 'Saved first': 'المحفوظ أولاً', 'Filter by tag': 'فلترة بالوسم', 'All': 'الكل',
   '<b>100</b> picks': '<b>100</b> اختيار', '<b>{n}</b> saved': '<b>{n}</b> محفوظ', '<b>{n}</b> rated by you': '<b>{n}</b> قيّمتها',
   'Nothing matches': 'مفيش نتائج', 'Try a different word or clear the filters.': 'جرّب كلمة تانية أو امسح الفلاتر.', 'Clear filters': 'امسح الفلاتر',
-  'The top 10': 'أفضل 10', 'Top 3': 'أفضل 3', '{n} of 100': '{n} من 100',
+  'The top 10': 'أهم 10', 'Top 3': 'أهم 3', '{n} of 100': '{n} من 100',
   'Couldn’t load this list': 'تعذّر تحميل القائمة', 'Check your connection and try again. Lists you’ve opened before work offline.': 'تأكد من الاتصال وحاول مرة أخرى. القوائم اللي فتحتها قبل كده بتشتغل بدون إنترنت.',
   'Try again': 'حاول مرة أخرى',
   'Community rating': 'تقييم المجتمع', 'Your rating': 'تقييمك', 'You {n}': 'أنت {n}', 'Rank {n}': 'المركز {n}',
@@ -105,11 +105,11 @@ const AR = {
 
   // how
   'One list of 100 for every choice.': 'قائمة من 100 لكل اختيار.',
-  'The Top 100 rank defines the best 100 items in each of our categories, so you can decide faster and discover more.': 'ترتيب توب 100 بيحدد أفضل 100 في كل فئة، عشان تقرر أسرع وتكتشف أكتر.',
+  'The Top 100 rank defines the top 100 items in each of our categories, so you can decide faster and discover more.': 'ترتيب توب 100 بيحدد أهم 100 في كل فئة، عشان تقرر أسرع وتكتشف أكتر.',
   "Your browser can't play this video.": 'المتصفح لا يدعم تشغيل هذا الفيديو.',
   'Pick a category ': 'اختر فئة',
   'Movies, series, music, books, places, restaurants, cafés, drinks, mobiles or apps.': 'أفلام، مسلسلات، موسيقى، كتب، أماكن، مطاعم، كافيهات، مشروبات، موبايلات أو تطبيقات.',
-  'Explore the ranking': 'استكشف الترتيب', 'See the top 10 up front, then the full 11 to 100. Filter by tag, search or re-sort.': 'شوف أفضل 10 في الأول، وبعدها من 11 لـ 100. فلتر بالوسوم أو ابحث أو غيّر الترتيب.',
+  'Explore the ranking': 'استكشف الترتيب', 'See the top 10 up front, then the full 11 to 100. Filter by tag, search or re-sort.': 'شوف أهم 10 في الأول، وبعدها من 11 لـ 100. فلتر بالوسوم أو ابحث أو غيّر الترتيب.',
   'Rate from 1 to 10': 'قيّم من 1 إلى 10', 'Open any pick to give it your score. Your ratings show next to the community score.': 'افتح أي اختيار وأعطه درجتك. تقييمك بيظهر جنب تقييم المجتمع.',
   'Build your list': 'كوّن قائمتك', 'Heart the things you love. Your list is saved on this device and works offline.': 'اضغط القلب على اللي بتحبه. قائمتك محفوظة على جهازك وبتشتغل بدون إنترنت.',
   'Good to know': 'معلومات مفيدة',
@@ -146,14 +146,14 @@ const AR = {
   'You’re offline. Saved lists still work.': 'أنت غير متصل. القوائم المحفوظة لسه شغالة.', 'Back online': 'رجع الاتصال',
 
   // stages
-  'Number one': 'المركز الأول', 'On the podium': 'على منصة التتويج', 'In the top 10': 'ضمن أفضل 10',
+  'Number one': 'المركز الأول', 'On the podium': 'على منصة التتويج', 'In the top 10': 'ضمن أهم 10',
   'Details & rate': 'التفاصيل والتقييم', 'Previous': 'السابق', 'Next': 'التالي', 'you gave {n}': 'أنت أعطيت {n}',
   'Now showing': 'يُعرض الآن', 'Now playing': 'يعمل الآن', 'Previous channel': 'القناة السابقة', 'Next channel': 'القناة التالية', 'CH': 'قناة',
-  'Gate': 'بوابة', 'The Menu': 'المنيو', 'Chef’s top ten': 'أفضل 10 من الشيف', 'Top 100 · Egypt': 'توب 100 · مصر', 'Today’s top 10': 'أفضل 10 النهارده',
-  'Top 10 {cat}': 'أفضل 10 {cat}',
+  'Gate': 'بوابة', 'The Menu': 'المنيو', 'Chef’s top ten': 'أهم 10 من الشيف', 'Top 100 · Egypt': 'توب 100 · مصر', 'Today’s top 10': 'أهم 10 النهارده',
+  'Top 10 {cat}': 'أهم 10 {cat}',
   'Top 100 Egypt presents': 'توب 100 مصر تقدّم', 'To': 'إلى', 'Destination': 'الوجهة', 'Cold & hot picks': 'مشروبات ساقعة وسخنة', 'Open or close the fridge': 'افتح أو اقفل التلاجة',
-  'Top 10 phones': 'أفضل 10 موبايلات', 'Brand': 'الماركة', 'Highlight': 'ميزة', 'Phones': 'موبايلات', 'Apps': 'تطبيقات', 'Top 10 apps': 'أفضل 10 تطبيقات',
-  'The best 100 of everything in Egypt': 'أفضل 100 في كل حاجة في مصر', 'in': 'في',
+  'Top 10 phones': 'أهم 10 موبايلات', 'Brand': 'الماركة', 'Highlight': 'ميزة', 'Phones': 'موبايلات', 'Apps': 'تطبيقات', 'Top 10 apps': 'أهم 10 تطبيقات',
+  'The top 100 of everything in Egypt': 'أهم 100 في كل حاجة في مصر', 'in': 'في',
   'Remote control': 'الريموت', 'Power': 'تشغيل/إيقاف', 'Input': 'المدخل', 'Last channel': 'القناة السابقة', 'Channel 1': 'القناة 1',
   'Volume up': 'علّي الصوت', 'Volume down': 'وطّي الصوت', 'Vol': 'صوت', 'Mute': 'كتم', 'Info': 'معلومات', 'Channel surf': 'تقليب القنوات',
   'Remote light/dark': 'ريموت فاتح/داكن', 'Disc shelf': 'رف الأسطوانات', 'Artist': 'الفنان', 'Year': 'السنة',
@@ -208,7 +208,7 @@ const AR = {
   'Every pick starts with a community score and a vote count. When you rate it, your vote joins the others, so the score you see moves a little toward yours. One vote among thousands nudges it; it never takes over.': 'كل اختيار بيبدأ بدرجة من المجتمع وعدد أصوات. لما تقيّمه صوتك بينضم للباقي، فالدرجة اللي بتشوفها بتتحرك شوية ناحية تقييمك. صوت واحد وسط آلاف بيأثر بسيط ومش بيسيطر.',
   'Example: 9.0 from 1,000 votes, and you give it 10 → (9.0 × 1,000 + 10) ÷ 1,001 = 9.0 → it rounds the same, but it counts.': 'مثال: 9.0 من 1,000 صوت وأنت أعطيته 10 ← (9.0 × 1,000 + 10) ÷ 1,001 = 9.0 ← التقريب نفسه، بس صوتك اتحسب.',
   'Ten lists, ten stages': 'عشر قوائم، عشر طرق عرض',
-  'Each category shows its top 10 in its own way. Click or hover any item to see it in the spotlight.': 'كل فئة بتعرض أفضل 10 بطريقتها. اضغط أو عدّي على أي عنصر علشان تشوفه في الواجهة.',
+  'Each category shows its top 10 in its own way. Click or hover any item to see it in the spotlight.': 'كل فئة بتعرض أهم 10 بطريقتها. اضغط أو عدّي على أي عنصر علشان تشوفه في الواجهة.',
   'A cinema screen with a film strip': 'شاشة سينما وشريط فيلم', 'A retro TV with a channel remote': 'تلفزيون قديم وريموت للقنوات', 'A turntable and a crate of records': 'جرامافون وصندوق أسطوانات',
   'A bookshelf of spines': 'رف كتب', 'Boarding passes to every destination': 'تذاكر سفر لكل وجهة', 'A printed restaurant menu': 'منيو مطعم', 'A café chalkboard': 'سبورة كافيه',
   'A fridge of bottles and cups': 'تلاجة مشروبات وأكواب', 'A phone display table': 'ترابيزة عرض موبايلات', 'A phone home screen': 'شاشة رئيسية لموبايل',
@@ -222,16 +222,16 @@ const AR = {
 
 /* ---------------- categories ---------------- */
 export const CAT_AR = {
-  movies: { name: 'أفلام', singular: 'فيلم', tagline: 'أفضل 100 فيلم مصري على الإطلاق', blurb: 'من كلاسيكيات الزمن الجميل لأفلام الشباك.' },
-  series: { name: 'مسلسلات', singular: 'مسلسل', tagline: 'أفضل 100 مسلسل مصري', blurb: 'مسلسلات رمضان والمشاهد اللي الكل لسه بيحفظها.' },
-  music: { name: 'موسيقى', singular: 'أغنية', tagline: 'استكشف أفضل 100 أغنية في مصر', blurb: 'عمالقة الطرب وأغاني البوب والموجة الجديدة.' },
-  books: { name: 'كتب', singular: 'كتاب', tagline: 'أفضل 100 كتاب لكتّاب مصريين', blurb: 'روايات وكلاسيكيات شكّلت الأدب العربي.' },
-  places: { name: 'أماكن', singular: 'مكان', tagline: 'أفضل 100 مكان تزوره في مصر', blurb: 'أهرامات ومعابد وواحات وشعاب وحواري القاهرة القديمة.' },
+  movies: { name: 'أفلام', singular: 'فيلم', tagline: 'أهم 100 فيلم مصري على الإطلاق', blurb: 'من كلاسيكيات الزمن الجميل لأفلام الشباك.' },
+  series: { name: 'مسلسلات', singular: 'مسلسل', tagline: 'أهم 100 مسلسل مصري', blurb: 'مسلسلات رمضان والمشاهد اللي الكل لسه بيحفظها.' },
+  music: { name: 'موسيقى', singular: 'أغنية', tagline: 'استكشف أهم 100 أغنية في مصر', blurb: 'عمالقة الطرب وأغاني البوب والموجة الجديدة.' },
+  books: { name: 'كتب', singular: 'كتاب', tagline: 'أهم 100 كتاب لكتّاب مصريين', blurb: 'روايات وكلاسيكيات شكّلت الأدب العربي.' },
+  places: { name: 'أماكن', singular: 'مكان', tagline: 'أهم 100 مكان تزوره في مصر', blurb: 'أهرامات ومعابد وواحات وشعاب وحواري القاهرة القديمة.' },
   restaurants: { name: 'مطاعم', singular: 'مطعم', tagline: 'جعان؟ اختار مطعم من التوب 100', blurb: 'ملوك الكشري وأساطير السمك ومطابخ حديثة.' },
-  cafes: { name: 'كافيهات', singular: 'كافيه', tagline: 'أفضل 100 كافيه في مصر', blurb: 'قهاوي تاريخية ومحلات قهوة الكل بيحبها.' },
-  drinks: { name: 'مشروبات', singular: 'مشروب', tagline: 'أفضل 100 مشروب بيحبه المصريين', blurb: 'قصب وكركديه وسوبيا وكل اللي بينهم.' },
+  cafes: { name: 'كافيهات', singular: 'كافيه', tagline: 'أهم 100 كافيه في مصر', blurb: 'قهاوي تاريخية ومحلات قهوة الكل بيحبها.' },
+  drinks: { name: 'مشروبات', singular: 'مشروب', tagline: 'أهم 100 مشروب بيحبه المصريين', blurb: 'قصب وكركديه وسوبيا وكل اللي بينهم.' },
   mobiles: { name: 'موبايلات', singular: 'موبايل', tagline: 'اختيار موبايلك الجاي بقى أسهل', blurb: 'الموبايلات اللي مصر بتشتريها وبتحبها.' },
-  apps: { name: 'تطبيقات', singular: 'تطبيق', tagline: 'أفضل 100 تطبيق مستخدم في مصر', blurb: 'دفع وتوصيل ومواصلات وكل حاجة يومية.' },
+  apps: { name: 'تطبيقات', singular: 'تطبيق', tagline: 'أهم 100 تطبيق مستخدم في مصر', blurb: 'دفع وتوصيل ومواصلات وكل حاجة يومية.' },
 };
 
 /* ---------------- tags ---------------- */
